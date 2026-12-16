@@ -1,0 +1,94 @@
+TITLE: The Lake House Rule
+SHOT road
+My grandmother left me her lake house in the spring.
+The lawyer handed me the keys, a folder of tax papers, and an envelope with my name on it, in her shaky handwriting.
+SHOT card
+Inside was a single card.
+It said: Lock the doors at dusk. If someone knocks after dark, count the knocks.
+!beat 0.6
+Never open for three.
+I laughed. Grandma had always been a little strange. She kept salt on every windowsill, and she wouldn't let anyone whistle indoors.
+I put the card in my pocket, and I drove north.
+SHOT cabin
+The house sat alone at the end of a gravel road, with black pines on three sides and the lake on the fourth.
+It smelled of cedar and dust. Everything was exactly as she'd left it, down to the reading glasses folded on the kitchen table.
+SHOT dusk
+The first night, nothing happened.
+I sat on the porch until the sun went down, watching the water turn from gold, to grey, to nothing at all.
+Then I went inside. And because it felt silly not to, I locked the door.
+SHOT door2
+On the second night, at eleven forty, someone knocked.
+!beat 0.4
+!knock 2
+!beat 1.2
+Two knocks. Slow. Polite.
+My heart jumped. But two was fine, wasn't it? The card only warned about three.
+I went to the door, and looked through the little window beside it.
+!flash
+It was a woman from the next property over, holding a flashlight. She said her dog had run off, and asked if I'd seen it.
+I hadn't. She apologised for the hour, and walked back up the road, her light bobbing between the trees.
+I felt ridiculous. I almost threw the card away.
+SHOT door3
+The third night, the knock came at exactly the same time. Eleven forty.
+!beat 0.8
+!knock 1
+!beat 0.3
+One.
+!beat 0.6
+!knock 1
+!beat 0.3
+Two.
+!beat 0.6
+!knock 1
+!beat 0.3
+Three.
+!beat 1.5
+I stood in the hallway and didn't move. The house was so quiet, I could hear the lake lapping against the dock.
+!shadow
+!beat 1.0
+Then a voice came through the door. It was my grandmother's voice. Soft. Tired. Perfectly familiar.
+!beat 0.8
+V: Sweetheart. It's cold out here. Let me in.
+!beat 1.5
+SHOT hallway
+I know what you're thinking. I knew she was dead. I had stood at her funeral.
+But you don't understand what it is, to hear a voice you've known your whole life say your name in the dark.
+I put my hand on the lock.
+SHOT salt
+!salt
+Then I saw the windowsill. The line of salt my grandmother had kept there for forty years was moving.
+The grains were sliding away from the glass, one by one, as if something on the other side were breathing on them.
+!beat 1.0
+I took my hand off the lock.
+SHOT door4
+V: Sweetheart.
+!beat 0.4
+The voice was closer now, right against the wood.
+V: You always were a good girl. Open the door.
+!knock 3
+!beat 1.5
+My grandmother never called me sweetheart. Not once, in my whole life.
+She called me by my name.
+SHOT kitchen
+I backed away from the door, and I didn't stop until I reached the kitchen.
+I sat on the floor with my back against the cupboards and my hands over my ears, and I counted my breaths until the windows turned grey.
+!dawn
+At some point, the knocking stopped.
+SHOT marks
+At dawn, I made myself go and look. The porch was empty. The salt on the windowsill was back in its neat white line.
+!marks
+But on the outside of the door, at about the height of my face, were three small marks pressed into the paint.
+Like knuckles.
+!beat 0.5
+Like someone had been knocking for a very, very long time.
+SHOT sold
+I sold the house in the autumn. The new owners are a young couple with a baby. They seemed so happy.
+I left the card in the kitchen drawer, under the reading glasses.
+!beat 0.6
+I hope they find it.
+!beat 1.2
+And I hope they count.
+!beat 2.0
+SHOT black
+!knock 3
+!beat 3.0

@@ -1,5 +1,5 @@
 #!/bin/bash
-# Usage: make_episode.sh STORY.txt "Card line 1|Card line 2|Card line 3|Card line 4" OUT.mp4
+# Usage: make_episode.sh STORY.txt "Card line 1|...|Card line 4" MASTER.mp4   (master = full quality, no hook; run finalize.py after)
 set -e
 WORK=${WORK:-/home/claude/work}; HERE=$(cd "$(dirname "$0")" && pwd); export WORK
 STORY=$(realpath "$1"); CARD="$2"; OUTF=$(realpath -m "$3")
@@ -14,5 +14,5 @@ if [ -n "$CARD" ]; then echo "[4/6] card plate"; (cd $HERE/blender && PCT=67 SAM
 echo "[5/6] picture"; rm -rf v2scenes; python3 $HERE/compose.py
 echo "[6/6] assemble"
 ffmpeg -v error -y -f concat -safe 0 -i v2list.txt -c copy v2_video.mp4
-ffmpeg -v error -y -i v2_video.mp4 -i mix.m4a -map 0:v -map 1:a -c:v libx264 -crf 26 -preset veryfast -vf "hqdn3d=0:0:3:3" -c:a copy -shortest -movflags +faststart "$OUTF"
+ffmpeg -v error -y -i v2_video.mp4 -i mix.m4a -map 0:v -map 1:a -c:v copy -c:a copy -shortest "$OUTF"
 ls -la "$OUTF"

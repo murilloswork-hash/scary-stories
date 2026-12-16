@@ -107,8 +107,29 @@ def getz(n):
     if k not in cache: cache[k]=loadz(n)
     return cache[k]
 
+SPEC=json.load(open('shots.json')) if os.path.exists('shots.json') else {}
+def generic(name, t, T, dur, p):
+    s=SPEC[name]; pl=s['plates']; mode=s.get('mode','static')
+    if mode=='crossfade':          # plate 0 -> plate 1 when an event happens
+        te=evt(s['event']); k=smooth((T-te-s.get('delay',0))/s.get('xfade',2.5)) if te is not None else 0
+        img=mix(get(pl[0]),get(pl[1]),k)
+    elif mode=='progress':         # plate 0 -> plate 1 slowly across the shot
+        img=mix(get(pl[0]),get(pl[1]),smooth((p-0.15)/0.7))
+    elif mode=='flicker':          # plate 1 flashes in at random (failing light, lightning)
+        r_=random.Random(int(T*12)+7); img=get(pl[1] if r_.random()<s.get('rate',0.1) else pl[0])
+    else:
+        img=get(pl[0])
+    if 'ripple' in s: img=ripple(img,T,s['ripple'],s.get('ripple_amp',2.0))
+    if 'fog' in s and getz(pl[0]) is not None:
+        f=s['fog']; img=fog(img,getz(pl[0]),T,f.get('dens',0.5),tuple(f.get('col',[58,52,46])),f.get('speed',15))
+    sc=1.0+s.get('start_zoom',0.02)+s.get('push',0.06)*smooth(p); pan=s.get('pan',[0,0])
+    dx,dy=shake(T,s['shake']) if s.get('shake') else (0.0,0.0); ddx,ddy=drift(T,s.get('drift',2.0))
+    img=xform(img,sc,dx+ddx+pan[0]*smooth(p),dy+ddy+pan[1]*smooth(p))
+    return grade(img,s.get('lift',4),s.get('gain',1.3))
+
 def frame(name, t, T, dur):
     p=t/max(dur,1e-3)
+    if name in SPEC: return generic(name,t,T,dur,p)
     if name=='road':
         img=get('road'); img=fog(img,getz('road'),T,0.38,(55,52,48),25)
         s=1.0+0.16*p; bx=2*math.sin(T*7)*0.6; by=2.2*abs(math.sin(T*5.3))
@@ -199,12 +220,11 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 def write_ass(i,a,b):
     e=[]
     if i==0:
-        e.append(f"Dialogue: 0,{ts(0.6)},{ts(6.5)},Title,,0,0,0,,{{\\fad(1500,1500)\\pos(960,470)}}{d['title']}")
-        e.append(f"Dialogue: 0,{ts(1.4)},{ts(6.5)},Sub,,0,0,0,,{{\\fad(1500,1500)\\pos(960,590)}}a short horror story")
+        e.append(f"Dialogue: 0,{ts(0.4)},{ts(5.3)},Title,,0,0,0,,{{\\fad(1000,900)\\pos(960,470)}}{d['title']}")
+        e.append(f"Dialogue: 0,{ts(1.0)},{ts(5.3)},Sub,,0,0,0,,{{\\fad(1000,900)\\pos(960,590)}}a short horror story")
     for s in segs:
         if a-0.01<=s['start']<b:
             st='Thing' if s.get('thing') else 'Cap'
-            if i==0 and s['start']<6.5: continue
             e.append(f"Dialogue: 0,{ts(s['start']-a)},{ts(min(s['end']-a+0.3,b-a))},{st},,0,0,0,,{{\\fad(150,200)}}{s['text']}")
     fn=f'v2scenes/{i:02d}.ass'; open(fn,'w').write(HDR+"\n".join(e)+"\n"); return fn
 

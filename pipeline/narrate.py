@@ -16,7 +16,7 @@ def push(nar, th):
 def sil(s): push(np.zeros(int(sr*s),np.float32), np.zeros(0,np.float32))
 def say(txt, v=NV, sp=NS, lang=NL):
     s,_=k.create(txt,voice=v,speed=sp,lang=lang); return s.astype(np.float32)
-sil(2.0)
+sil(5.8)   # title card plays alone first
 for ln in lines:
     ln=ln.strip()
     if not ln: continue

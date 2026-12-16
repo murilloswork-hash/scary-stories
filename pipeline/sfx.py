@@ -1,6 +1,9 @@
 import json, numpy as np, soundfile as sf
 from scipy.signal import butter, sosfilt, fftconvolve
+import os
 d=json.load(open('v2.json')); SR=48000
+SPEC=json.load(open('shots.json')) if os.path.exists('shots.json') else {}
+def tagged(k): return [n for n,v in SPEC.items() if v.get(k)]
 nar,_=sf.read('nar48.wav'); th,_=sf.read('thing48.wav')
 N=max(len(nar),len(th),int(d['duration']*SR))+SR
 rng=np.random.default_rng(1)
@@ -32,7 +35,7 @@ def stinger(t0,dur=6.0,gain=0.35):
     st=bp(st,200,2500)*np.clip(tt/2.0,0,1)*np.exp(-np.clip(tt-3,0,None)*1.5)*0.15
     y=boom+st; y=fftconvolve(y,ir)[:n]; y/=np.abs(y).max(); s=int(t0*SR); sfx[s:s+n]+=y[:len(sfx)-s]*gain
 for e in d['events']:
-    if e['type'] in ('shadow','marks','salt'): stinger(e['t'], gain=0.3 if e['type']!='salt' else 0.22)
+    if e['type'] in ('shadow','marks','salt','sting'): stinger(e['t'], gain=0.3 if e['type']!='salt' else 0.22)
 # ambience bed
 amb=np.zeros(N)
 brown=np.cumsum(rng.standard_normal(N)); brown=hp(brown,20); brown/=np.abs(brown).max()
@@ -49,17 +52,17 @@ def mask(names,fade=1.5):
     k=np.hanning(int(fade*SR)); k/=k.sum(); return fftconvolve(m,k,'same')
 tt=np.arange(N)/SR
 drone=(np.sin(2*np.pi*55*tt)+0.5*np.sin(2*np.pi*55.4*tt)+0.3*np.sin(2*np.pi*82.6*tt))*0.33
-outside=mask(['road','cabin','dusk','sold']); inside=1-outside
+outside=mask(['road','cabin','dusk','sold']+tagged('outside')); inside=1-outside
 amb+= wind*(0.05*outside+0.02*inside)
-amb+= lake*(0.08*mask(['cabin','dusk'])+0.05*mask(['door3','hallway']))
+amb+= lake*(0.08*mask(['cabin','dusk']+tagged('lake'))+0.05*mask(['door3','hallway']+tagged('lake_far')))
 amb+= brown*0.03
 # tension rises with the thing's voice
-tension=mask(['door3','hallway','salt','door4'],4.0)
+tension=mask(['door3','hallway','salt','door4']+tagged('tension'),4.0)
 amb+= drone*(0.03+0.07*tension)*mask([s['name'] for s in d['shots'] if s['name']!='black'],3)
 # clock ticking inside at night
 tick=np.zeros(N); tk=hp(rng.standard_normal(int(0.012*SR)),2500)*np.exp(-np.linspace(0,8,int(0.012*SR)))
 for s in range(0,N-SR,SR): tick[s:s+len(tk)]+=tk*(1 if (s//SR)%2 else 0.7)
-amb+= tick*0.05*mask(['door2','door3','hallway','kitchen'])
+amb+= tick*0.05*mask(['door2','door3','hallway','kitchen']+tagged('tick'))
 fade=np.ones(N); fi=int(3*SR); fade[:fi]=np.linspace(0,1,fi)
 amb*=fade
 V=np.zeros(N); V[:len(nar)]+=nar; V[:len(th)]+=th

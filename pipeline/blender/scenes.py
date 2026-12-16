@@ -3,7 +3,6 @@ import sys, json, time; sys.path.insert(0,os.path.dirname(os.path.abspath(__file
 from lib import *
 OUT=os.environ.get('OUT',os.environ.get('WORK','/home/claude/work')+'/plates/')
 os.makedirs(OUT,exist_ok=True)
-shot=sys.argv[sys.argv.index('--')+1] if '--' in sys.argv else sys.argv[-1]
 FONT=os.environ.get('WORK','/home/claude/work')+'/fonts/HomemadeApple.ttf'
 T0=time.time()
 def R(name, samples=40):
@@ -273,5 +272,7 @@ def shot_marks():
         cam((0.05,-1.55,1.45),(-0.08,0,1.4),35,dof=1.55,fstop=5)
         R('marks_'+k,40)
 
-{'cabin':shot_cabin,'sold':shot_sold,'road':shot_road,'dusk':shot_dusk,'door2':shot_door2,'door3':shot_door3,'hall':shot_hall,
+if __name__=='__main__':
+    shot=sys.argv[sys.argv.index('--')+1] if '--' in sys.argv else sys.argv[-1]
+    {'cabin':shot_cabin,'sold':shot_sold,'road':shot_road,'dusk':shot_dusk,'door2':shot_door2,'door3':shot_door3,'hall':shot_hall,
  'door4':shot_door4,'salt':shot_salt,'card':shot_card,'kitchen':shot_kitchen,'marks':shot_marks}[shot]()

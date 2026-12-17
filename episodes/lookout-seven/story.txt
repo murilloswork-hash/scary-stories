@@ -1,0 +1,93 @@
+TITLE: Lookout Seven
+SHOT tower
+The job listing said: Fire lookout. Twelve weeks. Total solitude.
+I'd just had the worst year of my life. Total solitude sounded perfect.
+So in June, a ranger drove me up a logging road to Hollow Ridge, and pointed at a little glass room on top of sixty feet of wooden stairs.
+Lookout Seven. My home for the summer.
+SHOT cab
+The cab was one room with windows on all four sides. A bed, a stove, a map table, and a two-way radio.
+Every morning at eight, and every evening at eight, I checked in with dispatch. A woman named Marla, sixty miles away, in a valley I couldn't see.
+At ten o'clock, dispatch went off the air. After that, it was just me, the stars, and a million acres of black trees.
+At night, with the lantern lit, the windows turned into black mirrors. I was the brightest thing for fifty miles.
+SHOT log
+The lookout before me had left her logbook on the map table. Her name was Ruth. She'd quit in the middle of August, and nobody would tell me why.
+Her last page was short.
+!beat 0.6
+August nineteenth. Light in the valley again. No road down there.
+August twentieth. Closer. Lantern off.
+!beat 0.5
+August twenty-first. Six called. It's at the stairs.
+!beat 0.8
+That was the last thing she wrote. I figured Ruth had been alone too long. Twelve weeks does things to people.
+SHOT valley
+For eighteen nights, nothing happened.
+I'd sit by the glass with the lantern off, and watch the ridges go blue, then grey, then nothing at all.
+Some nights I'd see a satellite. Once, a meteor. But never a light down in the trees.
+On the nineteenth night, I woke up to static.
+SHOT radio
+!static
+!radio
+!beat 1.0
+The radio's little green light was on. My watch said one twelve.
+!beat 0.8
+V: Seven, this is Lookout Six. Sorry to wake you.
+!beat 1.0
+It was a woman's voice. Calm. A little crackly, like it was coming from very far away.
+I'd never heard of a Lookout Six. But at one in the morning, you don't think about things like that.
+I picked up the microphone, and said, this is Seven, go ahead.
+!beat 0.8
+V: Seven, you've got a light coming up your ridge.
+!beat 0.6
+V: Keep your lantern off. It goes where the light is.
+!beat 0.6
+My lantern was already off. I checked it anyway, twice.
+SHOT lightseen
+Then I went to the glass, and I saw it.
+!light
+Far down in the trees, where nobody had any reason to be, a single warm light was moving.
+Slowly. Back and forth. The way you'd sweep a flashlight, looking for something you dropped.
+!beat 0.8
+!static
+V: Don't let it see you, Seven.
+!sting
+The light stopped moving.
+!beat 0.8
+Then it started up the ridge. Toward me.
+SHOT stairs
+I crawled out onto the catwalk, and lay flat, looking down through the railing.
+I don't know how long I lay there. Long enough for my arms to go numb.
+!below
+!sting
+And then the light was at the bottom of the stairs.
+It didn't climb. It just waited there, sixty feet below me, perfectly still, like it was listening.
+!beat 1.5
+I didn't breathe. I didn't move. I stayed on that catwalk until the sky turned grey, and when I looked again, it was gone.
+SHOT dawn
+At eight o'clock, Marla said good morning, like it was any other day.
+I asked her to thank Lookout Six for me. I said Six had talked me through a bad night.
+She was quiet for a long time.
+Then she said, Seven, there is no Lookout Six. Not anymore. It burned down in nineteen eighty-seven, with the lookout still inside.
+!beat 0.8
+She said Ruth used to ask about Six, too. Right up until she left.
+SHOT log2
+I opened the logbook to write down what happened, the way Ruth would have.
+I wrote the date. I wrote, Six called. I wrote, it's at the stairs.
+!entry
+Then I looked at what I'd written, right under Ruth's last line. It was word for word.
+!beat 1.0
+I don't think Ruth quit in August. I don't think she ever came down.
+SHOT radioend
+It's nine fifty-eight now. Dispatch goes off the air in two minutes.
+I've taken the batteries out of the radio. They're on the table, right in front of me.
+!static
+!live
+But the little green light just came on.
+!beat 1.2
+V: Seven, this is Six. It's not at the bottom of the stairs anymore.
+!beat 1.2
+!sting
+And somewhere below me, in the dark, the stairs have started to creak.
+!beat 2.0
+SHOT black
+!static
+!beat 3.0

@@ -1,0 +1,10 @@
+{"tower":     {"plates": ["lookout-seven_tower_dusk"], "fog": {"dens": 0.35, "col": [80,62,72], "speed": 12}, "outside": true, "push": 0.08, "drift": 1.5, "lift": 3, "gain": 1.2},
+ "cab":       {"plates": ["lookout-seven_cab_a", "lookout-seven_cab_b"], "mode": "progress", "push": 0.06, "drift": 2.0, "lift": 6, "gain": 1.6},
+ "log":       {"plates": ["lookout-seven_log_a"], "push": 0.10, "drift": 1.5, "lift": 2, "gain": 1.1},
+ "valley":    {"plates": ["lookout-seven_valley_a"], "fog": {"dens": 0.35, "col": [72,58,48], "speed": 10}, "outside": true, "push": 0.05, "drift": 1.5, "lift": 6, "gain": 1.8},
+ "radio":     {"plates": ["lookout-seven_radio_a", "lookout-seven_radio_b"], "mode": "crossfade", "event": "radio", "xfade": 0.6, "push": 0.08, "drift": 1.5, "lift": 6, "gain": 1.6, "tension": true},
+ "lightseen": {"plates": ["lookout-seven_valley_a", "lookout-seven_valley_b"], "mode": "crossfade", "event": "light", "xfade": 3.0, "fog": {"dens": 0.3, "col": [72,58,48], "speed": 10}, "outside": true, "tension": true, "push": 0.12, "drift": 1.5, "lift": 6, "gain": 1.8},
+ "stairs":    {"plates": ["lookout-seven_stairs_a", "lookout-seven_stairs_b"], "mode": "crossfade", "event": "below", "xfade": 3.0, "outside": true, "tension": true, "push": 0.10, "drift": 2.0, "lift": 6, "gain": 1.6},
+ "dawn":      {"plates": ["lookout-seven_tower_dawn"], "fog": {"dens": 0.45, "col": [175,170,172], "speed": 8}, "outside": true, "push": 0.06, "drift": 1.0, "lift": 0, "gain": 1.0},
+ "log2":      {"plates": ["lookout-seven_log_a", "lookout-seven_log_b"], "mode": "crossfade", "event": "entry", "xfade": 2.5, "push": 0.08, "drift": 1.5, "lift": 2, "gain": 1.1, "tension": true},
+ "radioend":  {"plates": ["lookout-seven_radio_c", "lookout-seven_radio_d"], "mode": "crossfade", "event": "live", "xfade": 0.8, "push": 0.10, "drift": 1.5, "lift": 4, "gain": 1.5, "tension": true}}

@@ -36,6 +36,16 @@ def stinger(t0,dur=6.0,gain=0.35):
     y=boom+st; y=fftconvolve(y,ir)[:n]; y/=np.abs(y).max(); s=int(t0*SR); sfx[s:s+n]+=y[:len(sfx)-s]*gain
 for e in d['events']:
     if e['type'] in ('shadow','marks','salt','sting'): stinger(e['t'], gain=0.3 if e['type']!='salt' else 0.22)
+# radio static bursts (!static)
+def static(t0,dur=1.6,gain=0.22):
+    n=int(dur*SR); tt=np.arange(n)/SR
+    x=bp(rng.standard_normal(n),900,3800,4)
+    crk=(rng.random(n)<0.004)*rng.uniform(-1,1,n); x=x+bp(crk,500,5000)*4
+    am=0.6+0.4*np.abs(np.sin(2*np.pi*7.3*tt)*np.sin(2*np.pi*2.1*tt+1))
+    e=np.clip(tt/0.04,0,1)*np.exp(-np.clip(tt-0.5,0,None)*2.2)
+    y=x*am*e; y/=np.abs(y).max(); s=int(t0*SR); sfx[s:s+n]+=y[:len(sfx)-s]*gain
+for e in d['events']:
+    if e['type']=='static': static(e['t'])
 # ambience bed
 amb=np.zeros(N)
 brown=np.cumsum(rng.standard_normal(N)); brown=hp(brown,20); brown/=np.abs(brown).max()

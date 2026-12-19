@@ -1,0 +1,198 @@
+{
+ "motel": {
+  "plates": [
+   "the-ninth-door_motel_night"
+  ],
+  "fog": {
+   "dens": 0.3,
+   "col": [
+    44,
+    46,
+    60
+   ],
+   "speed": 12
+  },
+  "outside": true,
+  "push": 0.07,
+  "drift": 1.5,
+  "lift": 3,
+  "gain": 1.25
+ },
+ "office": {
+  "plates": [
+   "the-ninth-door_office_a"
+  ],
+  "push": 0.06,
+  "drift": 2.0,
+  "lift": 4,
+  "gain": 1.35,
+  "tick": true
+ },
+ "walk": {
+  "plates": [
+   "the-ninth-door_walk_8"
+  ],
+  "fog": {
+   "dens": 0.25,
+   "col": [
+    40,
+    44,
+    58
+   ],
+   "speed": 10
+  },
+  "outside": true,
+  "push": 0.07,
+  "drift": 2.0,
+  "lift": 2,
+  "gain": 1.15
+ },
+ "storm": {
+  "plates": [
+   "the-ninth-door_motel_night"
+  ],
+  "fog": {
+   "dens": 0.65,
+   "col": [
+    70,
+    74,
+    88
+   ],
+   "speed": 45
+  },
+  "outside": true,
+  "push": 0.1,
+  "drift": 3.0,
+  "lift": 2,
+  "gain": 1.2,
+  "start_zoom": 0.08
+ },
+ "count": {
+  "plates": [
+   "the-ninth-door_walk_8",
+   "the-ninth-door_walk_9"
+  ],
+  "mode": "crossfade",
+  "event": "nine",
+  "xfade": 2.5,
+  "fog": {
+   "dens": 0.25,
+   "col": [
+    40,
+    44,
+    58
+   ],
+   "speed": 10
+  },
+  "outside": true,
+  "tension": true,
+  "push": 0.14,
+  "drift": 2.0,
+  "lift": 2,
+  "gain": 1.15
+ },
+ "sign": {
+  "plates": [
+   "the-ninth-door_sign_on",
+   "the-ninth-door_sign_off"
+  ],
+  "mode": "crossfade",
+  "event": "signoff",
+  "xfade": 0.35,
+  "outside": true,
+  "tension": true,
+  "push": 0.08,
+  "drift": 2.5,
+  "lift": 2,
+  "gain": 1.2
+ },
+ "window": {
+  "plates": [
+   "the-ninth-door_office_a",
+   "the-ninth-door_office_b"
+  ],
+  "mode": "crossfade",
+  "event": "figure",
+  "xfade": 1.2,
+  "shake": 8,
+  "push": 0.12,
+  "drift": 2.0,
+  "lift": 4,
+  "gain": 1.35,
+  "tension": true,
+  "tick": true
+ },
+ "keys": {
+  "plates": [
+   "the-ninth-door_keys_a",
+   "the-ninth-door_keys_b"
+  ],
+  "mode": "crossfade",
+  "event": "key",
+  "xfade": 2.5,
+  "push": 0.1,
+  "drift": 1.5,
+  "lift": 4,
+  "gain": 1.4,
+  "tension": true
+ },
+ "dawn": {
+  "plates": [
+   "the-ninth-door_motel_dawn"
+  ],
+  "fog": {
+   "dens": 0.35,
+   "col": [
+    168,
+    170,
+    178
+   ],
+   "speed": 8
+  },
+  "outside": true,
+  "push": 0.05,
+  "drift": 1.0,
+  "lift": 0,
+  "gain": 1.0
+ },
+ "again": {
+  "plates": [
+   "the-ninth-door_walk_9e",
+   "the-ninth-door_walk_9w"
+  ],
+  "mode": "crossfade",
+  "event": "wave",
+  "xfade": 2.0,
+  "outside": true,
+  "tension": true,
+  "push": 0.12,
+  "drift": 2.0,
+  "lift": 2,
+  "gain": 1.15
+ },
+ "deskkey": {
+  "plates": [
+   "the-ninth-door_deskkey"
+  ],
+  "push": 0.12,
+  "drift": 1.5,
+  "lift": 4,
+  "gain": 1.4,
+  "tension": true,
+  "tick": true
+ },
+ "gone": {
+  "plates": [
+   "the-ninth-door_office_b",
+   "the-ninth-door_office_a"
+  ],
+  "mode": "progress",
+  "push": 0.05,
+  "drift": 2.0,
+  "lift": 4,
+  "gain": 1.35,
+  "tension": true,
+  "tick": true,
+  "start_zoom": 0.14
+ }
+}

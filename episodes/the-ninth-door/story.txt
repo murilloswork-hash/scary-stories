@@ -1,0 +1,93 @@
+TITLE: The Ninth Door
+SHOT motel
+The Evergreen Motel has eight rooms. It says so right on the sign. Eight rooms, color TV, hot coffee in the office.
+I took the night shift in November, because it paid cash, and because nobody on a two-lane highway in the dead of winter needs much from a night clerk.
+Most nights, I didn't see a single car.
+SHOT office
+The owner, Mister Hale, trained me for exactly one evening. He showed me the register, the coffee machine, and the board where the room keys hang.
+Then he walked me to the window, and pointed at the row of doors across the lot.
+He said, there's only one rule. At midnight, you go out and count the doors.
+If you count eight, come back inside and have a coffee.
+If you count nine, turn off the vacancy sign, lock the office, and do not give anybody the key to room nine.
+I laughed. I said, there is no room nine.
+He didn't laugh. He said, then it should be easy.
+SHOT walk
+So every night at midnight, I put on my coat, walked out into the cold, and counted.
+One. Two. Three. Four. Five. Six. Seven. Eight.
+For six weeks, it was always eight. I decided it was a joke he played on every new clerk.
+SHOT storm
+Then came the storm.
+That night, I had exactly one guest. A trucker named Gus, who checked into room three around ten, shaking the snow off his jacket.
+At eleven thirty, he came back to the office in his socks. He asked me to tell whoever was next door to stop knocking on his wall.
+I told him he was the only guest in the building. He shrugged, and said it must be the pipes.
+SHOT count
+At midnight, the snow had almost stopped. I walked out to count.
+One. Two. Three. Gus's light was still on in three.
+!beat 0.6
+!nine
+And next to it, there was a door I had never seen before.
+It was painted the same green as all the others. It had the same brass number on it. A nine.
+!sting
+And behind its curtain, a light was on.
+I counted again. Four, five, six, seven, eight. And nine, right between three and four, like it had always been there.
+SHOT sign
+I don't remember running back. I remember my hands shaking so hard I could barely find the switch.
+!signoff
+The vacancy sign buzzed, and went dark.
+I locked the office door, sat down behind the counter, and stared at the clock.
+SHOT window
+At one forty, someone knocked on the office window.
+!knock 3
+!figure
+!beat 0.6
+A figure was standing outside the glass. Tall, in a long dark coat, with snow on its shoulders.
+I couldn't see a face. The parking lot light was right behind it.
+V: Evening. I'm in room nine.
+V: I seem to have lost my key.
+!beat 0.6
+I said, through the glass, we don't have a room nine.
+!beat 0.8
+V: You do tonight.
+!beat 0.8
+I said, I'm sorry. There's no key.
+It tilted its head, like it was listening to something far away.
+V: That's all right. Someone will let me in.
+!beat 1.0
+SHOT gone
+Then it turned, and walked back across the lot. It didn't leave a single footprint in the snow.
+SHOT keys
+I turned around to look at the key board. I don't know why. To make sure, I guess.
+Eight hooks. Seven keys. Room three's key was with Gus.
+!beat 0.6
+!key
+!sting
+And under the last hook, where the board had always been bare, there was a ninth hook. With a key hanging from it.
+The tag said nine.
+I didn't touch it. I sat on the floor behind the counter, and I didn't move until the sky turned grey.
+SHOT dawn
+In the morning, there were eight doors again.
+Gus's truck was still in the lot, buried in snow. There were no tracks around it, and no tracks to or from room three.
+Room three was unlocked. The bed was made. His key was lying on the pillow.
+When Mister Hale came in, I told him everything. He listened, and he was quiet for a very long time.
+Then he asked me, Gus heard knocking, didn't he?
+I said yes. On his wall.
+He said, then it was already in nine, waiting for a neighbor. And sooner or later, everybody opens their door.
+SHOT again
+That was three nights ago. I should have quit. I know that.
+But tonight at midnight, I went out and counted, and there were nine doors.
+!beat 0.6
+!wave
+The light was on in nine. And standing in the window, someone was waving at me.
+!beat 0.8
+It was Gus.
+SHOT deskkey
+I'm back in the office now. The door is locked. The vacancy sign is off.
+And the key to room nine is lying on the counter in front of me.
+!beat 1.0
+I don't remember taking it down.
+!beat 1.0
+!sting
+And I don't remember putting my coat back on.
+!beat 2.0
+SHOT black
+!beat 3.0

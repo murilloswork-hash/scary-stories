@@ -210,8 +210,8 @@ PlayResY: 1080
 WrapStyle: 0
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Cap,Liberation Serif,52,&H00E8ECEE,&H00FFFFFF,&H00000000,&HA0000000,0,0,0,0,100,100,1,0,1,2.5,2,2,220,220,64,1
-Style: Thing,Liberation Serif,56,&H00B8C0F0,&H00FFFFFF,&H00000000,&HA0000000,0,1,0,0,100,100,2,0,1,2.5,3,2,220,220,64,1
+Style: Cap,Liberation Serif,52,&H00F0F4F6,&H00FFFFFF,&H00000000,&H40000000,0,0,0,0,100,100,1,0,1,4,3,2,220,220,64,1
+Style: Thing,Liberation Serif,56,&H00D0D6FF,&H00FFFFFF,&H00000000,&H40000000,0,1,0,0,100,100,2,0,1,4,3,2,220,220,64,1
 Style: Title,Liberation Serif,124,&H00D8E0E6,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,6,0,1,0,6,5,100,100,0,1
 Style: Sub,Liberation Serif,40,&H0090A0A8,&H00FFFFFF,&H00000000,&H00000000,0,1,0,0,100,100,4,0,1,0,3,5,100,100,0,1
 [Events]

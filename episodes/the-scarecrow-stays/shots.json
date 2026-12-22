@@ -1,0 +1,182 @@
+{
+ "farm": {
+  "plates": [
+   "the-scarecrow-stays_farm"
+  ],
+  "fog": {
+   "dens": 0.3,
+   "col": [
+    70,
+    50,
+    44
+   ],
+   "speed": 10
+  },
+  "outside": true,
+  "push": 0.07,
+  "drift": 1.5,
+  "lift": 2,
+  "gain": 1.15
+ },
+ "day": {
+  "plates": [
+   "the-scarecrow-stays_day"
+  ],
+  "fog": {
+   "dens": 0.25,
+   "col": [
+    150,
+    150,
+    156
+   ],
+   "speed": 8
+  },
+  "outside": true,
+  "push": 0.06,
+  "drift": 1.5,
+  "lift": 0,
+  "gain": 1.0
+ },
+ "cellar": {
+  "plates": [
+   "the-scarecrow-stays_cellar_a",
+   "the-scarecrow-stays_cellar_b"
+  ],
+  "mode": "crossfade",
+  "event": "open",
+  "xfade": 3.0,
+  "push": 0.08,
+  "drift": 1.5,
+  "lift": 3,
+  "gain": 1.4,
+  "tension": true,
+  "tick": true
+ },
+ "porch": {
+  "plates": [
+   "the-scarecrow-stays_porch_a",
+   "the-scarecrow-stays_porch_b"
+  ],
+  "mode": "crossfade",
+  "event": "turn",
+  "xfade": 1.5,
+  "fog": {
+   "dens": 0.25,
+   "col": [
+    40,
+    44,
+    58
+   ],
+   "speed": 10
+  },
+  "outside": true,
+  "tension": true,
+  "push": 0.12,
+  "drift": 2.0,
+  "lift": 2,
+  "gain": 1.2
+ },
+ "call": {
+  "plates": [
+   "the-scarecrow-stays_porch_b"
+  ],
+  "outside": true,
+  "tension": true,
+  "push": 0.1,
+  "drift": 2.5,
+  "lift": 2,
+  "gain": 1.2,
+  "start_zoom": 0.13
+ },
+ "morning1": {
+  "plates": [
+   "the-scarecrow-stays_morning_mid"
+  ],
+  "fog": {
+   "dens": 0.3,
+   "col": [
+    150,
+    152,
+    158
+   ],
+   "speed": 6
+  },
+  "outside": true,
+  "push": 0.06,
+  "drift": 1.0,
+  "lift": 0,
+  "gain": 1.0
+ },
+ "morning2": {
+  "plates": [
+   "the-scarecrow-stays_morning_near"
+  ],
+  "outside": true,
+  "push": 0.09,
+  "drift": 1.0,
+  "lift": 0,
+  "gain": 1.0,
+  "tension": true
+ },
+ "window": {
+  "plates": [
+   "the-scarecrow-stays_window_a",
+   "the-scarecrow-stays_window_b"
+  ],
+  "mode": "crossfade",
+  "event": "face",
+  "xfade": 0.8,
+  "shake": 8,
+  "push": 0.1,
+  "drift": 2.0,
+  "lift": 1,
+  "gain": 1.05,
+  "tension": true,
+  "tick": true
+ },
+ "point": {
+  "plates": [
+   "the-scarecrow-stays_window_b",
+   "the-scarecrow-stays_window_c"
+  ],
+  "mode": "crossfade",
+  "event": "point",
+  "xfade": 2.0,
+  "push": 0.12,
+  "drift": 1.5,
+  "lift": 1,
+  "gain": 1.05,
+  "tension": true,
+  "start_zoom": 0.1
+ },
+ "behind": {
+  "plates": [
+   "the-scarecrow-stays_behind_a",
+   "the-scarecrow-stays_behind_b"
+  ],
+  "mode": "crossfade",
+  "event": "behind",
+  "xfade": 2.5,
+  "push": 0.1,
+  "drift": 1.5,
+  "lift": 3,
+  "gain": 1.4,
+  "tension": true,
+  "tick": true
+ },
+ "away": {
+  "plates": [
+   "the-scarecrow-stays_window_c",
+   "the-scarecrow-stays_window_d"
+  ],
+  "mode": "crossfade",
+  "event": "away",
+  "xfade": 2.5,
+  "push": 0.08,
+  "drift": 1.5,
+  "lift": 1,
+  "gain": 1.05,
+  "tension": true,
+  "start_zoom": 0.06
+ }
+}

@@ -1,0 +1,79 @@
+TITLE: The Scarecrow Stays
+SHOT farm
+The farm came with a scarecrow. It was written right into the sale. Three words, in the middle of the paperwork. The scarecrow stays.
+I bought the old Ames place at a bank auction in October, sight unseen, because it was cheap, and because after the year I'd had, forty acres of nothing sounded like peace.
+The field was already harvested. Just stubble and frost. And out in the field, on a cedar post, the scarecrow. Burlap head. Stitched black eyes. An old barn coat, buttoned to the throat.
+It faced the road, arms out, like it was telling the road to stop.
+SHOT day
+On my third day, a pickup pulled up by the mailbox. My nearest neighbor, Walt, from two miles down. He brought me a pie, and a warning.
+He said, did Ames ever tell you about the scarecrow?
+I said I'd never met Ames. Nobody had seen him in about a year.
+Walt nodded at the field. He said, it faces the road, because trouble comes up the road. That's what Ames always said. If you ever see it facing the house, you call me. Day or night.
+I laughed. He didn't. He wrote his number on the lid of the pie box.
+SHOT cellar
+The house was old, and it made old house noises. Pipes. Wind. Footsteps that weren't footsteps.
+And the cellar door. I'd close it every night, and some mornings, it would be open. Just a few inches.
+!open
+I told myself it was a draft. Old houses breathe.
+SHOT porch
+Every night before bed, I'd step out onto the porch and check on the scarecrow. Feeling silly. Doing it anyway.
+Its back to me. Facing the road. Every night, for three weeks.
+Then came the first hard frost of November. I stepped out with my tea, and looked across the field.
+!beat 0.8
+!turn
+!sting
+It was facing the house.
+Same post. Same coat. But the burlap face was turned toward me now, and those stitched eyes were looking right at my front door.
+SHOT call
+I called Walt. It rang for a long time. When he picked up, he didn't say hello. He just said, it turned, didn't it?
+He told me to lock the doors and pull the curtains. Don't go out to it, and whatever happens, don't take it down. He said he'd come at first light.
+SHOT morning1
+Walt never came. When I called him back, the phone just rang, and rang.
+But when the sun came up, I looked out the window, and the scarecrow wasn't in the middle of the field anymore.
+It was halfway to the house. Post and all. Standing in the stubble like it had always been there.
+And there were no tracks in the frost. Not one.
+SHOT morning2
+The next morning, it was at the fence. Right at the edge of the yard. Close enough that I could see the frost on its coat, and the thread pulled tight across its eyes.
+I decided I was done. Walt or no Walt, I was going to drag that thing out to the road, and burn it.
+I'd do it in the morning. I just had to get through one more night.
+SHOT window
+I couldn't sleep. At three in the morning, I went down to the kitchen for a glass of water. I didn't turn on the big light. Just the little one over the stove.
+I was standing at the sink when something scraped across the glass.
+!beat 0.6
+!face
+!sting
+The scarecrow was outside the window.
+Pressed right up against the glass. Its burlap face so close, I could see the straw poking through the stitches.
+I couldn't scream. I couldn't move. I just stood there, frozen, and it stood there, looking in.
+SHOT point
+Then, slowly, with a dry, crackling sound, it lifted one arm.
+!point
+It wasn't reaching for me. It was pointing.
+Past me. Over my shoulder.
+!beat 0.8
+And all at once, I understood what Walt had been trying to tell me. Trouble comes up the road. That's why it faced the road.
+And if it ever turns to face the house, it's because the trouble is already inside.
+!beat 0.6
+It was never coming for me. It was coming to warn me. A little closer every night. As close as it could get.
+SHOT behind
+Behind me, very softly, the cellar door creaked open.
+!beat 1.0
+!behind
+I didn't turn around. I didn't have to. In the black glass of the window, I could see it.
+Something tall and thin, stooped under the doorframe, at the top of the cellar stairs. It had been down there the whole time. Every inch that door was open. Every footstep that wasn't a footstep.
+!beat 0.6
+V: Don't mind him.
+!beat 0.6
+V: Ames always did worry too much.
+!beat 1.0
+SHOT away
+Outside, the scarecrow slowly lowered its arm.
+!beat 0.8
+!away
+And then it turned around, to face the road again.
+!beat 1.0
+!sting
+Like it was already waiting for whoever buys the farm next.
+!beat 2.0
+SHOT black
+!beat 3.0

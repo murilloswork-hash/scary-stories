@@ -1,0 +1,81 @@
+TITLE: The Night Lift
+SHOT resort
+Every night, after the last skier was down, I used to run the chairlift one more time. Empty.
+And one night last February, a chair came down full.
+Pine Hollow is a tiny ski hill. One lodge, two runs, and an old double chairlift that's been turning since nineteen sixty-eight. If the chairs sit still overnight, ice locks up the cable. So after closing, someone runs the lift for one full loop, and watches every chair come down.
+That someone was me. Night operator. Alone in a little hut at the bottom of the lift, in a red operator's coat with my name stitched on the pocket.
+SHOT card
+On my first night, Gus, the old lift mechanic, wrote the rules on a card for me. He'd kept that lift running for forty years.
+Run it empty after close. If a chair comes down full, do not stop the lift. Let it go around.
+I asked him, "Full of what?" He just tapped the card.
+He said, "They never get off down here." Then, "Don't let them."
+SHOT line
+For two months, every chair came down empty. Seventy-two chairs, one after another, swinging out of the dark with snow on the seats.
+Then came the big storm in February. The hill closed early, and I started the empty loop, and stood at the window, watching the chairs come down out of the snow.
+!beat 0.8
+!rider
+!sting
+One of them wasn't empty.
+Far up the line, someone was sitting in a chair. Hunched over. Perfectly still. No skis. Just a dark shape, with snow piling up on its shoulders.
+SHOT ramp
+I told myself it was a skier who'd missed the last sweep. Someone frozen. Someone who needed help.
+My hand was on the big red stop button. Every part of me wanted to push it.
+But I looked at the card, and I let it come.
+!pass
+The chair swung around the bull wheel, right past my window.
+It was a man, in an old canvas ski jacket, the kind nobody has worn in fifty years. His face was grey. His eyes were open. And they followed me, the whole way around.
+He didn't get off. He just rode back up, into the storm.
+SHOT radio
+I radioed Gus. He didn't ask what happened. He just said, "Did you stop it?"
+I said no. He let out a long breath, and said, "Good." Then, "Never stop it."
+SHOT hut
+After that, the man came down every time it stormed. Same chair. Same jacket. Always riding down, always going around, always going back up.
+I got used to him. That's the worst part. I almost got used to him.
+Then one night in March, in the middle of the empty loop, the power went out.
+SHOT dark
+!clunk
+The lift stopped. Every chair on the mountain stopped at once, swaying on the cable.
+And I knew, before I even looked, which chair had stopped at the bottom.
+SHOT stopped
+He was right outside my window. Hanging over the snow, swinging gently in the wind.
+In the dark, I watched him slowly lift his head, and look at me.
+!beat 0.8
+V: Thank you.
+!beat 0.6
+!down
+!sting
+And then he climbed down.
+SHOT engine
+There's a backup engine under the control panel, with a pull cord. Gus showed me once. I dropped to the floor and pulled. It coughed, and died.
+Behind me, I heard boots crunching through the snow. Slow. Coming closer.
+I pulled again. Nothing.
+!beat 0.6
+SHOT door
+The door opened. I felt the cold come in behind me.
+!beat 0.8
+I don't remember the rest. Not really. I remember the engine roaring.
+!clunk
+I remember the lift jerking forward, and a chair swinging around the wheel, and climbing away up the mountain.
+And I remember sitting on the floor until the sun came up, so cold.
+SHOT tracks
+Gus found me in the morning. He went outside, and stood for a long time, looking at the snow under the lift.
+There were two lines of footprints. One came from where the chair had stopped, to my door. Big, heavy boots.
+The other went from my door, back to the chair. Smaller. My size.
+!beat 0.8
+Gus came back inside. He asked me my mother's name. My birthday. What I had for dinner. I answered every question.
+He nodded. But he never turned his back on me again.
+SHOT ending
+I work days now. Gus runs the empty loop himself.
+He says the man in the canvas jacket never came back. But every time it storms, one chair still comes down full.
+!beat 0.6
+!woman
+A woman, in a red operator's coat, with a name stitched on the pocket. Pounding on the safety bar. Screaming at him to stop the lift.
+!beat 1.0
+He never does.
+!beat 0.6
+SHOT final
+!sting
+Good. I like it down here.
+!beat 2.0
+SHOT black
+!beat 3.0

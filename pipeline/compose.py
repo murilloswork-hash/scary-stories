@@ -108,6 +108,19 @@ def getz(n):
     return cache[k]
 
 SPEC=json.load(open('shots.json')) if os.path.exists('shots.json') else {}
+# ---------- falling snow (shots.json "snow": {"n":..,"speed":..,"wind":..,"size":..,"alpha":..,"rect":[x0,y0,x1,y1]}) ----------
+_SR=np.random.default_rng(11); SNOW=_SR.random((900,5)).astype(np.float32)   # x, y, depth, phase, wobble
+def snow(img, T, cfg):
+    n=int(cfg.get('n',450)); sp=cfg.get('speed',110.0); wind=cfg.get('wind',25.0); sz=cfg.get('size',2.2); al=cfg.get('alpha',0.75)
+    x0,y0,x1,y1=cfg.get('rect',[0,0,W,H]); ww=x1-x0; hh=y1-y0
+    over=img.copy()
+    for k in range(min(n,len(SNOW))):
+        fx,fy,dp,ph,wb=SNOW[k]; z=0.35+0.65*dp            # nearer flakes are bigger and faster
+        y=(fy*hh+T*sp*z)%hh+y0
+        x=(fx*ww+T*wind*z+18*z*math.sin(T*(0.6+wb)+ph*6.3))%ww+x0
+        r=max(1,int(round(sz*z*z*1.6))); c=int(190+60*dp)
+        cv2.circle(over,(int(x),int(y)),r,(c,c,c),-1,cv2.LINE_AA)
+    return cv2.addWeighted(img,1-al,over,al,0)
 def generic(name, t, T, dur, p):
     s=SPEC[name]; pl=s['plates']; mode=s.get('mode','static')
     if mode=='crossfade':          # plate 0 -> plate 1 when an event happens
@@ -122,6 +135,7 @@ def generic(name, t, T, dur, p):
     if 'ripple' in s: img=ripple(img,T,s['ripple'],s.get('ripple_amp',2.0))
     if 'fog' in s and getz(pl[0]) is not None:
         f=s['fog']; img=fog(img,getz(pl[0]),T,f.get('dens',0.5),tuple(f.get('col',[58,52,46])),f.get('speed',15))
+    if 'snow' in s: img=snow(img,T,s['snow'])
     sc=1.0+s.get('start_zoom',0.02)+s.get('push',0.06)*smooth(p); pan=s.get('pan',[0,0])
     dx,dy=shake(T,s['shake']) if s.get('shake') else (0.0,0.0); ddx,ddy=drift(T,s.get('drift',2.0))
     img=xform(img,sc,dx+ddx+pan[0]*smooth(p),dy+ddy+pan[1]*smooth(p))

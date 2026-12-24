@@ -1,0 +1,305 @@
+{
+ "resort": {
+  "plates": [
+   "the-night-lift_resort"
+  ],
+  "fog": {
+   "dens": 0.3,
+   "col": [
+    70,
+    64,
+    86
+   ],
+   "speed": 8
+  },
+  "snow": {
+   "n": 260,
+   "speed": 70,
+   "wind": 18,
+   "size": 2.0,
+   "alpha": 0.6
+  },
+  "outside": true,
+  "machine": true,
+  "push": 0.07,
+  "drift": 1.5,
+  "lift": 2,
+  "gain": 1.1
+ },
+ "line": {
+  "plates": [
+   "the-night-lift_line_a",
+   "the-night-lift_line_b"
+  ],
+  "mode": "crossfade",
+  "event": "rider",
+  "xfade": 1.2,
+  "fog": {
+   "dens": 0.35,
+   "col": [
+    40,
+    46,
+    62
+   ],
+   "speed": 18
+  },
+  "snow": {
+   "n": 600,
+   "speed": 150,
+   "wind": 70,
+   "size": 2.6,
+   "alpha": 0.75
+  },
+  "outside": true,
+  "machine": true,
+  "tension": true,
+  "push": 0.14,
+  "drift": 1.5,
+  "lift": 3,
+  "gain": 1.35
+ },
+ "ramp": {
+  "plates": [
+   "the-night-lift_ramp_a",
+   "the-night-lift_ramp_b"
+  ],
+  "mode": "crossfade",
+  "event": "pass",
+  "xfade": 1.0,
+  "snow": {
+   "n": 380,
+   "speed": 130,
+   "wind": 60,
+   "size": 2.2,
+   "alpha": 0.6,
+   "rect": [
+    460,
+    170,
+    1900,
+    870
+   ]
+  },
+  "machine": true,
+  "tension": true,
+  "push": 0.1,
+  "drift": 1.5,
+  "lift": 2,
+  "gain": 1.1
+ },
+ "radio": {
+  "plates": [
+   "the-night-lift_ramp_a"
+  ],
+  "machine": true,
+  "tick": true,
+  "push": 0.06,
+  "drift": 1.5,
+  "lift": 2,
+  "gain": 1.1,
+  "start_zoom": 0.1,
+  "snow": {
+   "n": 300,
+   "speed": 110,
+   "wind": 50,
+   "size": 2.2,
+   "alpha": 0.55,
+   "rect": [
+    460,
+    170,
+    1900,
+    870
+   ]
+  }
+ },
+ "hut": {
+  "plates": [
+   "the-night-lift_hut_a"
+  ],
+  "machine": true,
+  "tick": true,
+  "push": 0.08,
+  "drift": 1.5,
+  "lift": 2,
+  "gain": 1.1,
+  "snow": {
+   "n": 220,
+   "speed": 90,
+   "wind": 30,
+   "size": 2.0,
+   "alpha": 0.5,
+   "rect": [
+    700,
+    190,
+    1720,
+    700
+   ]
+  }
+ },
+ "dark": {
+  "plates": [
+   "the-night-lift_hut_b"
+  ],
+  "tension": true,
+  "push": 0.1,
+  "drift": 2.0,
+  "lift": 3,
+  "gain": 1.25,
+  "start_zoom": 0.05,
+  "snow": {
+   "n": 220,
+   "speed": 90,
+   "wind": 30,
+   "size": 2.0,
+   "alpha": 0.45,
+   "rect": [
+    700,
+    190,
+    1720,
+    700
+   ]
+  }
+ },
+ "stopped": {
+  "plates": [
+   "the-night-lift_stopped_a",
+   "the-night-lift_stopped_b"
+  ],
+  "mode": "crossfade",
+  "event": "down",
+  "xfade": 1.5,
+  "snow": {
+   "n": 260,
+   "speed": 80,
+   "wind": 25,
+   "size": 2.2,
+   "alpha": 0.5,
+   "rect": [
+    470,
+    120,
+    1920,
+    790
+   ]
+  },
+  "outside": true,
+  "tension": true,
+  "push": 0.12,
+  "drift": 1.5,
+  "lift": 2,
+  "gain": 1.2
+ },
+ "engine": {
+  "plates": [
+   "the-night-lift_hut_b"
+  ],
+  "tension": true,
+  "tick": true,
+  "push": 0.1,
+  "drift": 2.5,
+  "lift": 3,
+  "gain": 1.25,
+  "start_zoom": 0.18,
+  "pan": [
+   -60,
+   30
+  ]
+ },
+ "door": {
+  "plates": [
+   "the-night-lift_door"
+  ],
+  "outside": true,
+  "tension": true,
+  "push": 0.12,
+  "drift": 2.0,
+  "lift": 6,
+  "gain": 1.75,
+  "snow": {
+   "n": 120,
+   "speed": 60,
+   "wind": 120,
+   "size": 2.0,
+   "alpha": 0.5,
+   "rect": [
+    800,
+    110,
+    1140,
+    880
+   ]
+  }
+ },
+ "tracks": {
+  "plates": [
+   "the-night-lift_tracks"
+  ],
+  "fog": {
+   "dens": 0.25,
+   "col": [
+    150,
+    148,
+    160
+   ],
+   "speed": 6
+  },
+  "outside": true,
+  "push": 0.09,
+  "drift": 1.0,
+  "lift": 0,
+  "gain": 1.0
+ },
+ "ending": {
+  "plates": [
+   "the-night-lift_line_a",
+   "the-night-lift_line_c"
+  ],
+  "mode": "crossfade",
+  "event": "woman",
+  "xfade": 1.5,
+  "fog": {
+   "dens": 0.35,
+   "col": [
+    40,
+    46,
+    62
+   ],
+   "speed": 18
+  },
+  "snow": {
+   "n": 600,
+   "speed": 150,
+   "wind": 70,
+   "size": 2.6,
+   "alpha": 0.75
+  },
+  "outside": true,
+  "machine": true,
+  "tension": true,
+  "push": 0.16,
+  "drift": 1.5,
+  "lift": 3,
+  "gain": 1.35
+ },
+ "final": {
+  "plates": [
+   "the-night-lift_hut_a"
+  ],
+  "tick": true,
+  "push": 0.12,
+  "drift": 1.0,
+  "lift": 2,
+  "gain": 1.1,
+  "start_zoom": 0.04,
+  "snow": {
+   "n": 220,
+   "speed": 90,
+   "wind": 30,
+   "size": 2.0,
+   "alpha": 0.5,
+   "rect": [
+    700,
+    190,
+    1720,
+    700
+   ]
+  }
+ }
+}

@@ -46,6 +46,14 @@ def static(t0,dur=1.6,gain=0.22):
     y=x*am*e; y/=np.abs(y).max(); s=int(t0*SR); sfx[s:s+n]+=y[:len(sfx)-s]*gain
 for e in d['events']:
     if e['type']=='static': static(e['t'])
+# heavy machinery stopping/starting (!clunk): low thud + ringing steel
+def clunk(t0,gain=0.5):
+    n=int(2.5*SR); tt=np.arange(n)/SR
+    thud=np.sin(2*np.pi*48*tt)*np.exp(-tt*6)+lp(rng.standard_normal(n),300)*np.exp(-tt*25)*0.8
+    ring=sum(a*np.sin(2*np.pi*f*tt)*np.exp(-tt*dc) for f,a,dc in ((311,0.35,2.2),(487,0.25,2.8),(733,0.18,3.5),(1190,0.1,4.5)))
+    y=thud+ring; y=fftconvolve(y,ir)[:n]; y/=np.abs(y).max(); s=int(t0*SR); sfx[s:s+n]+=y[:len(sfx)-s]*gain
+for e in d['events']:
+    if e['type']=='clunk': clunk(e['t'])
 # ambience bed
 amb=np.zeros(N)
 brown=np.cumsum(rng.standard_normal(N)); brown=hp(brown,20); brown/=np.abs(brown).max()
@@ -73,6 +81,12 @@ amb+= drone*(0.03+0.07*tension)*mask([s['name'] for s in d['shots'] if s['name']
 tick=np.zeros(N); tk=hp(rng.standard_normal(int(0.012*SR)),2500)*np.exp(-np.linspace(0,8,int(0.012*SR)))
 for s in range(0,N-SR,SR): tick[s:s+len(tk)]+=tk*(1 if (s//SR)%2 else 0.7)
 amb+= tick*0.05*mask(['door2','door3','hallway','kitchen']+tagged('tick'))
+# running lift machinery (shots tagged "machine"): motor hum + a chair clacking over the wheel every few seconds
+mh=(np.sin(2*np.pi*60*tt)+0.6*np.sin(2*np.pi*120*tt)+0.25*np.sin(2*np.pi*180*tt))*(0.8+0.2*np.sin(2*np.pi*0.4*tt))
+clk=np.zeros(N); ck=bp(rng.standard_normal(int(0.08*SR)),400,3000)*np.exp(-np.linspace(0,10,int(0.08*SR)))
+for s0 in range(int(1.3*SR),N-SR,int(4.7*SR)):
+    clk[s0:s0+len(ck)]+=ck; s1=s0+int(0.22*SR); clk[s1:s1+len(ck)]+=ck*0.6
+amb+= (mh*0.02+clk*0.12)*mask(tagged('machine'),0.6)
 fade=np.ones(N); fi=int(3*SR); fade[:fi]=np.linspace(0,1,fi)
 amb*=fade
 V=np.zeros(N); V[:len(nar)]+=nar; V[:len(th)]+=th

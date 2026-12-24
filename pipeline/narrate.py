@@ -14,16 +14,19 @@ def push(nar, th):
     n=max(len(nar),len(th)); a=np.zeros(n,np.float32); b=np.zeros(n,np.float32); a[:len(nar)]=nar; b[:len(th)]=th
     voice.append(a); thing.append(b); t+=n/sr
 def sil(s): push(np.zeros(int(sr*s),np.float32), np.zeros(0,np.float32))
-def say(txt, v=NV, sp=NS, lang=NL):
+def say(txt, v=NV, sp=None, lang=NL):
+    sp=sp or NS
     s,_=k.create(txt,voice=v,speed=sp,lang=lang); return s.astype(np.float32)
-sil(5.8)   # title card plays alone first
+VERT=bool(os.environ.get("VERT"))
+if VERT: NS=0.97
+sil(0.15 if VERT else 5.8)   # title card plays alone first (episodes)
 for ln in lines:
     ln=ln.strip()
     if not ln: continue
     if ln.startswith("TITLE:"):
         title=ln[6:].strip(); continue
     if ln.startswith("SHOT"):
-        shots.append({"name":ln.split()[1],"start":t}); sil(0.5); continue
+        shots.append({"name":ln.split()[1],"start":t}); sil(0.08 if VERT else 0.5); continue
     if ln.startswith("!"):
         p=ln[1:].split()
         if p[0]=="beat": sil(float(p[1])); continue
@@ -39,8 +42,8 @@ for ln in lines:
         s=say(s_)
         segs.append({"text":s_,"start":t,"end":t+len(s)/sr})
         push(s,np.zeros(0,np.float32))
-        w=len(s_.split()); sil(0.35 if w>6 else 0.6)
-    sil(0.35)
+        w=len(s_.split()); sil((0.16 if w>6 else 0.26) if VERT else (0.35 if w>6 else 0.6))
+    sil(0.08 if VERT else 0.35)
 sil(1.0)
 A=np.concatenate(voice); B=np.concatenate(thing)
 sf.write(out+"_nar.wav",A,sr); sf.write(out+"_thing.wav",B,sr)

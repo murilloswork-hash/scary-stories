@@ -9,7 +9,7 @@ pipeline/make_episode.sh story.txt "Card line 1|Card line 2|Card line 3|Card lin
 python3 pipeline/finalize.py $WORK/master.mp4 HOOK_START HOOK_DUR $WORK/final.mp4   # cold open + upload encode
 cd $WORK && python3 /home/claude/scary-stories/pipeline/qa.py episode final.mp4        # must print RESULT: PASS
 python3 pipeline/thumb.py $WORK/plates/PLATE.png - "NEVER OPEN FOR *THREE*" $WORK/thumb.jpg
-python3 pipeline/short.py $WORK/master.mp4 START DUR "Headline for the Short" $WORK/short.mp4
+pipeline/make_short.sh short.txt "HEADLINE" $WORK/short.mp4
 ```
 
 The full posting procedure is in `../PROCEDURE.md`.
@@ -55,6 +55,33 @@ Put `$WORK/shots.json` next to the run. Any shot name in it overrides the librar
 - Sound tags: `outside` (wind), `lake` and `lake_far` (water), `tension` (rising drone), `tick` (clock).
 
 The opening shot always carries the title card for its first 5.3 seconds; narration starts after it.
+
+## Camera depth (use on every new plate)
+
+Call `render_disp(OUT+name+'_d.png', near)` right after `render(...)`, with the camera and scene unchanged. `near` = distance in metres to the closest important object. If `<plate>_d.png` exists, compose.py splits the plate into depth layers and moves a real camera through it. Control it in shots.json:
+
+`"move": {"x": 24, "y": 0, "dolly": 0.08, "sway": 6}`: sideways/vertical travel in px and forward push for the nearest object. Keep `x` within ±45 and `dolly` ≤ 0.12, or the painted-in background behind objects starts to show. Alternate directions between shots. `"cuts"` overrides the depth split points.
+With a `_d.png`, fog needs no `_z.png` (`"fog": {"near": 0.5, ...}`) and snow takes `"behind": 0.45`, which draws it only on things farther than that disparity (for example outside a window).
+
+## People: always use human.py
+
+`from human import human, blend, remove` gives real anatomical adults (CC0 MakeHuman meshes). Never build people from spheres, cylinders and boxes. Bodies, poses, outfits and hair are listed at the top of `blender/human.py`. Place with `loc` and `yaw` (faces -y at yaw 0). Light faces with one narrow cold SPOT from low or from the side, keep the rest dark, and add a rim light from behind. `eyes='pale'` reads as dead; `head=(turn,nod,tilt)`. Seated figures: `loc` is the seat point.
+
+## Animated figures
+
+`render_anim(OUT+'name', step, n, box, near, fps=11)` renders a moving figure inside a box of the frame; `step(k)` removes and rebuilds the figure using `blend(pose_a, pose_b, t)`. In shots.json: `"anim": "name", "anim_event": "lift"`, then `!lift` in the story starts it. About 15 s per frame, so use 20–26 frames. Use it on the main scare: a head lifting, turning, tilting, a hand reaching. Working example: `episodes/the-night-lift/short_scenes.py` (`window`).
+
+## Vertical Shorts
+
+A Short has its **own script, own vertical renders and own shots file**. It is never a crop of the episode.
+
+```bash
+VERT=1 OUT=$WORK/vplates/ PCT=80 SAMP=14 python3 episodes/<slug>/short_scenes.py <shots>
+cp episodes/<slug>/short_shots.json $WORK/short_shots.json
+pipeline/make_short.sh episodes/<slug>/short.txt "3-5 WORD HEADLINE" $WORK/short.mp4
+```
+
+VERT=1 makes 1080x1920 plates (lens values are relative to the narrow width, so use 60–100 mm for people). Captions are automatic, big, and timed in 2–4 word groups at two-thirds height: keep faces in the upper half.
 
 ## Library shots (at most 3 per episode)
 

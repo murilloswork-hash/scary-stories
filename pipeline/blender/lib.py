@@ -4,7 +4,7 @@ def reset():
     bpy.ops.wm.read_factory_settings(use_empty=True)
     if '_protos' in globals(): _protos.clear()
     sc=bpy.context.scene; sc.render.engine='CYCLES'; sc.cycles.device='CPU'
-    sc.render.resolution_x=1920; sc.render.resolution_y=1080; import os; sc.render.resolution_percentage=int(os.environ.get('PCT','100'))
+    import os; VT=bool(os.environ.get('VERT')); sc.render.resolution_x,sc.render.resolution_y=(1080,1920) if VT else (1920,1080); sc.render.resolution_percentage=int(os.environ.get('PCT','100'))
     sc.cycles.samples=48; sc.cycles.use_denoising=True
     try: sc.cycles.denoiser='OPENIMAGEDENOISE'
     except: pass
@@ -85,7 +85,7 @@ def forest(area, n, hmin, hmax, m, seed=1, avoid=None):
         o=bpy.data.objects.new('tree',ps[r.randrange(len(ps))]); bpy.context.collection.objects.link(o)
         s=r.uniform(hmin,hmax)/10; o.scale=(s*r.uniform(.85,1.15),s*r.uniform(.85,1.15),s); o.location=(x,y,0); o.rotation_euler=(0,0,r.uniform(0,6.3))
 def cam(loc, look, lens=35, dof=None, fstop=2.8):
-    bpy.ops.object.camera_add(location=loc); c=bpy.context.object
+    bpy.ops.object.camera_add(location=loc); c=bpy.context.object; c.data.sensor_fit='HORIZONTAL'
     d=Vector(look)-Vector(loc); c.rotation_euler=d.to_track_quat('-Z','Y').to_euler(); c.data.lens=lens
     if dof: c.data.dof.use_dof=True; c.data.dof.focus_distance=dof; c.data.dof.aperture_fstop=fstop
     bpy.context.scene.camera=c; return c
@@ -147,3 +147,32 @@ def project(pts):
     for p in pts:
         v=world_to_camera_view(sc,sc.camera,Vector(p)); out.append((v.x*1920,(1-v.y)*1080))
     return out
+
+def render_disp(path, near=1.5):
+    """Parallax map for compose.py: brightness = near/distance (16-bit). near = distance in metres of the closest important object."""
+    sc=bpy.context.scene; vl=bpy.context.view_layer
+    m=bpy.data.materials.new('disp'); m.use_nodes=True; nt=m.node_tree; nt.nodes.clear()
+    cd=nt.nodes.new('ShaderNodeCameraData'); dv=nt.nodes.new('ShaderNodeMath'); dv.operation='DIVIDE'; dv.inputs[0].default_value=near; dv.use_clamp=True
+    em=nt.nodes.new('ShaderNodeEmission'); out=nt.nodes.new('ShaderNodeOutputMaterial')
+    nt.links.new(cd.outputs['View Z Depth'],dv.inputs[1]); nt.links.new(dv.outputs[0],em.inputs['Color']); nt.links.new(em.outputs[0],out.inputs['Surface'])
+    vl.material_override=m; bg=sc.world.node_tree.nodes['Background']; L=sc.world.node_tree.links
+    old=(bg.inputs['Strength'].default_value,sc.view_settings.view_transform,sc.view_settings.look,sc.cycles.samples,sc.cycles.use_denoising,sc.render.image_settings.color_depth,sc.render.image_settings.color_mode)
+    bg.inputs['Strength'].default_value=0
+    try: sc.view_settings.look='None'
+    except Exception: pass
+    sc.view_settings.view_transform='Raw'; sc.cycles.samples=4; sc.cycles.use_denoising=False; sc.render.image_settings.color_depth='16'; sc.render.image_settings.color_mode='BW'
+    sc.render.filepath=path; bpy.ops.render.render(write_still=True)
+    vl.material_override=None; bg.inputs['Strength'].default_value=old[0]; sc.view_settings.view_transform=old[1]
+    try: sc.view_settings.look=old[2]
+    except Exception: pass
+    sc.cycles.samples,sc.cycles.use_denoising=old[3],old[4]; sc.render.image_settings.color_depth=old[5]; sc.render.image_settings.color_mode=old[6]
+def render_anim(prefix, step, n, box, near, fps=12):
+    """Animated figure: renders only the box (x0,y0,x1,y1 as 0..1 from the top left) for n frames.
+    step(k) must rebuild the moving parts for frame k. Writes <prefix>_f000.png... and <prefix>_anim.json for compose.py ("anim")."""
+    import json
+    sc=bpy.context.scene; r=sc.render; r.use_border=True; r.use_crop_to_border=True
+    r.border_min_x,r.border_max_x,r.border_min_y,r.border_max_y=box[0],box[2],1-box[3],1-box[1]
+    for k in range(n):
+        step(k); render(f'{prefix}_f{k:03d}.png'); render_disp(f'{prefix}_f{k:03d}_d.png',near); print('ANIM',k,flush=True)
+    r.use_border=False; r.use_crop_to_border=False
+    json.dump({'box':box,'n':n,'fps':fps},open(prefix+'_anim.json','w'))

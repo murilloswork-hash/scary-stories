@@ -19,7 +19,9 @@ Constants: YouTube account id for Windsor.ai = `210251`. Repo = `murilloswork-ha
 3. **Story.** Write 700–950 words in first person, in the story file format from `pipeline/README.md`. Build tension steadily. Put the scariest moment roughly in the middle to late part, and end on a twist or a chilling last line. Use on-screen events (`!knock`, `!sting`, custom crossfade events) and `V:` lines where they land hardest. Proofread for typos: captions show every word.
 
 4. **New scenes (required).** At least **4 new plates (locations or views) made for this episode** in Blender. At most 3 shots may reuse library plates, and never in the same order as an earlier episode. Write `episodes/<slug>/scenes.py`, which imports from `pipeline/blender/lib.py` and `pipeline/blender/scenes.py` (helpers: `reset, mats, box, plane, pine, forest, cam, light, aim, world, skygrad, render, render_depth, door_set, cabin_set`). It renders plates to `$WORK/plates/<slug>_<name>.png`, plus `_z.png` depth for outdoor shots that should get fog. Use A/B plate pairs for events (light on/off, figure absent/present, door closed/ajar).
-   - Preview every plate first with `PCT=33 SAMP=8`, make a contact sheet, and **look at it**. Fix anything too dark to read, blown-out lights, visible light fixtures through windows, floating or intersecting objects, missing trees or ground, or a bad composition. Then render finals with `PCT=67 SAMP=20` (about 1 minute each).
+   - **Every new plate gets a depth map** (`render_disp`) and a `move` in shots.json, so the camera really travels through the scene.
+   - **People come from `human.py` only.** Never build them from primitive shapes. At least one scare per episode uses `render_anim` so the figure moves.
+   - Preview every plate first with `PCT=33 SAMP=8`, make a contact sheet, and **look at it**. Fix anything too dark to read, blown-out lights, visible light fixtures through windows, floating or intersecting objects, missing trees or ground, or a bad composition. Then render finals with `PCT=80 SAMP=16` (about 1–2 minutes each). Watch the clock: the episode should be uploaded before 18:55, so if it is past 17:30, drop to `PCT=67`.
    - Write `$WORK/shots.json` describing each shot (format in `pipeline/README.md`) and use those shot names in the story.
 
 5. **Make it.** Card lines are optional. Run `bash pipeline/make_episode.sh story.txt "<card lines or empty>" $WORK/master.mp4`. Choose a **hook**: 8–15 seconds of the scariest or most intriguing moment, not the ending and not a spoiler of the twist. Run `python3 pipeline/finalize.py $WORK/master.mp4 <start> <dur> $WORK/final.mp4`.
@@ -28,14 +30,21 @@ Constants: YouTube account id for Windsor.ai = `210251`. Repo = `murilloswork-ha
 
 7. **Thumbnail and Short.**
    - Thumbnail: `python3 pipeline/thumb.py $WORK/plates/<clean plate>.png - "2-4 WORD *HOOK*" $WORK/thumb.jpg`. Use a clean plate (no captions) and a short, punchy text with one red word.
-   - Short: `python3 pipeline/short.py $WORK/master.mp4 <start> <30-58 s> "Headline" $WORK/short.mp4`. Pick the most gripping self-contained stretch and end it on a cliffhanger. `qa.py short short.mp4` must PASS. Look at a frame.
+   - Short (**most viewers find the channel through Shorts, so give it real care**): write a separate 75–105 word script in `episodes/<slug>/short.txt`, about 35–48 s. See "Vertical Shorts" in `pipeline/README.md`.
+     - The first line is the hook, spoken over the scariest image within the first second. No introduction.
+     - Short sentences, a new shot every 4–8 s, one animated figure, and a `!sting` on the reveal.
+     - End on the cliffhanger. Never give away the episode's twist.
+     - Render 4–6 vertical plates in `episodes/<slug>/short_scenes.py`, then run `make_short.sh`. `qa.py short` must PASS.
+     - Make a sheet with one frame every 3 s **and** view 3 full-size frames. Check captions are centered and inside the frame, faces are visible on a phone, there are no torn edges around people or poles, and no blown-out white areas.
+     - If the vertical render can't be finished, fall back to `pipeline/short.py`.
 
 8. **Independent review (required).** Start a separate agent with the Agent tool that has not seen your work. Give it the paths to `story.txt`, the contact sheets, `thumb.jpg`, a frame of the Short, the QA output, `episodes.md`, and the planned title and description. Ask it to list concrete defects:
    - typos or caption errors, frames too dark or with visual glitches
    - story logic holes, a premise too similar to past episodes
    - a title or thumbnail that misleads or doesn't match the video
    - anything against YouTube policy or likely to be age-restricted
-   - anything boring in the first 30 seconds
+   - anything boring in the first 30 seconds, or a Short whose first second isn't gripping
+   - people that look like mannequins, torn edges from the camera move, captions cut off
 
    Fix every real defect, rerun the affected steps and checks, and review again if the fixes were substantial (at most 3 rounds). If a blocking defect remains, stop and post nothing.
 

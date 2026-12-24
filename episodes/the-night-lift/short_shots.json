@@ -1,0 +1,201 @@
+{
+ "glasshook": {
+  "plates": [
+   "glass"
+  ],
+  "move": {
+   "x": 22,
+   "dolly": 0.06,
+   "sway": 5
+  },
+  "lift": 4,
+  "gain": 1.6,
+  "snow": {
+   "n": 260,
+   "speed": 170,
+   "wind": 60,
+   "size": 2.4,
+   "alpha": 0.6,
+   "behind": 0.45
+  },
+  "outside": true,
+  "tension": true
+ },
+ "line": {
+  "plates": [
+   "line_a",
+   "line_b"
+  ],
+  "mode": "crossfade",
+  "event": "rider",
+  "xfade": 0.25,
+  "move": {
+   "x": 30,
+   "dolly": 0.12
+  },
+  "push": 0.1,
+  "lift": 4,
+  "gain": 1.5,
+  "fog": {
+   "dens": 0.35,
+   "col": [
+    66,
+    54,
+    44
+   ],
+   "speed": 30,
+   "near": 0.8
+  },
+  "snow": {
+   "n": 800,
+   "speed": 300,
+   "wind": 140,
+   "size": 3.2,
+   "alpha": 0.7
+  },
+  "outside": true,
+  "machine": true,
+  "tension": true
+ },
+ "ramp": {
+  "plates": [
+   "ramp"
+  ],
+  "move": {
+   "x": -42,
+   "dolly": 0.09
+  },
+  "lift": 4,
+  "gain": 1.5,
+  "fog": {
+   "dens": 0.25,
+   "col": [
+    66,
+    54,
+    44
+   ],
+   "speed": 26,
+   "near": 0.5
+  },
+  "snow": {
+   "n": 600,
+   "speed": 260,
+   "wind": 120,
+   "size": 3.0,
+   "alpha": 0.65
+  },
+  "machine": true,
+  "outside": true,
+  "tension": true,
+  "push": 0.08
+ },
+ "dark": {
+  "plates": [
+   "dark"
+  ],
+  "move": {
+   "x": 26,
+   "dolly": 0.1
+  },
+  "lift": 6,
+  "gain": 1.6,
+  "snow": {
+   "n": 420,
+   "speed": 200,
+   "wind": 70,
+   "size": 2.4,
+   "alpha": 0.6,
+   "behind": 0.32
+  },
+  "machine": true,
+  "tick": true,
+  "tension": true
+ },
+ "window": {
+  "plates": [
+   "window"
+  ],
+  "anim": "lift",
+  "anim_event": "lift",
+  "move": {
+   "x": 24,
+   "dolly": 0.12
+  },
+  "push": 0.22,
+  "lift": 5,
+  "gain": 1.7,
+  "fog": {
+   "dens": 0.22,
+   "col": [
+    66,
+    54,
+    44
+   ],
+   "speed": 16,
+   "near": 0.5
+  },
+  "snow": {
+   "n": 420,
+   "speed": 150,
+   "wind": 40,
+   "size": 2.8,
+   "alpha": 0.6
+  },
+  "outside": true,
+  "tension": true,
+  "pan": [
+   20,
+   60
+  ]
+ },
+ "engine": {
+  "plates": [
+   "dark"
+  ],
+  "start_zoom": 0.35,
+  "pan": [
+   -40,
+   -160
+  ],
+  "move": {
+   "x": -30,
+   "dolly": 0.05,
+   "sway": 12
+  },
+  "drift": 7,
+  "shake": 16,
+  "lift": 6,
+  "gain": 1.6,
+  "tick": true,
+  "tension": true
+ },
+ "glass": {
+  "plates": [
+   "glass"
+  ],
+  "start_zoom": 0.06,
+  "push": 0.16,
+  "pan": [
+   0,
+   30
+  ],
+  "move": {
+   "x": 16,
+   "dolly": 0.08,
+   "sway": 6
+  },
+  "jolt": 30,
+  "lift": 5,
+  "gain": 1.8,
+  "snow": {
+   "n": 260,
+   "speed": 170,
+   "wind": 60,
+   "size": 2.4,
+   "alpha": 0.6,
+   "behind": 0.45
+  },
+  "outside": true,
+  "tension": true
+ }
+}

@@ -87,7 +87,7 @@ clk=np.zeros(N); ck=bp(rng.standard_normal(int(0.08*SR)),400,3000)*np.exp(-np.li
 for s0 in range(int(1.3*SR),N-SR,int(4.7*SR)):
     clk[s0:s0+len(ck)]+=ck; s1=s0+int(0.22*SR); clk[s1:s1+len(ck)]+=ck*0.6
 amb+= (mh*0.02+clk*0.12)*mask(tagged('machine'),0.6)
-fade=np.ones(N); fi=int(3*SR); fade[:fi]=np.linspace(0,1,fi)
+fade=np.ones(N); fi=int((0.2 if os.environ.get('VERT') else 3)*SR); fade[:fi]=np.linspace(0,1,fi)
 amb*=fade
 V=np.zeros(N); V[:len(nar)]+=nar; V[:len(th)]+=th
 # duck ambience under voice slightly

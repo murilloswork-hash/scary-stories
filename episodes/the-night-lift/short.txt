@@ -1,0 +1,35 @@
+TITLE: The Night Lift
+SHOT glasshook
+!sting
+If a chair comes down full, never stop the lift.
+SHOT line
+I ran the chairlift at night. Every chair had to come down empty.
+Then, in a storm,
+!rider
+!sting
+one wasn't.
+SHOT ramp
+A grey man, in an old ski jacket. He stared at me the whole way around. Then he rode back up, into the dark.
+SHOT dark
+He came back every storm. And I never stopped the lift.
+Until the power went out.
+!clunk
+!beat 0.7
+SHOT window
+His chair stopped right outside my window.
+!lift
+!beat 0.5
+And slowly, he lifted his head.
+!beat 0.5
+V: Thank you.
+!beat 0.3
+Then he climbed down.
+SHOT engine
+I grabbed the pull cord for the backup engine. Nothing.
+!knock 2
+And when I looked up,
+SHOT glass
+!sting
+!beat 1.6
+he was already at the glass.
+!beat 1.6

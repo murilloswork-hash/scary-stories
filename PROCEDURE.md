@@ -1,12 +1,12 @@
 # How each scheduled run works
 
-Two scheduled tasks use this file. **Episode runs** (Mon/Wed/Fri) make and post one new full episode. **Shorts runs** (Tue/Thu/Sat/Sun) post one queued Short. Windsor.ai's free plan allows only **1 YouTube upload per day** (resets at midnight Pacific), so an episode run never uploads a Short and a Shorts run never uploads an episode.
+Two scheduled tasks use this file. **Episode runs** (Mon/Wed/Fri) make and post one new full episode. **Shorts runs** (Tue/Thu/Sat/Sun) post one queued Short. Windsor.ai's free plan allows only **1 YouTube upload per day** (resets at midnight Pacific), so an episode run never uploads a Short and a Shorts run never uploads an episode. A TikTok post worked on the same day as a YouTube upload (2026-12-24), so TikTok doesn't seem to use up that limit. Full episodes never go to TikTok.
 
 Goal: original, high-quality, catchy horror that viewers enjoy, and that stays eligible for YouTube monetization. YouTube demonetizes whole channels for "inauthentic content" (mass-produced, template-like videos with little variation), so **every episode must look and feel different**.
 
 Never post a video that has not passed every check below. If something can't be fixed, post nothing and tell the user exactly what failed.
 
-Constants: YouTube account id for Windsor.ai = `210251`. Repo = `murilloswork-hash/scary-stories`. Raw file URL = `https://raw.githubusercontent.com/murilloswork-hash/scary-stories/main/<path>`. Times are America/Los_Angeles.
+Constants: YouTube account id for Windsor.ai = `210251`. TikTok (`tiktok_organic`) account id = `_0001BvE_whLeNejc9RMWE1BNdKncEEJvXTi` ("spooky"). Repo = `murilloswork-hash/scary-stories`. Raw file URL = `https://raw.githubusercontent.com/murilloswork-hash/scary-stories/main/<path>`. Times are America/Los_Angeles.
 
 ---
 
@@ -37,7 +37,7 @@ Constants: YouTube account id for Windsor.ai = `210251`. Repo = `murilloswork-ha
      - The headline is the rule in 3–5 words. The title states the rule too.
      - Short sentences, a new shot every 3–6 s, one animated figure, and a `!sting` on the reveal.
      - End on the cliffhanger. Never give away the episode's twist.
-     - Render 4–5 vertical plates in `episodes/<slug>/short_scenes.py`, then run `make_short.sh`. `qa.py short` must PASS.
+     - Render 4–5 vertical plates in `episodes/<slug>/short_scenes.py`, then run `make_short.sh short.txt "HEADLINE" $WORK/short.mp4 $WORK/tiktok.mp4`. The 4th argument makes the TikTok version, which ends on "Full story on YouTube". `qa.py short` must PASS.
      - Make a sheet with one frame every 3 s **and** view 3 full-size frames. Check captions are centered and inside the frame, faces are visible on a phone, there are no torn edges around people or poles, and no blown-out white areas.
      - If the vertical render can't be finished, fall back to `pipeline/short.py`.
 
@@ -61,7 +61,7 @@ Constants: YouTube account id for Windsor.ai = `210251`. Repo = `murilloswork-ha
 
 10. **Thumbnail.** Call `youtube_update_video_thumbnail` with the raw URL of `thumbs/<slug>.jpg`. If YouTube refuses because the channel isn't verified, add `"<video_id>": "thumbs/<slug>.jpg"` to `thumbs/pending.json` and continue. Also retry every entry already in `thumbs/pending.json`, and remove the ones that succeed.
 
-11. **Queue the Short.** Save `short.mp4` as `queue/shorts/<YYYY-MM-DD>-<slug>.mp4` with a matching `.json` file: `title` (≤70 chars, ends with " #shorts"), `description` (a hook line, "Watch the full story, <Title>: https://www.youtube.com/watch?v=<id>", hashtags), `tags`, `episode_video_id`.
+11. **Queue the Short.** Save `short.mp4` as `queue/shorts/<YYYY-MM-DD>-<slug>.mp4` with a matching `.json` file: `title` (≤70 chars, ends with " #shorts"), `description` (a hook line, "Watch the full story, <Title>: https://www.youtube.com/watch?v=<id>", hashtags), `tags`, `episode_video_id`, `tiktok_caption` (the rule, then "Full story on YouTube.", then 4–5 hashtags such as #horrorstory #scarystories #creepy; at most 150 characters, no links). Save `tiktok.mp4` as `queue/tiktok/<same name>.mp4`.
 
 12. **Clean up and log.** `git rm` `episodes/<slug>.mp4`. Keep `episodes/<slug>/scenes.py`, `story.txt` and `shots.json` as a record. Add a row to `episodes.md` with the date, title, one-line premise, new locations used, and the YouTube URL. Commit and push.
 
@@ -75,7 +75,12 @@ Constants: YouTube account id for Windsor.ai = `210251`. Repo = `murilloswork-ha
 4. Take the **oldest** queued Short. Run `qa.py short` on it; it must PASS. Confirm its raw URL returns HTTP 200.
 5. Upload it with `youtube_upload_video`, account `210251`, using its `.json` metadata: `privacy_status` "public", `category_id` "24", `made_for_kids` false. If the daily limit is reached, stop and try again next run.
 6. If a queued Short is longer than 38 s because it was made before December 25, 2026, that single length check may be ignored.
-7. On success: `git rm` the `.mp4` and `.json`, add the Short's URL to that episode's row in `episodes.md`, commit and push. Send the user one short message with the link.
+7. **TikTok, same Short.** If `queue/tiktok/<same name>.mp4` exists, run `qa.py short` on it, confirm its raw URL returns HTTP 200, then call `tiktok_organic_create_video_post` once with the TikTok account id, that raw URL and `tiktok_caption`. It publishes immediately.
+   - Do this even if the YouTube upload was refused, and never let a TikTok problem stop or undo the YouTube upload.
+   - "TikTok returned no post id" still means it was posted. After an unclear error or timeout, check `get_action_history` first and never post the same video twice.
+   - If TikTok isn't connected, the plan limit is reached, or posting fails, skip it, keep the file in `queue/tiktok/`, and tell the user what to do. Don't go back later to old TikTok files.
+8. Clean up what was posted: after a YouTube success, `git rm` the Short's `.mp4` and `.json` and add its URL to that episode's row in `episodes.md`. After a TikTok success, `git rm` the TikTok `.mp4` and add "TikTok: posted <date>" to the row. Before removing the `.json`, make sure TikTok is done or skipped. Commit and push.
+9. Send the user one short message: the YouTube link, and whether TikTok was posted.
 
 ## What we've learned (update this when the numbers change)
 

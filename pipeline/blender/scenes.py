@@ -26,6 +26,13 @@ def mats():
     M['dark']=mat('dark',(0.02,0.02,0.02),0.8)
     M['cloth']=mat('cloth',(0.06,0.06,0.07),0.95)
     M['paint_out']=mat('paint_out',(0.20,0.24,0.22),0.55,bump=0.2,bscale=14,noise_col=(0.14,0.17,0.155))
+    try:
+        from real import surface
+        M['ground']=surface('dirt',(.050,.046,.034),rough=.95); M['gravel']=surface('gravel',(.16,.15,.14),rough=.9)
+        M['logs']=surface('bark',(.17,.105,.062),rough=.85); M['floor']=surface('planks',(.20,.12,.066),rough=.5)
+        M['wall']=surface('peeling',(.40,.36,.30),rough=.85); M['door']=surface('scratched',(.23,.135,.075),rough=.55,turn=90)
+        M['trim']=surface('grain',(.29,.26,.21),rough=.6); M['paint_out']=surface('scratched',(.20,.24,.22),rough=.6,turn=90)
+    except Exception as e: print('plain materials:',e)
     return M
 
 # ---------------- exterior: cabin by the lake ----------------

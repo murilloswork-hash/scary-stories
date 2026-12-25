@@ -63,6 +63,10 @@ Call `render_disp(OUT+name+'_d.png', near)` right after `render(...)`, with the 
 `"move": {"x": 24, "y": 0, "dolly": 0.08, "sway": 6}`: sideways/vertical travel in px and forward push for the nearest object. Keep `x` within ±45 and `dolly` ≤ 0.12, or the painted-in background behind objects starts to show. Alternate directions between shots. `"cuts"` overrides the depth split points.
 With a `_d.png`, fog needs no `_z.png` (`"fog": {"near": 0.5, ...}`) and snow takes `"behind": 0.45`, which draws it only on things farther than that disparity (for example outside a window).
 
+## Realistic surfaces, light and trees: real.py
+
+`from real import surface, sky_light`. `surface('planks', (.20,.11,.055), rough=.42, wet=.15)` gives real relief with stains, dirt in the grooves and uneven shine. Kinds and options are listed at the top of `blender/real.py`. Colors are linear, so keep walls at .15–.45. For more or less texture use `relief` (0.5 subtle, 1 normal, 1.6 ruined). `sky_light('night', .12, tint=(.6,.75,1))` after `world()` or `skygrad()` adds natural fill and reflections; use .05–.15 so scenes stay dark. Trees from `forest` are black unless lit: add one big cold light behind them and a weak one from the camera side. Working example: `blender/example_real.py`.
+
 ## People: always use human.py
 
 `from human import human, blend, remove` gives real anatomical adults (CC0 MakeHuman meshes). Never build people from spheres, cylinders and boxes. Bodies, poses, outfits and hair are listed at the top of `blender/human.py`. Place with `loc` and `yaw` (faces -y at yaw 0). Light faces with one narrow cold SPOT from low or from the side, keep the rest dark, and add a rim light from behind. `eyes='pale'` reads as dead; `head=(turn,nod,tilt)`. Seated figures: `loc` is the seat point.

@@ -68,14 +68,12 @@ def pine(loc, h, m, seed=0):
 _protos={}
 def protos(m):
     if m.name in _protos: return _protos[m.name]
+    from real import fir_mesh
     ps=[]
     for i in range(6):
-        o=pine((0,0,-500),10,m,900+i)
-        bpy.context.view_layer.objects.active=o
-        for md in list(o.modifiers): bpy.ops.object.modifier_apply(modifier=md.name)
-        mz=min(v.co.z for v in o.data.vertices)
-        for v in o.data.vertices: v.co.z-=mz+0.3
-        o.location=(0,0,-500); o.hide_render=True; ps.append(o.data)
+        me=fir_mesh(10,m,900+i)
+        for v in me.vertices: v.co.z-=0.3
+        ps.append(me)
     _protos[m.name]=ps; return ps
 def forest(area, n, hmin, hmax, m, seed=1, avoid=None):
     r=random.Random(seed); ps=protos(m)
@@ -157,11 +155,13 @@ def render_disp(path, near=1.5):
     nt.links.new(cd.outputs['View Z Depth'],dv.inputs[1]); nt.links.new(dv.outputs[0],em.inputs['Color']); nt.links.new(em.outputs[0],out.inputs['Surface'])
     vl.material_override=m; bg=sc.world.node_tree.nodes['Background']; L=sc.world.node_tree.links
     old=(bg.inputs['Strength'].default_value,sc.view_settings.view_transform,sc.view_settings.look,sc.cycles.samples,sc.cycles.use_denoising,sc.render.image_settings.color_depth,sc.render.image_settings.color_mode)
-    bg.inputs['Strength'].default_value=0
+    bg.inputs['Strength'].default_value=0; sl=sc.world.node_tree.nodes.get('SkyLight'); so=sl.inputs['Strength'].default_value if sl else 0
+    if sl: sl.inputs['Strength'].default_value=0
     try: sc.view_settings.look='None'
     except Exception: pass
     sc.view_settings.view_transform='Raw'; sc.cycles.samples=4; sc.cycles.use_denoising=False; sc.render.image_settings.color_depth='16'; sc.render.image_settings.color_mode='BW'
     sc.render.filepath=path; bpy.ops.render.render(write_still=True)
+    if sl: sl.inputs['Strength'].default_value=so
     vl.material_override=None; bg.inputs['Strength'].default_value=old[0]; sc.view_settings.view_transform=old[1]
     try: sc.view_settings.look=old[2]
     except Exception: pass

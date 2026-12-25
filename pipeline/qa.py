@@ -13,7 +13,7 @@ W,H=(1920,1080) if kind=='episode' else (1080,1920)
 chk(v and int(v[0]['width'])==W and int(v[0]['height'])==H, f"resolution {v[0]['width']}x{v[0]['height']} (want {W}x{H})")
 chk(size<95e6, f"size {size/1e6:.1f} MB (< 95 MB for upload)")
 if kind=='episode': chk(180<=dur<=600, f"duration {dur:.1f}s within 3-10 min")
-else: chk(15<=dur<=59.5, f"duration {dur:.1f}s within 15-59 s")
+else: chk(20<=dur<=38, f"duration {dur:.1f}s within 20-38 s (aim for 25-35)")
 if exp: chk(abs(dur-exp)<3, f"duration {dur:.1f}s matches expected {exp:.1f}s")
 e=subprocess.run(['ffmpeg','-v','info','-nostats','-i',vid,'-filter_complex','ebur128=peak=true','-f','null','-'],capture_output=True,text=True).stderr
 I=float(re.findall(r'I:\s+(-?[\d.]+) LUFS',e)[-1]); TP=float(re.findall(r'Peak:\s+(-?[\d.]+) dBFS',e)[-1])

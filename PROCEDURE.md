@@ -14,12 +14,13 @@ Constants: YouTube account id for Windsor.ai = `210251`. Repo = `murilloswork-ha
 
 1. **Setup.** Clone the repo (add_repo with push access, then clone to `/home/claude/scary-stories`). Read this file, `pipeline/README.md` and `episodes.md`. Run `export WORK=/home/claude/work; bash pipeline/setup.sh`.
 
-2. **Concept.** Choose a premise clearly different from every entry in `episodes.md`: a different threat, rule, setting detail, twist and emotional hook. Favor ideas that are easy to pitch in one line and make people want to know the ending (an unexplained rule, a wrong detail, a voice that shouldn't exist). No gore, sexual content, children in peril, real people or real places, self-harm, or anything YouTube would age-restrict.
+2. **Concept.** Choose a premise clearly different from every entry in `episodes.md`: a different threat, rule, setting detail, twist and emotional hook. Favor ideas that are easy to pitch in one line and make people want to know the ending (a wrong detail, a voice that shouldn't exist). **Build each story around one strange rule** that can be said in a single sentence, because the rule opens the Short and sells the title. The rule, place, threat, characters and twist must all be new each time, and the way the rule plays out must differ: broken by accident, obeyed too late, misunderstood, a lie, or kept while someone else breaks it. No gore, sexual content, children in peril, real people or real places, self-harm, or anything YouTube would age-restrict.
 
 3. **Story.** Write 700–950 words in first person, in the story file format from `pipeline/README.md`. Build tension steadily. Put the scariest moment roughly in the middle to late part, and end on a twist or a chilling last line. Use on-screen events (`!knock`, `!sting`, custom crossfade events) and `V:` lines where they land hardest. Proofread for typos: captions show every word.
 
 4. **New scenes (required).** At least **4 new plates (locations or views) made for this episode** in Blender. At most 3 shots may reuse library plates, and never in the same order as an earlier episode. Write `episodes/<slug>/scenes.py`, which imports from `pipeline/blender/lib.py` and `pipeline/blender/scenes.py` (helpers: `reset, mats, box, plane, pine, forest, cam, light, aim, world, skygrad, render, render_depth, door_set, cabin_set`). It renders plates to `$WORK/plates/<slug>_<name>.png`, plus `_z.png` depth for outdoor shots that should get fog. Use A/B plate pairs for events (light on/off, figure absent/present, door closed/ajar).
    - **Every new plate gets a depth map** (`render_disp`) and a `move` in shots.json, so the camera really travels through the scene.
+   - **Surfaces come from `real.py`** (`surface(...)` for walls, floors, wood, metal, ground and stone; `sky_light(...)` for light). Don't leave large plain-colored areas on screen. `forest` now makes real fir trees.
    - **People come from `human.py` only.** Never build them from primitive shapes. At least one scare per episode uses `render_anim` so the figure moves.
    - Preview every plate first with `PCT=33 SAMP=8`, make a contact sheet, and **look at it**. Fix anything too dark to read, blown-out lights, visible light fixtures through windows, floating or intersecting objects, missing trees or ground, or a bad composition. Then render finals with `PCT=80 SAMP=16` (about 1–2 minutes each). Watch the clock: the episode should be uploaded before 18:55, so if it is past 17:30, drop to `PCT=67`.
    - Write `$WORK/shots.json` describing each shot (format in `pipeline/README.md`) and use those shot names in the story.
@@ -30,11 +31,13 @@ Constants: YouTube account id for Windsor.ai = `210251`. Repo = `murilloswork-ha
 
 7. **Thumbnail and Short.**
    - Thumbnail: `python3 pipeline/thumb.py $WORK/plates/<clean plate>.png - "2-4 WORD *HOOK*" $WORK/thumb.jpg`. Use a clean plate (no captions) and a short, punchy text with one red word.
-   - Short (**most viewers find the channel through Shorts, so give it real care**): write a separate 75–105 word script in `episodes/<slug>/short.txt`, about 35–48 s. See "Vertical Shorts" in `pipeline/README.md`.
-     - The first line is the hook, spoken over the scariest image within the first second. No introduction.
-     - Short sentences, a new shot every 4–8 s, one animated figure, and a `!sting` on the reveal.
+   - Short (**most viewers find the channel through Shorts, so give it real care**): write a separate **70–90 word** script in `episodes/<slug>/short.txt` that runs **25–35 seconds** (`qa.py` fails anything over 38). Short length matters: on the first Shorts, viewers who stayed past the start watched only 21–62% on average. See "Vertical Shorts" in `pipeline/README.md`.
+     - **The first line is a strange rule anyone understands instantly**, 5–11 words, spoken over the scariest image within the first second. No introduction or setup. Example: "If a chair comes down full, never stop the lift." Formats to rotate, never the same one twice in a row: "Never ___ when ___", "In this town, nobody ___ after dark", "If you hear ___, don't ___", "Always count the ___ before you ___". The rule must come from the episode itself, and be original.
+     - Structure: rule (0–3 s), one line of who and where (3–7 s), the rule gets tested (7–20 s), it is broken or fails (20–30 s), cut on the most tense moment. One idea only. Cut every sentence that doesn't raise tension.
+     - The headline is the rule in 3–5 words. The title states the rule too.
+     - Short sentences, a new shot every 3–6 s, one animated figure, and a `!sting` on the reveal.
      - End on the cliffhanger. Never give away the episode's twist.
-     - Render 4–6 vertical plates in `episodes/<slug>/short_scenes.py`, then run `make_short.sh`. `qa.py short` must PASS.
+     - Render 4–5 vertical plates in `episodes/<slug>/short_scenes.py`, then run `make_short.sh`. `qa.py short` must PASS.
      - Make a sheet with one frame every 3 s **and** view 3 full-size frames. Check captions are centered and inside the frame, faces are visible on a phone, there are no torn edges around people or poles, and no blown-out white areas.
      - If the vertical render can't be finished, fall back to `pipeline/short.py`.
 
@@ -71,4 +74,10 @@ Constants: YouTube account id for Windsor.ai = `210251`. Repo = `murilloswork-ha
 3. If `queue/shorts/` has no `.mp4`, stop without messaging the user.
 4. Take the **oldest** queued Short. Run `qa.py short` on it; it must PASS. Confirm its raw URL returns HTTP 200.
 5. Upload it with `youtube_upload_video`, account `210251`, using its `.json` metadata: `privacy_status` "public", `category_id` "24", `made_for_kids` false. If the daily limit is reached, stop and try again next run.
-6. On success: `git rm` the `.mp4` and `.json`, add the Short's URL to that episode's row in `episodes.md`, commit and push. Send the user one short message with the link.
+6. If a queued Short is longer than 38 s because it was made before December 25, 2026, that single length check may be ignored.
+7. On success: `git rm` the `.mp4` and `.json`, add the Short's URL to that episode's row in `episodes.md`, commit and push. Send the user one short message with the link.
+
+## What we've learned (update this when the numbers change)
+
+- 2026-12-24: the first Short in the new format (real figures, full screen, rule as its first line) had 690 views in 4 hours. The four older Shorts had 96–196 in total each. Full episodes had 0–6 views, so Shorts are how people find the channel.
+- Small horror channels with breakout Shorts often use simple visuals and one instantly clear rule. The idea and the first second matter more than realism. If time runs short, protect the script, the opening shot and the animated scare first.

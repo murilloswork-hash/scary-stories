@@ -362,7 +362,7 @@ def write_ass_v(i,a,b):
                 st='Thing' if s.get('thing') else 'Cap'
                 e.append(f"Dialogue: 0,{ts(x-a)},{ts(min(y-a,b-a))},{st},,0,0,0,,{{\\pos(540,1290)\\fscx88\\fscy88\\t(0,90,\\fscx100\\fscy100)}}{t.upper() if not s.get('thing') else t.upper()}")
     if i==0 and os.environ.get('HEADLINE'): e.append(f"Dialogue: 1,{ts(0)},{ts(min(3.2,b-a))},Head,,0,0,0,,{{\\fad(0,200)}}{os.environ['HEADLINE'].upper()}")
-    if i==len(bounds)-1: e.append(f"Dialogue: 1,{ts(max(0,b-a-2.6))},{ts(b-a)},End,,0,0,0,,{{\\fad(150,0)}}FULL STORY ON MY CHANNEL")
+    if i==len(bounds)-1: e.append(f"Dialogue: 1,{ts(max(0,b-a-2.6))},{ts(b-a)},End,,0,0,0,,{{\\fad(150,0)}}{os.environ.get('ENDTEXT','FULL STORY ON MY CHANNEL')}")
     fn=f'v2scenes/{i:02d}.ass'; open(fn,'w').write(VHDR+"\n".join(e)+"\n"); return fn
 def write_ass(i,a,b):
     if VERT: return write_ass_v(i,a,b)

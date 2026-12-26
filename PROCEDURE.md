@@ -1,6 +1,6 @@
 # How each scheduled run works
 
-Two scheduled tasks use this file. **Episode runs** (Mon/Wed/Fri) make and post one new full episode. **Shorts runs** (Tue/Thu/Sat/Sun) post one queued Short. Windsor.ai's free plan allows only **1 YouTube upload per day** (resets at midnight Pacific), so an episode run never uploads a Short and a Shorts run never uploads an episode. A TikTok post worked on the same day as a YouTube upload (2026-12-24), so TikTok doesn't seem to use up that limit. Full episodes never go to TikTok.
+Two scheduled tasks use this file (schedule chosen by the user on 2026-12-26: vertical video is the main product). **Episode runs** (Fridays) make and post one new full episode and queue its Short. **Daily Short runs** (Saturday to Thursday) post the queued Short if there is one, otherwise make a brand-new standalone Short, and post it to YouTube Shorts and TikTok. Windsor.ai's free plan allows only **1 YouTube upload per day** (resets at midnight Pacific), so an episode run never uploads a Short and a Daily Short run never uploads an episode. TikTok doesn't use up that limit. Full episodes never go to TikTok. Every TikTok version is its own **61–90 second** cut (TikTok only pays for videos over 1 minute); the YouTube Short stays 25–35 s.
 
 Goal: original, high-quality, catchy horror that viewers enjoy, and that stays eligible for YouTube monetization. YouTube demonetizes whole channels for "inauthentic content" (mass-produced, template-like videos with little variation), so **every episode must look and feel different**.
 
@@ -37,7 +37,8 @@ Constants: YouTube account id for Windsor.ai = `210251`. TikTok (`tiktok_organic
      - The headline is the rule in 3–5 words. The title states the rule too.
      - Short sentences, a new shot every 3–6 s, one animated figure, and a `!sting` on the reveal.
      - End on the cliffhanger. Never give away the episode's twist.
-     - Render 4–5 vertical plates in `episodes/<slug>/short_scenes.py`, then run `make_short.sh short.txt "HEADLINE" $WORK/short.mp4 $WORK/tiktok.mp4`. The 4th argument makes the TikTok version, which ends on "Full story on YouTube". `qa.py short` must PASS.
+     - Render 4–5 vertical plates in `episodes/<slug>/short_scenes.py`, then run `make_short.sh short.txt "HEADLINE" $WORK/short.mp4`. `qa.py short` must PASS.
+     - **TikTok cut (61–90 s):** write `episodes/<slug>/tiktok.txt`, the same story told longer (about 150–210 words): same rule as the first line, more of the build-up and one extra scare, still ending on the cliffhanger. Reuse the vertical plates and add 1–2 more if a shot would run past ~12 s. Run `make_short.sh tiktok.txt "HEADLINE" $WORK/tt_tmp.mp4 $WORK/tiktok.mp4` (the 4th argument adds the end card "Full story on YouTube"). `qa.py tiktok tiktok.mp4` must PASS.
      - Make a sheet with one frame every 3 s **and** view 3 full-size frames. Check captions are centered and inside the frame, faces are visible on a phone, there are no torn edges around people or poles, and no blown-out white areas.
      - If the vertical render can't be finished, fall back to `pipeline/short.py`.
 
@@ -55,7 +56,7 @@ Constants: YouTube account id for Windsor.ai = `210251`. TikTok (`tiktok_organic
    - Copy `final.mp4` to `episodes/<slug>.mp4` and `thumb.jpg` to `thumbs/<slug>.jpg`, then commit and push. Confirm the raw URLs return HTTP 200 with the right size.
    - Upload with Windsor.ai `youtube_upload_video`: account `210251`, `category_id` "24", `made_for_kids` false, 8–12 tags.
    - Title: curiosity-driven, at most 70 characters, honest.
-   - Description: 2–4 spoiler-free sentences, then "🎧 Best with headphones, lights off." and "A new original horror story every Monday, Wednesday and Friday." End with 3 hashtags.
+   - Description: 2–4 spoiler-free sentences, then "🎧 Best with headphones, lights off." and "A new full horror story every Friday, and new Shorts almost every day." End with 3 hashtags.
    - Timing: before 18:55 → `privacy_status` "private" with `publish_at` today 19:00 including the correct UTC offset (-08:00 in winter, -07:00 in summer). Otherwise → "public".
    - If the upload says the daily limit is reached, do not retry. Tell the user and leave the video in `episodes/` for the next Shorts-free day.
 
@@ -67,22 +68,36 @@ Constants: YouTube account id for Windsor.ai = `210251`. TikTok (`tiktok_organic
 
 13. **Tell the user.** Send one short message: the title, link, publish time, review result, and any notes (for example, thumbnail pending verification).
 
-## Shorts run
+## Daily Short run
 
-1. Clone the repo as above, then run setup (only the fonts and tools are needed).
+1. Clone the repo as above, read this file and `pipeline/README.md`, then run setup.
 2. Retry every entry in `thumbs/pending.json`, and remove the ones that succeed.
-3. If `queue/shorts/` has no `.mp4`, stop without messaging the user.
-4. Take the **oldest** queued Short. Run `qa.py short` on it; it must PASS. Confirm its raw URL returns HTTP 200.
-5. Upload it with `youtube_upload_video`, account `210251`, using its `.json` metadata: `privacy_status` "public", `category_id` "24", `made_for_kids` false. If the daily limit is reached, stop and try again next run.
-6. If a queued Short is longer than 38 s because it was made before December 25, 2026, that single length check may be ignored.
-7. **TikTok, same Short.** If `queue/tiktok/<same name>.mp4` exists, run `qa.py short` on it, confirm its raw URL returns HTTP 200, then call `tiktok_organic_create_video_post` once with the TikTok account id, that raw URL and `tiktok_caption`. If the caption has no #ai, add it first. It publishes immediately.
-   - Do this even if the YouTube upload was refused, and never let a TikTok problem stop or undo the YouTube upload.
-   - "TikTok returned no post id" still means it was posted. After an unclear error or timeout, check `get_action_history` first and never post the same video twice.
-   - If TikTok isn't connected, the plan limit is reached, or posting fails, skip it, keep the file in `queue/tiktok/`, and tell the user what to do. Don't go back later to old TikTok files.
-8. Clean up what was posted: after a YouTube success, `git rm` the Short's `.mp4` and `.json` and add its URL to that episode's row in `episodes.md`. After a TikTok success, `git rm` the TikTok `.mp4` and add "TikTok: posted <date>" to the row. Before removing the `.json`, make sure TikTok is done or skipped. Commit and push.
-9. Send the user one short message: the YouTube link, and whether TikTok was posted.
+3. **If `queue/shorts/` has a `.mp4`**, post the oldest one (steps 3a–3e) and stop there; don't make a new Short today.
+   a. Run `qa.py short` on it; it must PASS (a Short made before 2026-12-25 may be up to 38+ s). Confirm its raw URL returns HTTP 200.
+   b. Upload it with `youtube_upload_video`, account `210251`, using its `.json` metadata: `privacy_status` "public", `category_id` "24", `made_for_kids` false. If the daily limit is reached, stop and try again next run.
+   c. TikTok: if `queue/tiktok/<same name>.mp4` exists, run `qa.py tiktok` on it (`qa.py short` for files queued before 2026-12-26), confirm its raw URL, then post it once with `tiktok_organic_create_video_post`, the TikTok account id, that raw URL and `tiktok_caption` (add #ai if missing). See the TikTok rules below.
+   d. Clean up as in step 8 below.
+   e. Send the user one short message: the YouTube link, and whether TikTok was posted.
+4. **Otherwise make a new standalone Short.** It is a complete mini-story, not a piece of an episode, and it must be as original and as carefully made as an episode:
+   - Concept: a new strange rule, place, threat and twist, different from every entry in `episodes.md` and `shorts.md` (create `shorts.md` if missing). Same content limits as the Episode run, step 2.
+   - Write `shorts/<YYYY-MM-DD>-<slug>/short.txt` (70–90 words, 25–35 s, structure as in Episode run step 7) and `tiktok.txt` (150–210 words, 61–90 s, the same story told longer). The first line is the rule. Rotate the rule format.
+   - Write `short_scenes.py` there: 4–6 new vertical plates built with `real.py` surfaces and `human.py` figures, each with a depth map, plus one `render_anim` scare (20 frames). Preview at `PCT=33 SAMP=8`, look at a contact sheet, fix problems, then render finals at `PCT=80 SAMP=14`. Paint out nothing you could fix by re-rendering.
+   - Build: `ENDTEXT="FOLLOW FOR MORE" make_short.sh short.txt "HEADLINE" $WORK/short.mp4`, then `make_short.sh tiktok.txt "HEADLINE" $WORK/tt_tmp.mp4 $WORK/tiktok.mp4` with `TT_ENDTEXT="FOLLOW FOR MORE"`. `qa.py short short.mp4` and `qa.py tiktok tiktok.mp4` must both PASS.
+   - Check a sheet with one frame every 3 s of each video and 3 full-size frames, as in Episode run step 7.
+   - Independent review by a separate agent, as in Episode run step 8 (scripts, both sheets, frames, title, caption, `episodes.md` and `shorts.md`). Fix every real defect. Post nothing that still has a blocking defect.
+   - Commit both videos under `queue/`, confirm the raw URLs, then post: YouTube (`title` with the rule, ≤70 chars, ending " #shorts"; a one-line hook description and 3 hashtags; 6–10 tags; public, category "24", not made for kids) and TikTok (the rule, then 3–4 hashtags and always #ai, ≤150 characters).
+   - `git rm` the posted videos, keep the scripts and `short_scenes.py`, add a row to `shorts.md` (date, title, rule, YouTube URL, TikTok posted or not). Commit and push.
+   - Send the user one short message: the title, YouTube link and whether TikTok was posted.
+   - Rendering budget: about 2 hours. If the finals can't be finished in time, post nothing and tell the user.
+5. **TikTok rules:** do this even if the YouTube upload was refused, and never let a TikTok problem stop or undo the YouTube upload. "TikTok returned no post id" still means it was posted. After an unclear error or timeout, check `get_action_history` first and never post the same video twice. If TikTok isn't connected, the plan limit is reached, or posting fails, keep the file in `queue/tiktok/` and tell the user what to do.
+6. Never post a Short that hasn't passed every check.
+7. Short scripts must not give away an episode's twist.
+8. Clean up a queued Short after posting: after a YouTube success, `git rm` its `.mp4` and `.json` and add its URL to that episode's row in `episodes.md`. After a TikTok success, `git rm` the TikTok `.mp4` and add "TikTok: posted <date>" to the row. Before removing the `.json`, make sure TikTok is done or skipped. Commit and push.
 
 ## What we've learned (update this when the numbers change)
+
+- 2026-12-26: Shorts views kept rising (96, 112, 197, 799) while full episodes stayed at 0–7 views. The user moved to one episode a week plus daily Shorts on YouTube and TikTok. Shorts can't carry a clickable link in the description; the user can set each Short's "Related video" to its episode in YouTube Studio.
+- 2026-12-24 TikTok (The Night Lift, 47 s): viewers watched ~9 s on average, 5% to the end. Front-load tension and keep cutting every 3–5 s.
 
 - 2026-12-24: the first Short in the new format (real figures, full screen, rule as its first line) had 690 views in 4 hours. The four older Shorts had 96–196 in total each. Full episodes had 0–6 views, so Shorts are how people find the channel.
 - Small horror channels with breakout Shorts often use simple visuals and one instantly clear rule. The idea and the first second matter more than realism. If time runs short, protect the script, the opening shot and the animated scare first.

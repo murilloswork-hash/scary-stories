@@ -26,6 +26,75 @@
    0
   ]
  },
+ "road": {
+  "plates": [
+   "crossing_off"
+  ],
+  "move": {
+   "x": 30,
+   "dolly": 0.1
+  },
+  "push": 0.12,
+  "lift": 4,
+  "gain": 1.45,
+  "fog": {
+   "dens": 0.3,
+   "col": [
+    40,
+    46,
+    62
+   ],
+   "speed": 20,
+   "near": 0.6
+  },
+  "snow": {
+   "n": 700,
+   "speed": 260,
+   "wind": 120,
+   "size": 3.0,
+   "alpha": 0.65
+  },
+  "outside": true,
+  "tension": true,
+  "start_zoom": 0.06
+ },
+ "signal": {
+  "plates": [
+   "crossing_off"
+  ],
+  "move": {
+   "x": -14,
+   "dolly": 0.06,
+   "sway": 4
+  },
+  "push": 0.1,
+  "lift": 4,
+  "gain": 1.45,
+  "fog": {
+   "dens": 0.3,
+   "col": [
+    40,
+    46,
+    62
+   ],
+   "speed": 20,
+   "near": 0.6
+  },
+  "snow": {
+   "n": 700,
+   "speed": 260,
+   "wind": 120,
+   "size": 3.0,
+   "alpha": 0.65
+  },
+  "outside": true,
+  "tension": true,
+  "start_zoom": 0.5,
+  "offset": [
+   70,
+   190
+  ]
+ },
  "crossing": {
   "plates": [
    "crossing_off",
@@ -83,7 +152,12 @@
    "behind": 0.5
   },
   "outside": true,
-  "tension": true
+  "tension": true,
+  "start_zoom": 0.22,
+  "offset": [
+   0,
+   -110
+  ]
  },
  "window": {
   "plates": [
@@ -247,7 +321,7 @@
   "start_zoom": 0.45,
   "offset": [
    0,
-   90
+   0
   ],
   "push": 0.1,
   "jolt": 22

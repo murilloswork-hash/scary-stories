@@ -2,8 +2,11 @@ TITLE: The Quarry Road Crossing
 SHOT hook
 !sting
 Never open your eyes while the crossing bell rings.
+SHOT road
+I drive home at three a.m.
+SHOT signal
+Those tracks have been dead since nineteen fifty-eight.
 SHOT crossing
-I drive home at three a.m. Those tracks have been dead since nineteen fifty-eight.
 !bells
 !gate
 But tonight, the bell rang, and the gate came down.

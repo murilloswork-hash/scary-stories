@@ -11,8 +11,10 @@ def out(n,near): render(OUT+n+'.png'); render_disp(OUT+n+'_d.png',near); print('
 def hook():            # the conductor bent at the driver's window, face lit red, pale eyes
     step=qr.window_setup(); step(23)
     l=light('SPOT',(-0.45,-0.35,1.25),14,(.65,.78,1),0.05,spot=R_(18)); aim(l,(-1.3,0.1,1.25))
-    try: l.visible_glossy=False; l.visible_transmission=False
+    try: l.visible_glossy=False; l.visible_transmission=False; l.visible_camera=False; l.visible_diffuse=True
     except Exception as e: print(e)
+    for o in bpy.data.objects:          # the side glass mirrored a fill lamp as a white blob at the left edge: leave the window open in this close shot
+        if o.name.startswith('sideglass'): o.hide_render=True
     cam((-0.3,-0.12,1.18),(-1.3,0.10,1.30),44); out('hook',0.75)
 def crossing():
     reset(); m=qr.M(); qr.night(.12); qr.ground(m); qr.trees(m)
@@ -23,7 +25,7 @@ def windshield():
     reset(); m=qr.M(); qr.night(.12); qr.ground(m); qr.trees(m)
     qr.crossbuck(m,4.0,qr.YT-2.0,True,face=-1,gate_down=True); qr.crossbuck(m,-4.0,qr.YT+2.0,True,face=1,gate_down=True)
     qr.moon_fill(); qr.headlights(1.2,2600); qr.car_interior(m); qr.car_glow(); qr.coach(m,x0=-3.0)
-    cam((-0.37,-0.32,1.22),(-0.7,qr.YT,2.6),34); out('windshield',1.0)
+    cam((-0.37,0.25,1.18),(-0.7,qr.YT,1.35),30); out('windshield',1.0)   # tilted down and forward so the roof doesn't fill the top of the vertical frame
 def window():
     step=qr.window_setup()
     cam((-0.25,-0.2,1.15),(-1.35,0.12,1.3),30)

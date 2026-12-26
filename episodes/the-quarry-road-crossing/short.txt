@@ -7,7 +7,7 @@ SHOT crossing
 I drive home at three a.m. Those tracks have been dead since nineteen fifty-eight.
 But tonight, the bell rang, and the gate came down.
 SHOT windshield
-So I shut my eyes, and I heard a train coming.
+I shut my eyes. A train came.
 !train
 It didn't pass.
 !brakes
@@ -16,13 +16,13 @@ SHOT window
 Footsteps. Then something tapped my window.
 !lean
 !punch
-!beat 0.8
-Click, click. Like a ticket punch.
+!beat 0.6
+Click, click.
 V: Ticket, please.
 Then it read my name off a list.
 V: Nora Hale. Seat fourteen.
 SHOT glass
 !sting
-!beat 0.4
+!beat 0.3
 But the bell was still ringing.
-!beat 1.4
+!beat 1.2

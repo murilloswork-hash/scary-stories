@@ -216,7 +216,7 @@ def generic(name, t, T, dur, p):
         else:
             cuts=s.get('cuts',CUTS)
             if s.get('anim') and n==pl[0]:
-                i_,f_,n_=anim_pos(s['anim'],T,evt(s.get('anim_event','')))
+                i_,f_,n_=anim_pos(s['anim'],T,evt(s.get('anim_event',''),T-t-0.01))
                 im=parallax(plate_layers(n,cuts,(s['anim'],i_)),tx,ty,dz)
                 if f_>.02 and i_+1<n_: im=mix(im,parallax(plate_layers(n,cuts,(s['anim'],i_+1)),tx,ty,dz),f_)
             else: im=parallax(plate_layers(n,cuts),tx,ty,dz)
@@ -229,7 +229,7 @@ def generic(name, t, T, dur, p):
         if 'snow' in s: im=snow(im,T,s['snow'],D)
         return im
     if mode=='crossfade':          # plate 0 -> plate 1 when an event happens
-        te=evt(s['event']); k=smooth((T-te-s.get('delay',0))/s.get('xfade',2.5)) if te is not None else 0
+        te=evt(s['event'],T-t-0.01); k=smooth((T-te-s.get('delay',0))/s.get('xfade',2.5)) if te is not None else 0
     elif mode=='progress': k=smooth((p-0.15)/0.7)          # plate 0 -> plate 1 slowly across the shot
     elif mode=='flicker': k=1 if random.Random(int(T*12)+7).random()<s.get('rate',0.1) else 0
     else: k=0

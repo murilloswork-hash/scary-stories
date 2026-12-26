@@ -1,0 +1,93 @@
+TITLE: The Quarry Road Crossing
+SHOT tracks
+There's a railroad crossing on Quarry Road, with red lights, a bell, and a gate. No train has used those tracks since nineteen fifty-eight.
+And last winter, the bell rang for one.
+SHOT road
+I'm a night nurse at the county hospital in Alder Falls. My shift ends at three in the morning, and the fastest way home is Quarry Road. Eleven miles of pine trees, no houses, and that one crossing.
+For a whole year, I never even slowed down for it. The rails were rusted brown. Weeds grew between the ties. The gate arm was chained up, and the red lights were cracked and dark.
+SHOT breakroom
+Walt was the one who told me the rule. He'd been the night janitor at the hospital for longer than I'd been alive. One morning in the break room, he asked which way I drove home. When I said Quarry Road, he put down his coffee.
+He said, "If that bell ever rings, you stop the car. You close your eyes, and you keep them closed until the bell stops. No matter what you hear. No matter who asks you to open them."
+I laughed. I said, "Walt, that line's been dead for almost seventy years."
+He didn't laugh. He just said, "Then it won't matter, will it?"
+SHOT crossing
+It mattered in January.
+It was three-twenty in the morning, snowing lightly, and I was maybe fifty feet from the crossing when the red lights came on.
+!bells
+!sting
+The bell started clanging. And the gate arm, the one that had been chained up for as long as I'd lived there, swung down across the road.
+I stopped. I sat there, with both hands on the wheel, staring at empty tracks.
+And I closed my eyes. I felt stupid doing it. But I did it.
+SHOT windshield
+Then I heard it.
+!train
+Steel wheels on rails, coming fast from the left. My car started rocking in the wind of something huge going past, close enough that I felt it through the seat. Car after car after car. And under the clatter, very faintly, I heard voices. People talking and laughing, the way passengers do.
+I counted. It took a hundred and forty seconds.
+!quiet
+Then the bell stopped. I opened my eyes. The gate was up, the lights were dark, and the tracks were exactly as empty as before.
+SHOT daylight
+The next afternoon, I drove back out there in daylight.
+The rails were rusted solid. A young pine was growing right between them. I opened the metal box at the bottom of the signal post, where the battery and the wiring should have been.
+It was empty. Just rust, and an old bird's nest. Nothing in there could ring a bell.
+SHOT breakroom2
+When I told Walt, he asked me only one thing. "Did you keep them closed?"
+I said yes. He nodded slowly, like I'd passed a test.
+Then he told me. In nineteen fifty-eight, the three-ten passenger train went off the trestle into the old quarry. Forty-one people were on board. And it still runs the route. If anyone looks at it, it stops. And when it stops, it takes everyone at that crossing who looks at it.
+He said, "Take another road, Nora. Please."
+SHOT road2
+So I did. For six weeks, I took the highway home. Twenty minutes longer, every single night.
+Then in March, a snowstorm closed the highway, and the only way home was Quarry Road.
+SHOT windshield2
+The bell was already ringing when my headlights found the crossing.
+!bells
+!beat 0.6
+I stopped. I closed my eyes. And I heard the train come.
+!train
+But this time, it didn't pass.
+!brakes
+I heard brakes. A long, iron scream. Then a hiss of steam, right beside me.
+The train had stopped.
+!beat 1.0
+SHOT window
+Footsteps crunched across the snow to my door.
+!lean
+!punch
+!beat 0.9
+Something tapped on my window. Metal on glass. Click, click. Like a ticket punch.
+Then a man's voice, polite and very tired.
+V: Ticket, please.
+I squeezed my eyes shut so hard they hurt, and I kept counting.
+!punch
+!beat 0.9
+Then I heard paper rustle, like someone turning the pages of a list. And the voice read out my name.
+V: Nora Hale. Seat fourteen.
+!beat 0.8
+!sting
+I didn't answer. I didn't open my eyes.
+I counted to three hundred and twelve before the bell stopped, and I heard the train pull away, full of voices.
+!quiet
+SHOT prints
+I didn't open my eyes again until I heard the snowplow at sunrise. The snow had stopped. Beside my car, there was a single line of footprints, from the tracks to my window.
+And tucked under my wiper was an old paper train ticket. Punched. With my name on it.
+SHOT ending
+And Walt's truck was parked on Quarry Road, a few hundred feet behind mine. Engine running. Door open. Empty.
+He'd followed me out in the storm, to make sure I got home. I'd lost his headlights somewhere back in the snow.
+It hadn't stopped because of me. Walt must have looked.
+!beat 1.0
+SHOT finale
+They never found him. I still work nights. I take the highway now, even in snow.
+But last night, at three-twenty, I woke up in my own bed to the sound of a bell, far away across the woods.
+!bells
+And then, right outside my bedroom window, something tapped the glass.
+!punch
+!beat 0.9
+Click, click.
+!beat 1.0
+V: Ticket, please.
+!quiet
+!beat 0.6
+!sting
+The voice was polite and very tired. And it was Walt's.
+I think the three-ten has a new conductor. And I don't think it needs the crossing anymore.
+SHOT black
+!beat 3.0

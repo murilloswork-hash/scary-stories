@@ -54,6 +54,60 @@ def clunk(t0,gain=0.5):
     y=thud+ring; y=fftconvolve(y,ir)[:n]; y/=np.abs(y).max(); s=int(t0*SR); sfx[s:s+n]+=y[:len(sfx)-s]*gain
 for e in d['events']:
     if e['type']=='clunk': clunk(e['t'])
+# railroad crossing bell: rings from each !bells until the next !quiet (or the end of the video)
+def bell_ring(t0,t1,gain=0.11):
+    n=int(max(0.1,t1-t0)*SR); s=int(t0*SR); tt=np.arange(int(0.6*SR))/SR
+    ding=sum(a*np.sin(2*np.pi*f*tt+ph)*np.exp(-tt*dc) for f,a,dc,ph in ((1046,1,7,0),(1575,0.55,9,1),(2490,0.32,12,2),(3320,0.18,16,.5),(523,0.25,5,1.3)))
+    ding+=hp(rng.standard_normal(len(tt)),3000)*np.exp(-tt*120)*0.6
+    ding/=np.abs(ding).max(); y=np.zeros(n+len(ding))
+    k=0
+    while int(k*0.42*SR)<n:
+        p=int(k*0.42*SR); y[p:p+len(ding)]+=ding*(0.85+0.15*(k%2)); k+=1
+    e=np.ones(len(y)); f=int(0.25*SR); e[-f:]=np.linspace(1,0,f) if len(e)>f else 1
+    y=fftconvolve(y,ir*0.5)[:len(y)]; y/=np.abs(y).max()+1e-9; y*=e
+    sfx[s:s+len(y)]+=y[:max(0,len(sfx)-s)]*gain
+evs=sorted(d['events'],key=lambda e:e['t'])
+for i,e in enumerate(evs):
+    if e['type']=='bells':
+        t1=next((x['t'] for x in evs[i+1:] if x['type'] in ('quiet','bells')),d['duration'])
+        bell_ring(e['t'],t1)
+# a train passing in the dark (!train): rumble that swells and fades, wheel clacks, a distant whistle; it stops if !brakes comes first
+def train(t0,dur=26.0,gain=0.5,stop=None):
+    n=int(dur*SR); tt=np.arange(n)/SR
+    sw=np.clip(tt/4,0,1)*np.clip((dur-tt)/6,0,1)
+    if stop is not None: sw*=np.clip((stop-t0+2.5-tt)/2.5,0,1)
+    rum=lp(rng.standard_normal(n),140,3); rum/=np.abs(rum).max()
+    clack=np.zeros(n); ck=bp(rng.standard_normal(int(0.05*SR)),300,2500)*np.exp(-np.linspace(0,9,int(0.05*SR)))
+    p=0.5
+    while p<dur-0.5:
+        for q in (0,0.16):
+            i=int((p+q)*SR)
+            if i+len(ck)<n: clack[i:i+len(ck)]+=ck*(1 if q==0 else 0.7)
+        p+=1.05
+    wh=np.zeros(n); i0=int(1.0*SR); L=int(2.2*SR); tw=np.arange(L)/SR
+    w=sum(np.sin(2*np.pi*f*tw) for f in (311,370,466))*np.clip(tw/0.3,0,1)*np.clip((2.2-tw)/0.6,0,1); wh[i0:i0+L]=lp(w,2000)*0.25
+    y=rum*0.9+clack/np.abs(clack).max()*0.5+wh
+    y*=sw; y=fftconvolve(y,ir*0.3)[:n]; y/=np.abs(y).max()+1e-9; s=int(t0*SR); sfx[s:s+n]+=y[:max(0,len(sfx)-s)]*gain
+def brakes(t0,gain=0.32):
+    n=int(5.0*SR); tt=np.arange(n)/SR
+    sq=sum(a*np.sin(2*np.pi*(f+8*np.sin(2*np.pi*3.1*tt))*tt) for f,a in ((2150,1),(3320,.5),(1480,.4)))*np.clip(tt/0.3,0,1)*np.clip((3.0-tt)/0.8,0,1)
+    hiss=hp(rng.standard_normal(n),2500)*np.clip((tt-2.7)/0.2,0,1)*np.exp(-np.clip(tt-2.9,0,None)*1.3)*1.4
+    y=sq*0.5+hiss; y=fftconvolve(y,ir*0.4)[:n]; y/=np.abs(y).max()+1e-9; s=int(t0*SR); sfx[s:s+n]+=y[:max(0,len(sfx)-s)]*gain
+for i,e in enumerate(evs):
+    if e['type']=='train':
+        st=next((x['t'] for x in evs[i+1:] if x['type'] in ('brakes','train')),None); qt=next((x['t'] for x in evs[i+1:] if x['type']=='quiet'),e['t']+26)
+        st=st if (st is not None and st<qt) else None
+        train(e['t'],dur=min(40,max(10,qt-e['t']+1.5)) if st is None else st-e['t']+3,stop=st)
+    if e['type']=='brakes': brakes(e['t'])
+# ticket punch tapping on glass (!punch): two sharp metal clicks against a window
+def punch(t0,gain=0.55):
+    n=int(0.25*SR); tt=np.arange(n)/SR
+    c=sum(a*np.sin(2*np.pi*f*tt)*np.exp(-tt*dc) for f,a,dc in ((2900,1,90),(4300,.6,120),(1700,.5,70)))+hp(rng.standard_normal(n),3500)*np.exp(-tt*300)*.8
+    c=fftconvolve(c,ir*0.25)[:n]; c/=np.abs(c).max()
+    for j,dt in enumerate((0.15,0.55)):
+        s=int((t0+dt)*SR); sfx[s:s+n]+=c[:max(0,len(sfx)-s)]*gain*(1 if j==0 else .85)
+for e in d['events']:
+    if e['type']=='punch': punch(e['t'])
 # ambience bed
 amb=np.zeros(N)
 brown=np.cumsum(rng.standard_normal(N)); brown=hp(brown,20); brown/=np.abs(brown).max()

@@ -1,0 +1,28 @@
+TITLE: The Quarry Road Crossing
+SHOT hook
+!sting
+Never open your eyes while the crossing bell rings.
+SHOT crossing
+!bells
+I drive home at three a.m. Those tracks have been dead since nineteen fifty-eight.
+But tonight, the bell rang, and the gate came down.
+SHOT windshield
+So I shut my eyes, and I heard a train coming.
+!train
+It didn't pass.
+!brakes
+It stopped, right beside me.
+SHOT window
+Footsteps. Then something tapped my window.
+!lean
+!punch
+!beat 0.8
+Click, click. Like a ticket punch.
+V: Ticket, please.
+Then it read my name off a list.
+V: Nora Hale. Seat fourteen.
+SHOT glass
+!sting
+!beat 0.4
+But the bell was still ringing.
+!beat 1.4

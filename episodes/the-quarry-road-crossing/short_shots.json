@@ -1,0 +1,128 @@
+{
+ "hook": {
+  "plates": [
+   "hook"
+  ],
+  "move": {
+   "x": 20,
+   "dolly": 0.07,
+   "sway": 5
+  },
+  "lift": 4,
+  "gain": 1.6,
+  "snow": {
+   "n": 700,
+   "speed": 260,
+   "wind": 120,
+   "size": 3.0,
+   "alpha": 0.65,
+   "behind": 0.55
+  },
+  "outside": true,
+  "tension": true
+ },
+ "crossing": {
+  "plates": [
+   "crossing"
+  ],
+  "move": {
+   "x": -30,
+   "dolly": 0.1
+  },
+  "push": 0.08,
+  "lift": 4,
+  "gain": 1.45,
+  "fog": {
+   "dens": 0.3,
+   "col": [
+    40,
+    46,
+    62
+   ],
+   "speed": 20,
+   "near": 0.6
+  },
+  "snow": {
+   "n": 700,
+   "speed": 260,
+   "wind": 120,
+   "size": 3.0,
+   "alpha": 0.65
+  },
+  "outside": true,
+  "tension": true
+ },
+ "windshield": {
+  "plates": [
+   "windshield"
+  ],
+  "move": {
+   "x": 26,
+   "dolly": 0.1,
+   "sway": 5
+  },
+  "shake": 14,
+  "lift": 4,
+  "gain": 1.5,
+  "snow": {
+   "n": 700,
+   "speed": 260,
+   "wind": 120,
+   "size": 3.0,
+   "alpha": 0.65,
+   "behind": 0.5
+  },
+  "outside": true,
+  "tension": true
+ },
+ "window": {
+  "plates": [
+   "window"
+  ],
+  "anim": "lean",
+  "anim_event": "lean",
+  "move": {
+   "x": -22,
+   "dolly": 0.1
+  },
+  "push": 0.18,
+  "shake": 16,
+  "lift": 5,
+  "gain": 1.7,
+  "snow": {
+   "n": 700,
+   "speed": 260,
+   "wind": 120,
+   "size": 3.0,
+   "alpha": 0.65,
+   "behind": 0.6
+  },
+  "outside": true,
+  "tension": true
+ },
+ "glass": {
+  "plates": [
+   "hook"
+  ],
+  "start_zoom": 0.08,
+  "push": 0.16,
+  "move": {
+   "x": -16,
+   "dolly": 0.08,
+   "sway": 6
+  },
+  "jolt": 30,
+  "lift": 5,
+  "gain": 1.8,
+  "snow": {
+   "n": 700,
+   "speed": 260,
+   "wind": 120,
+   "size": 3.0,
+   "alpha": 0.65,
+   "behind": 0.55
+  },
+  "outside": true,
+  "tension": true
+ }
+}

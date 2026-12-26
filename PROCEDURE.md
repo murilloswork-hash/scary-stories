@@ -10,6 +10,20 @@ Constants: YouTube account id for Windsor.ai = `210251`. TikTok (`tiktok_organic
 
 ---
 
+## Swipe test (required for every video: episode, Short and TikTok)
+
+The viewer is a 15-year-old with a thumb on the screen. Any second where nothing new happens is a second they swipe away. Before the independent review:
+
+1. Run `python3 pipeline/pacing.py short|tiktok|episode VIDEO --sheet $WORK/pace.jpg`. It must print `RESULT: PASS`. It fails any stretch with no cut and almost no movement (over 2.5 s in a Short or TikTok, over 6 s in an episode), any picture held over 7 s (Short/TikTok) or 15 s (episode) without a cut or a big change, and any still second in the first 3 s of a Short or TikTok. Falling snow and captions don't count as movement.
+2. Then **watch it yourself, second by second**, on `pace.jpg` with the script beside it, as that 15-year-old. Fix every place where you would swipe, even if the check passed:
+   - The first second shows the scariest image, with the face or the threat clearly visible and nothing cut off.
+   - A new picture at least every 3–5 s in Shorts and TikToks (every 6–10 s in episodes): a cut to a new plate, a punch-in on the same plate (its own shot with a bigger `start_zoom`, plus `offset` to aim it), an A/B event (light on, gate down, figure appears), an animated figure, or a `!sting` jolt.
+   - Anything the narration says happens (a gate coming down, a light going out, a face appearing) happens on screen at that moment.
+   - No big dead areas: black or empty parts filling a third of the frame get reframed (`start_zoom`, `offset`) or replaced. Never reframe so a face or the threat is cut off.
+   - Setup lines that don't raise tension get cut or shortened. When in doubt, cut.
+   - No headless or faceless figure held more than ~2 s unless it's building to a reveal that comes right after.
+3. Rebuild, rerun both checks, and look again. Give the reviewer `pace.jpg` and ask them specifically: "Where would a 15-year-old swipe away?"
+
 ## Episode run
 
 1. **Setup.** Clone the repo (add_repo with push access, then clone to `/home/claude/scary-stories`). Read this file, `pipeline/README.md` and `episodes.md`. Run `export WORK=/home/claude/work; bash pipeline/setup.sh`.
@@ -27,7 +41,7 @@ Constants: YouTube account id for Windsor.ai = `210251`. TikTok (`tiktok_organic
 
 5. **Make it.** Card lines are optional. Run `bash pipeline/make_episode.sh story.txt "<card lines or empty>" $WORK/master.mp4`. Choose a **hook**: 8–15 seconds of the scariest or most intriguing moment, not the ending and not a spoiler of the twist. Run `python3 pipeline/finalize.py $WORK/master.mp4 <start> <dur> $WORK/final.mp4`.
 
-6. **Automatic checks.** `cd $WORK && python3 /home/claude/scary-stories/pipeline/qa.py episode final.mp4` must print `RESULT: PASS`. Make a 12-frame contact sheet of `final.mp4` and look at it.
+6. **Automatic checks.** `cd $WORK && python3 /home/claude/scary-stories/pipeline/qa.py episode final.mp4` must print `RESULT: PASS`. Do the **Swipe test** (above) on the episode, and later on the Short and the TikTok cut. Make a 12-frame contact sheet of `final.mp4` and look at it.
 
 7. **Thumbnail and Short.**
    - Thumbnail: `python3 pipeline/thumb.py $WORK/plates/<clean plate>.png - "2-4 WORD *HOOK*" $WORK/thumb.jpg`. Use a clean plate (no captions) and a short, punchy text with one red word.
@@ -83,7 +97,7 @@ Constants: YouTube account id for Windsor.ai = `210251`. TikTok (`tiktok_organic
    - Write `shorts/<YYYY-MM-DD>-<slug>/short.txt` (70–90 words, 25–35 s, structure as in Episode run step 7) and `tiktok.txt` (150–210 words, 61–90 s, the same story told longer). The first line is the rule. Rotate the rule format.
    - Write `short_scenes.py` there: 4–6 new vertical plates built with `real.py` surfaces and `human.py` figures, each with a depth map, plus one `render_anim` scare (20 frames). Preview at `PCT=33 SAMP=8`, look at a contact sheet, fix problems, then render finals at `PCT=80 SAMP=14`. Paint out nothing you could fix by re-rendering.
    - Build: `ENDTEXT="FOLLOW FOR MORE" make_short.sh short.txt "HEADLINE" $WORK/short.mp4`, then `make_short.sh tiktok.txt "HEADLINE" $WORK/tt_tmp.mp4 $WORK/tiktok.mp4` with `TT_ENDTEXT="FOLLOW FOR MORE"`. `qa.py short short.mp4` and `qa.py tiktok tiktok.mp4` must both PASS.
-   - Check a sheet with one frame every 3 s of each video and 3 full-size frames, as in Episode run step 7.
+   - Check a sheet with one frame every 3 s of each video and 3 full-size frames, as in Episode run step 7. Do the **Swipe test** on both videos.
    - Independent review by a separate agent, as in Episode run step 8 (scripts, both sheets, frames, title, caption, `episodes.md` and `shorts.md`). Fix every real defect. Post nothing that still has a blocking defect.
    - Commit both videos under `queue/`, confirm the raw URLs, then post: YouTube (`title` with the rule, ≤70 chars, ending " #shorts"; a one-line hook description and 3 hashtags; 6–10 tags; public, category "24", not made for kids) and TikTok (the rule, then 3–4 hashtags and always #ai, ≤150 characters).
    - `git rm` the posted videos, keep the scripts and `short_scenes.py`, add a row to `shorts.md` (date, title, rule, YouTube URL, TikTok posted or not). Commit and push.
@@ -103,7 +117,7 @@ Every day at about 4 pm Pacific, a third task makes one **TikTok-only** story an
    - Only `tiktok.txt` (150–210 words, 61–90 s). No YouTube `short.txt`.
    - The concept must differ from every entry in `episodes.md` and `shorts.md`, including the Short posted earlier today.
    - Build with `TT_ENDTEXT="FOLLOW FOR MORE" make_short.sh tiktok.txt "HEADLINE" $WORK/tt_tmp.mp4 $WORK/tiktok.mp4`. `qa.py tiktok tiktok.mp4` must PASS.
-   - Frame checks and the independent review by a separate agent are required, as for a Daily Short.
+   - Frame checks, the **Swipe test** and the independent review by a separate agent are required, as for a Daily Short.
 3. Commit the video under `queue/tiktok/`, confirm its raw URL, then post it once with `tiktok_organic_create_video_post` (caption: the rule, 3–4 hashtags, always #ai, ≤150 characters). Follow the TikTok rules in Daily Short run step 5.
 4. `git rm` the video, keep the script and `short_scenes.py` under `shorts/<YYYY-MM-DD>-<slug>/`, and add a row to `shorts.md` marked "TikTok only". Commit and push.
 5. Send the user one short message: the title and whether it was posted. If anything fails, post nothing and say what failed.

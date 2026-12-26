@@ -240,7 +240,8 @@ def generic(name, t, T, dur, p):
     for e_ in ev:                  # hard jolt on scares
         if e_['type']=='sting' and 0<=T-e_['t']<.5:
             u=T-e_['t']; a=s.get('jolt',14)*math.exp(-u*9); dx+=a*math.sin(u*70); dy+=a*math.cos(u*83); sc+=.05*math.exp(-u*6)
-    img=xform(img,sc,dx+ddx+pan[0]*smooth(p),dy+ddy+pan[1]*smooth(p))
+    off=s.get('offset',[0,0])          # fixed reframe in px (negative y shows more of the lower part)
+    img=xform(img,sc,dx+ddx+pan[0]*smooth(p)+off[0],dy+ddy+pan[1]*smooth(p)+off[1])
     return grade(img,s.get('lift',4),s.get('gain',1.3))
 
 def frame(name, t, T, dur):

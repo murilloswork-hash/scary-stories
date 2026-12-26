@@ -19,17 +19,23 @@
    "behind": 0.55
   },
   "outside": true,
-  "tension": true
+  "tension": true,
+  "start_zoom": 0.06,
+  "offset": [
+   0,
+   0
+  ]
  },
  "crossing": {
   "plates": [
+   "crossing_off",
    "crossing"
   ],
   "move": {
-   "x": -30,
-   "dolly": 0.1
+   "x": -36,
+   "dolly": 0.12
   },
-  "push": 0.08,
+  "push": 0.16,
   "lift": 4,
   "gain": 1.45,
   "fog": {
@@ -50,7 +56,11 @@
    "alpha": 0.65
   },
   "outside": true,
-  "tension": true
+  "tension": true,
+  "mode": "crossfade",
+  "event": "gate",
+  "xfade": 1.6,
+  "start_zoom": 0.06
  },
  "windshield": {
   "plates": [
@@ -85,7 +95,7 @@
    "x": -22,
    "dolly": 0.1
   },
-  "push": 0.18,
+  "push": 0.12,
   "shake": 16,
   "lift": 5,
   "gain": 1.7,
@@ -98,13 +108,18 @@
    "behind": 0.6
   },
   "outside": true,
-  "tension": true
+  "tension": true,
+  "start_zoom": 0.16,
+  "offset": [
+   0,
+   -120
+  ]
  },
  "glass": {
   "plates": [
    "hook"
   ],
-  "start_zoom": 0.08,
+  "start_zoom": 0.06,
   "push": 0.16,
   "move": {
    "x": -16,
@@ -123,6 +138,118 @@
    "behind": 0.55
   },
   "outside": true,
+  "tension": true,
+  "offset": [
+   0,
+   0
+  ]
+ },
+ "face": {
+  "plates": [
+   "face"
+  ],
+  "start_zoom": 0.04,
+  "push": 0.12,
+  "move": {
+   "x": 14,
+   "dolly": 0.1,
+   "sway": 4
+  },
+  "jolt": 26,
+  "lift": 4,
+  "gain": 1.6,
+  "snow": {
+   "n": 700,
+   "speed": 260,
+   "wind": 120,
+   "size": 3.0,
+   "alpha": 0.65,
+   "behind": 0.6
+  },
+  "outside": true,
   "tension": true
+ },
+ "window2": {
+  "plates": [
+   "hook"
+  ],
+  "start_zoom": 0.14,
+  "offset": [
+   0,
+   0
+  ],
+  "push": 0.1,
+  "move": {
+   "x": -20,
+   "dolly": 0.08,
+   "sway": 5
+  },
+  "lift": 4,
+  "gain": 1.6,
+  "snow": {
+   "n": 700,
+   "speed": 260,
+   "wind": 120,
+   "size": 3.0,
+   "alpha": 0.65,
+   "behind": 0.55
+  },
+  "outside": true,
+  "tension": true
+ },
+ "face2": {
+  "plates": [
+   "face"
+  ],
+  "start_zoom": 0.14,
+  "push": 0.18,
+  "move": {
+   "x": -12,
+   "dolly": 0.12,
+   "sway": 3
+  },
+  "jolt": 26,
+  "lift": 4,
+  "gain": 1.6,
+  "snow": {
+   "n": 700,
+   "speed": 260,
+   "wind": 120,
+   "size": 3.0,
+   "alpha": 0.65,
+   "behind": 0.6
+  },
+  "outside": true,
+  "tension": true
+ },
+ "coach": {
+  "plates": [
+   "windshield"
+  ],
+  "move": {
+   "x": -18,
+   "dolly": 0.08,
+   "sway": 4
+  },
+  "shake": 14,
+  "lift": 4,
+  "gain": 1.5,
+  "snow": {
+   "n": 700,
+   "speed": 260,
+   "wind": 120,
+   "size": 3.0,
+   "alpha": 0.65,
+   "behind": 0.5
+  },
+  "outside": true,
+  "tension": true,
+  "start_zoom": 0.45,
+  "offset": [
+   0,
+   90
+  ],
+  "push": 0.1,
+  "jolt": 22
  }
 }

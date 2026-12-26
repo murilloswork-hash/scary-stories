@@ -3,23 +3,30 @@ SHOT hook
 !sting
 Never open your eyes while the crossing bell rings.
 SHOT crossing
-!bells
 I drive home at three a.m. Those tracks have been dead since nineteen fifty-eight.
+!bells
+!gate
 But tonight, the bell rang, and the gate came down.
 SHOT windshield
 I shut my eyes. A train came.
 !train
+SHOT coach
+!sting
 It didn't pass.
 !brakes
 It stopped, right beside me.
 SHOT window
-Footsteps. Then something tapped my window.
 !lean
+Footsteps. Then something tapped my window.
 !punch
 !beat 0.6
 Click, click.
+SHOT face
+!sting
 V: Ticket, please.
+SHOT window2
 Then it read my name off a list.
+SHOT face2
 V: Nora Hale. Seat fourteen.
 SHOT glass
 !sting

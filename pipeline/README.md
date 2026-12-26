@@ -51,6 +51,7 @@ Put `$WORK/shots.json` next to the run. Any shot name in it overrides the librar
 ```
 
 - `mode`: "static" (default), "crossfade" (A→B when the story hits `!<event>`), "progress" (A→B slowly across the shot), or "flicker" (B flashes in at random; `rate` defaults to 0.1).
+- `start_zoom`: zoom at the start (a punch-in when used as its own shot). `offset`: [dx, dy] fixed reframe in px (negative dy shows more of the lower part).
 - `push`: zoom over the shot. `drift`: handheld sway in px. `shake`: jolt on knocks. `pan`: [dx, dy] over the shot. `lift`/`gain`: brightness grade. `ripple`: water distortion below that y pixel. `fog`: needs `<plate>_z.png`.
 - Sound tags: `outside` (wind), `lake` and `lake_far` (water), `tension` (rising drone), `tick` (clock).
 

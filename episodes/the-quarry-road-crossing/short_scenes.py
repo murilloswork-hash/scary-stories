@@ -29,5 +29,13 @@ def window():
     cam((-0.25,-0.2,1.15),(-1.35,0.12,1.3),30)
     step(0); out('window',0.6)
     if ANIM: lib.render_anim(OUT+'lean',lambda k: step(k,20),20,(0.0,0.0,1.0,0.78),0.6,fps=10)
+def crossing_off():     # same view, lights dark and the gate still up: the gate swings down on the bell
+    reset(); m=qr.M(); qr.night(.12); qr.ground(m); qr.trees(m)
+    qr.crossbuck(m,4.0,qr.YT-2.0,False,face=-1,gate_down=False); qr.crossbuck(m,-4.0,qr.YT+2.0,False,face=1,gate_down=False)
+    qr.moon_fill(); qr.headlights(-1.0,3200)
+    cam((1.2,1.0,1.4),(3.6,qr.YT,2.3),30); out('crossing_off',8)
+def face():            # tight on the conductor's face through the glass
+    step=qr.window_setup(); step(23)
+    cam((-0.42,-0.02,1.22),(-1.3,0.10,1.36),95); out('face',0.8)
 if __name__=='__main__':
     for a in sys.argv[1:]: globals()[a]()

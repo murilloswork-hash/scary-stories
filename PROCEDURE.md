@@ -1,6 +1,6 @@
 # How each scheduled run works
 
-Two scheduled tasks use this file (schedule chosen by the user on 2026-12-26: vertical video is the main product). **Episode runs** (Fridays) make and post one new full episode and queue its Short. **Daily Short runs** (Saturday to Thursday) post the queued Short if there is one, otherwise make a brand-new standalone Short, and post it to YouTube Shorts and TikTok. Windsor.ai's free plan allows only **1 YouTube upload per day** (resets at midnight Pacific), so an episode run never uploads a Short and a Daily Short run never uploads an episode. TikTok doesn't use up that limit. Full episodes never go to TikTok. Every TikTok version is its own **61–90 second** cut (TikTok only pays for videos over 1 minute); the YouTube Short stays 25–35 s.
+Three scheduled tasks use this file (schedule chosen by the user on 2026-12-26: vertical video is the main product). **Episode runs** (Fridays) make and post one new full episode and queue its Short. **Daily Short runs** (Saturday to Thursday) post the queued Short if there is one, otherwise make a brand-new standalone Short, and post it to YouTube Shorts and TikTok. Windsor.ai's free plan allows only **1 YouTube upload per day** (resets at midnight Pacific), so an episode run never uploads a Short and a Daily Short run never uploads an episode. TikTok doesn't use up that limit. **Evening TikTok runs** (every day) post one extra TikTok-only story. Full episodes never go to TikTok. Every TikTok version is its own **61–90 second** cut (TikTok only pays for videos over 1 minute); the YouTube Short stays 25–35 s.
 
 Goal: original, high-quality, catchy horror that viewers enjoy, and that stays eligible for YouTube monetization. YouTube demonetizes whole channels for "inauthentic content" (mass-produced, template-like videos with little variation), so **every episode must look and feel different**.
 
@@ -93,6 +93,20 @@ Constants: YouTube account id for Windsor.ai = `210251`. TikTok (`tiktok_organic
 6. Never post a Short that hasn't passed every check.
 7. Short scripts must not give away an episode's twist.
 8. Clean up a queued Short after posting: after a YouTube success, `git rm` its `.mp4` and `.json` and add its URL to that episode's row in `episodes.md`. After a TikTok success, `git rm` the TikTok `.mp4` and add "TikTok: posted <date>" to the row. Before removing the `.json`, make sure TikTok is done or skipped. Commit and push.
+
+## Evening TikTok run
+
+Every day at about 4 pm Pacific, a third task makes one **TikTok-only** story and posts it around 7 pm. It never uploads to YouTube.
+
+1. Clone the repo, read this file and `pipeline/README.md`, then run setup.
+2. Make a brand-new standalone story exactly as in Daily Short run step 4, with these differences:
+   - Only `tiktok.txt` (150–210 words, 61–90 s). No YouTube `short.txt`.
+   - The concept must differ from every entry in `episodes.md` and `shorts.md`, including the Short posted earlier today.
+   - Build with `TT_ENDTEXT="FOLLOW FOR MORE" make_short.sh tiktok.txt "HEADLINE" $WORK/tt_tmp.mp4 $WORK/tiktok.mp4`. `qa.py tiktok tiktok.mp4` must PASS.
+   - Frame checks and the independent review by a separate agent are required, as for a Daily Short.
+3. Commit the video under `queue/tiktok/`, confirm its raw URL, then post it once with `tiktok_organic_create_video_post` (caption: the rule, 3–4 hashtags, always #ai, ≤150 characters). Follow the TikTok rules in Daily Short run step 5.
+4. `git rm` the video, keep the script and `short_scenes.py` under `shorts/<YYYY-MM-DD>-<slug>/`, and add a row to `shorts.md` marked "TikTok only". Commit and push.
+5. Send the user one short message: the title and whether it was posted. If anything fails, post nothing and say what failed.
 
 ## What we've learned (update this when the numbers change)
 

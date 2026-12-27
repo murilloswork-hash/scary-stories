@@ -1,0 +1,52 @@
+TITLE: Don't Wave Back
+SHOT hook
+!wave
+!sting
+If someone waves at you from the ice at night, don't wave back.
+SHOT lake
+My uncle taught me that, the winter I started ice fishing on Gray Lake.
+SHOT lore
+People fall through every year, he said.
+SHOT lore2
+The drowned ones wave, so you'll wave back. And if you do, you walk out to meet them.
+SHOT lake2
+Last night, I fished late in his shack. Alone.
+SHOT window
+Around midnight, I looked out the little window.
+SHOT far
+!sting
+A man was standing out on the ice. Waving.
+SHOT far2
+Slow. Both arms. Like someone drowning.
+SHOT count
+I didn't wave. I looked away, and counted to sixty.
+SHOT gone
+When I looked again, he was gone.
+SHOT inside
+Then my line went tight.
+!sting
+Something pulled, hard, from under the ice.
+SHOT hole
+I leaned over the hole.
+!face
+!sting
+A white face stared up at me from the water.
+SHOT hole2
+!rise
+It drifted up, until its lips touched the surface.
+V: Wave.
+SHOT back
+I scrambled back, against the wall.
+SHOT reflect
+In the black window, I saw my reflection.
+SHOT reflect2
+I didn't wave. I swear I didn't.
+!rwave
+!sting
+But my reflection did.
+SHOT walk
+And out on the ice, he was back. He stopped waving.
+!beat 0.4
+SHOT walk2
+And started walking toward me.
+!beat 1.6

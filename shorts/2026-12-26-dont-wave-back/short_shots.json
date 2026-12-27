@@ -1,0 +1,431 @@
+{
+ "hook": {
+  "plates": [
+   "hook"
+  ],
+  "anim": "wave",
+  "anim_event": "wave",
+  "move": {
+   "x": 18,
+   "dolly": 0.08,
+   "sway": 5
+  },
+  "push": 0.1,
+  "lift": 4,
+  "gain": 1.5,
+  "snow": {
+   "n": 600,
+   "speed": 240,
+   "wind": 110,
+   "size": 3.0,
+   "alpha": 0.6
+  },
+  "outside": true,
+  "tension": true,
+  "start_zoom": 0.04
+ },
+ "lake": {
+  "plates": [
+   "lake"
+  ],
+  "move": {
+   "x": -30,
+   "dolly": 0.1
+  },
+  "push": 0.08,
+  "lift": 4,
+  "gain": 1.45,
+  "snow": {
+   "n": 600,
+   "speed": 240,
+   "wind": 110,
+   "size": 3.0,
+   "alpha": 0.6
+  },
+  "outside": true,
+  "tension": true,
+  "start_zoom": 0.04
+ },
+ "lake2": {
+  "plates": [
+   "lake"
+  ],
+  "move": {
+   "x": 20,
+   "dolly": 0.08,
+   "sway": 4
+  },
+  "push": 0.12,
+  "lift": 4,
+  "gain": 1.45,
+  "snow": {
+   "n": 600,
+   "speed": 240,
+   "wind": 110,
+   "size": 3.0,
+   "alpha": 0.6
+  },
+  "outside": true,
+  "tension": true,
+  "start_zoom": 0.35,
+  "offset": [
+   -180,
+   -100
+  ]
+ },
+ "inside": {
+  "plates": [
+   "inside_a"
+  ],
+  "move": {
+   "x": 24,
+   "dolly": 0.1,
+   "sway": 4
+  },
+  "push": 0.1,
+  "lift": 4,
+  "gain": 1.45,
+  "tension": true,
+  "start_zoom": 0.04,
+  "jolt": 30
+ },
+ "window": {
+  "plates": [
+   "window_a"
+  ],
+  "move": {
+   "x": -20,
+   "dolly": 0.1
+  },
+  "push": 0.16,
+  "lift": 4,
+  "gain": 1.45,
+  "snow": {
+   "n": 600,
+   "speed": 240,
+   "wind": 110,
+   "size": 3.0,
+   "alpha": 0.6,
+   "behind": 0.45
+  },
+  "outside": true,
+  "tension": true,
+  "start_zoom": 0.1,
+  "offset": [
+   -30,
+   30
+  ]
+ },
+ "far": {
+  "plates": [
+   "far"
+  ],
+  "move": {
+   "x": 16,
+   "dolly": 0.08,
+   "sway": 5
+  },
+  "push": 0.14,
+  "lift": 6,
+  "gain": 1.9,
+  "snow": {
+   "n": 220,
+   "speed": 240,
+   "wind": 110,
+   "size": 2.6,
+   "alpha": 0.4
+  },
+  "outside": true,
+  "tension": true,
+  "start_zoom": 0.08,
+  "jolt": 24
+ },
+ "count": {
+  "plates": [
+   "inside_a",
+   "inside_b"
+  ],
+  "mode": "flicker",
+  "rate": 0.18,
+  "move": {
+   "x": -16,
+   "dolly": 0.08,
+   "sway": 3
+  },
+  "push": 0.08,
+  "lift": 4,
+  "gain": 1.45,
+  "tension": true,
+  "tick": true,
+  "start_zoom": 0.6,
+  "offset": [
+   72,
+   460
+  ]
+ },
+ "gone": {
+  "plates": [
+   "window_a"
+  ],
+  "move": {
+   "x": 22,
+   "dolly": 0.1
+  },
+  "push": 0.12,
+  "lift": 3,
+  "gain": 1.2,
+  "snow": {
+   "n": 600,
+   "speed": 240,
+   "wind": 110,
+   "size": 3.0,
+   "alpha": 0.6,
+   "behind": 0.45
+  },
+  "outside": true,
+  "tension": true,
+  "start_zoom": 0.25,
+  "offset": [
+   -60,
+   40
+  ]
+ },
+ "hole": {
+  "plates": [
+   "hole_a",
+   "hole_b"
+  ],
+  "mode": "crossfade",
+  "event": "face",
+  "xfade": 1.2,
+  "move": {
+   "x": -18,
+   "dolly": 0.1,
+   "sway": 4
+  },
+  "push": 0.14,
+  "lift": 3,
+  "gain": 1.3,
+  "tension": true,
+  "start_zoom": 0.06,
+  "jolt": 24
+ },
+ "hole2": {
+  "plates": [
+   "hole_b",
+   "hole_c"
+  ],
+  "mode": "crossfade",
+  "event": "rise",
+  "xfade": 0.8,
+  "move": {
+   "x": 14,
+   "dolly": 0.1,
+   "sway": 3
+  },
+  "push": 0.16,
+  "lift": 3,
+  "gain": 1.3,
+  "tension": true,
+  "start_zoom": 0.35,
+  "offset": [
+   -29,
+   -310
+  ]
+ },
+ "reflect": {
+  "plates": [
+   "reflect"
+  ],
+  "move": {
+   "x": -16,
+   "dolly": 0.08,
+   "sway": 4
+  },
+  "push": 0.12,
+  "lift": 4,
+  "gain": 1.5,
+  "tension": true,
+  "start_zoom": 0.05,
+  "jolt": 26
+ },
+ "walk": {
+  "plates": [
+   "window_c"
+  ],
+  "move": {
+   "x": 18,
+   "dolly": 0.12
+  },
+  "push": 0.1,
+  "lift": 6,
+  "gain": 1.75,
+  "snow": {
+   "n": 600,
+   "speed": 240,
+   "wind": 110,
+   "size": 3.0,
+   "alpha": 0.6,
+   "behind": 0.45
+  },
+  "outside": true,
+  "tension": true,
+  "start_zoom": 0.05,
+  "offset": [
+   50,
+   48
+  ]
+ },
+ "lore": {
+  "plates": [
+   "lore"
+  ],
+  "move": {
+   "x": -24,
+   "dolly": 0.1,
+   "sway": 4
+  },
+  "push": 0.1,
+  "lift": 4,
+  "gain": 1.5,
+  "snow": {
+   "n": 600,
+   "speed": 240,
+   "wind": 110,
+   "size": 3.0,
+   "alpha": 0.6
+  },
+  "outside": true,
+  "tension": true,
+  "start_zoom": 0.2,
+  "offset": [
+   0,
+   100
+  ]
+ },
+ "lore2": {
+  "plates": [
+   "lore"
+  ],
+  "move": {
+   "x": 18,
+   "dolly": 0.12,
+   "sway": 3
+  },
+  "push": 0.2,
+  "lift": 4,
+  "gain": 1.5,
+  "snow": {
+   "n": 600,
+   "speed": 240,
+   "wind": 110,
+   "size": 3.0,
+   "alpha": 0.6
+  },
+  "outside": true,
+  "tension": true,
+  "start_zoom": 0.5,
+  "offset": [
+   30,
+   -100
+  ]
+ },
+ "back": {
+  "plates": [
+   "inside_a"
+  ],
+  "move": {
+   "x": -18,
+   "dolly": 0.1,
+   "sway": 6
+  },
+  "push": 0.12,
+  "lift": 4,
+  "gain": 1.45,
+  "tension": true,
+  "start_zoom": 0.6,
+  "offset": [
+   -320,
+   340
+  ],
+  "shake": 12
+ },
+ "walk2": {
+  "plates": [
+   "window_c"
+  ],
+  "move": {
+   "x": -14,
+   "dolly": 0.12,
+   "sway": 3
+  },
+  "push": 0.2,
+  "lift": 6,
+  "gain": 1.75,
+  "snow": {
+   "n": 600,
+   "speed": 240,
+   "wind": 110,
+   "size": 3.0,
+   "alpha": 0.6,
+   "behind": 0.45
+  },
+  "outside": true,
+  "tension": true,
+  "start_zoom": 0.15,
+  "offset": [
+   80,
+   60
+  ]
+ },
+ "far2": {
+  "plates": [
+   "far"
+  ],
+  "move": {
+   "x": -12,
+   "dolly": 0.08,
+   "sway": 4
+  },
+  "push": 0.12,
+  "lift": 6,
+  "gain": 1.9,
+  "snow": {
+   "n": 220,
+   "speed": 240,
+   "wind": 110,
+   "size": 2.6,
+   "alpha": 0.4
+  },
+  "outside": true,
+  "tension": true,
+  "start_zoom": 0.45,
+  "jolt": 24,
+  "offset": [
+   0,
+   210
+  ]
+ },
+ "reflect2": {
+  "plates": [
+   "reflect"
+  ],
+  "anim": "rwave",
+  "anim_event": "rwave",
+  "move": {
+   "x": 14,
+   "dolly": 0.1,
+   "sway": 4
+  },
+  "push": 0.12,
+  "lift": 4,
+  "gain": 1.5,
+  "tension": true,
+  "start_zoom": 0.2,
+  "jolt": 26,
+  "offset": [
+   0,
+   40
+  ]
+ }
+}

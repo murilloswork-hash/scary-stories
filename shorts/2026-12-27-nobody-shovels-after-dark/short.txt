@@ -1,0 +1,41 @@
+TITLE: Nobody Shovels After Dark
+SHOT hook
+!lift
+!sting
+In this town, nobody shovels their walk after dark.
+SHOT lore0
+Something walks here that can't cross deep snow.
+SHOT lorez
+A clear path lets it in.
+SHOT storm
+Then the blizzard hit.
+SHOT dig
+At midnight, I dug a path to the street.
+SHOT street
+The only clear path on the whole block.
+SHOT end
+At my door, I turned around.
+SHOT end2
+!sting
+Someone was standing at the end of it.
+SHOT window
+I locked the door.
+SHOT walk
+!step
+It came up my path.
+SHOT porch
+!sting
+It stopped at my door.
+SHOT porch2
+!grab
+And picked up my shovel.
+SHOT side
+Now I hear scraping.
+SHOT side2
+!beat 0.15
+!dig
+!sting
+It's digging a new path.
+SHOT side3
+To my bedroom window.
+!beat 1.4

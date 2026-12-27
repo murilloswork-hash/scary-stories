@@ -1,0 +1,55 @@
+TITLE: Nobody Shovels After Dark
+SHOT hook
+!lift
+!sting
+In this town, nobody shovels their walk after dark.
+SHOT lore0
+I moved here in November.
+SHOT lore1
+My neighbor across the street, Mr. Aldous, told me the rule on my first day.
+SHOT lore2
+Something walks these streets in winter, he said. It can't cross deep snow.
+SHOT lore3
+But a path cleared at night is an invitation.
+SHOT storm
+I laughed. Then the blizzard hit, and I had an early shift.
+SHOT dig
+So at midnight, I dug a path from my door to the street.
+SHOT street
+When I finished, I looked down the block. Every other walk was buried.
+SHOT street2
+Mine was the only clear path.
+SHOT neighbor
+Across the street, one light was still on.
+!out
+Then Mr. Aldous's light went out.
+SHOT end
+At my door, I turned around.
+!appear
+!sting
+Someone was standing at the end of my path.
+SHOT end2
+Snow up to its knees on either side. But it stood on my path, perfectly still.
+SHOT window
+I ran inside, locked the door, and watched from the window.
+SHOT walk
+!step
+It came up my path. Slowly. Like it had all night.
+SHOT porch
+!sting
+It stopped at my door. It didn't knock.
+SHOT porch3
+It turned, and looked right at me.
+SHOT porch2
+!grab
+Then it reached down, and picked up my shovel.
+SHOT side
+Then I heard it. Scrape. Scrape. Around the side of the house.
+SHOT side2
+!beat 0.15
+!dig
+!sting
+It's digging a new path now.
+SHOT side3
+To my bedroom window.
+!beat 1.4

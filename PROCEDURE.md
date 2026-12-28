@@ -1,6 +1,6 @@
 # How each scheduled run works
 
-Four scheduled tasks use this file (schedule chosen by the user on 2026-12-26 and 2026-12-28: vertical video is the main product). **Episode runs** (Fridays) make and post one new full episode and queue its Short. **Daily Short runs** (Saturday to Thursday) post the queued Short if there is one, otherwise make a brand-new standalone Short, and post it to YouTube Shorts and TikTok. Windsor.ai's free plan allows only **1 YouTube upload per day** (resets at midnight Pacific), so an episode run never uploads a Short and a Daily Short run never uploads an episode. TikTok doesn't use up that limit. **Evening TikTok runs** (every day) post one extra TikTok-only story. Full episodes never go to TikTok. Every TikTok version is its own **61–90 second** cut (TikTok only pays for videos over 1 minute); the YouTube Short stays 25–35 s.
+Six scheduled tasks use this file (schedule chosen by the user on 2026-12-26 and 2026-12-28; five TikToks a day: vertical video is the main product). **Episode runs** (Fridays) make and post one new full episode and queue its Short. **Daily Short runs** (Saturday to Thursday) post the queued Short if there is one, otherwise make a brand-new standalone Short, and post it to YouTube Shorts and TikTok. Windsor.ai's free plan allows only **1 YouTube upload per day** (resets at midnight Pacific), so an episode run never uploads a Short and a Daily Short run never uploads an episode. TikTok doesn't use up that limit. **Evening TikTok runs** (every day) post one extra TikTok-only story. Full episodes never go to TikTok. Every TikTok version is its own **61–90 second** cut (TikTok only pays for videos over 1 minute); the YouTube Short stays 25–35 s.
 
 Goal: original, high-quality, catchy horror that viewers enjoy, and that stays eligible for YouTube monetization. YouTube demonetizes whole channels for "inauthentic content" (mass-produced, template-like videos with little variation), so **every episode must look and feel different**.
 
@@ -10,7 +10,7 @@ Constants: YouTube account id for Windsor.ai = `210251`. TikTok (`tiktok_organic
 
 ## Roblox-style stories (user's choice, 2026-12-28)
 
-From 2026-12-28 every **new** Daily Short, Evening TikTok and Night TikTok is a Roblox-style story made with `roblox/` (read `roblox/README.md`; run `roblox/setup.sh` instead of `pipeline/setup.sh`). Where the steps below talk about Blender plates, depth maps, `human.py` or `make_short.sh`, use `roblox/make.sh` instead. Everything else still applies: all content limits, `qa.py`, the Swipe test, the independent review, posting rules and logs. Friday episodes don't change.
+From 2026-12-28 every **new** Daily Short and every TikTok-only story (Morning, Afternoon, Evening, Night) is a Roblox-style story made with `roblox/` (read `roblox/README.md`; run `roblox/setup.sh` instead of `pipeline/setup.sh`). Where the steps below talk about Blender plates, depth maps, `human.py` or `make_short.sh`, use `roblox/make.sh` instead. Everything else still applies: all content limits, `qa.py`, the Swipe test, the independent review, posting rules and logs. Friday episodes don't change.
 
 What the hits have in common (5 Roblox horror Shorts, 255K-2.5M views). Use the pattern, **never their words, monsters, names or stories**, and never copy or lightly reword anyone's transcript:
 1. The first line is a rule: "In this town, never...", "In this world, if...", "Never ... when ...". Rotate the wording.
@@ -33,7 +33,7 @@ Kai and Benji (`roblox/examples/`) are a series: Part 1 posted 2026-12-28, Part 
 - Title, description, tags and TikTok caption come from `meta.json`. Every check, the Swipe test and the independent review still apply.
 - If the day's YouTube upload is already used, leave the folder for the next day and invent a new TikTok-only story instead.
 - After posting, `git mv` the folder to `shorts/`, log it in `shorts.md`, and include `pinned_comment` in the message so the user can pin it.
-- Evening and Night TikTok runs never use these, and must pick concepts different from every folder here.
+- TikTok-only runs (Morning, Afternoon, Evening, Night) never use these, and must pick concepts different from every folder here.
 
 ---
 
@@ -153,6 +153,18 @@ Every day at about 4 pm Pacific, a third task makes one **TikTok-only** story an
 ## Night TikTok run
 
 Every day at about 7:30 pm Pacific, a fourth task makes one more TikTok-only story. Follow the Evening TikTok run exactly, with a concept that also differs from both of today's other videos. Mark its row in `shorts.md` "TikTok only (night)". It never uploads to YouTube.
+
+## Morning and Afternoon TikTok runs
+
+Added 2026-12-28 because the user wants more on TikTok. They start at about 5:15 am and 2 pm Pacific and each makes one more TikTok-only story. Follow the Evening TikTok run exactly. Mark the row in `shorts.md` "TikTok only (morning)" or "TikTok only (afternoon)". They never upload to YouTube.
+
+## Rules for every run that makes a new story
+
+Runs can overlap, and five stories a day makes repeats easy, so:
+1. **Claim the concept first.** Right after choosing a concept, and before building, pull the latest `main`, compare it with every row of `shorts.md` and `episodes.md` and every folder in `queue/scripts/`, then add a row to `shorts.md` marked "in progress" with the rule and twist, and push. If someone else has claimed something similar, choose again. Update that same row when the video is posted, or mark it "not posted" with the reason.
+2. **Vary the shape, not just the monster.** Look at the last five rows. Use a different kind of setting, threat, twist and opening line from all of them.
+3. **Never overwrite another run's push.** Before each push, `git pull --rebase origin main`; if the clone is shallow and that fails, run `git fetch --unshallow origin main` first. Never force-push. Touch only your own files and row.
+4. **Retry once.** If a TikTok-only video still has a blocking defect after its review rounds, and less than 2 hours have passed, make one simpler new story (one set, two characters, few props) and put it through every check. If that fails too, post nothing and tell the user why. Never lower a check to get a video out.
 
 ## What we've learned (update this when the numbers change)
 

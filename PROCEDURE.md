@@ -1,12 +1,30 @@
 # How each scheduled run works
 
-Three scheduled tasks use this file (schedule chosen by the user on 2026-12-26: vertical video is the main product). **Episode runs** (Fridays) make and post one new full episode and queue its Short. **Daily Short runs** (Saturday to Thursday) post the queued Short if there is one, otherwise make a brand-new standalone Short, and post it to YouTube Shorts and TikTok. Windsor.ai's free plan allows only **1 YouTube upload per day** (resets at midnight Pacific), so an episode run never uploads a Short and a Daily Short run never uploads an episode. TikTok doesn't use up that limit. **Evening TikTok runs** (every day) post one extra TikTok-only story. Full episodes never go to TikTok. Every TikTok version is its own **61–90 second** cut (TikTok only pays for videos over 1 minute); the YouTube Short stays 25–35 s.
+Four scheduled tasks use this file (schedule chosen by the user on 2026-12-26 and 2026-12-28: vertical video is the main product). **Episode runs** (Fridays) make and post one new full episode and queue its Short. **Daily Short runs** (Saturday to Thursday) post the queued Short if there is one, otherwise make a brand-new standalone Short, and post it to YouTube Shorts and TikTok. Windsor.ai's free plan allows only **1 YouTube upload per day** (resets at midnight Pacific), so an episode run never uploads a Short and a Daily Short run never uploads an episode. TikTok doesn't use up that limit. **Evening TikTok runs** (every day) post one extra TikTok-only story. Full episodes never go to TikTok. Every TikTok version is its own **61–90 second** cut (TikTok only pays for videos over 1 minute); the YouTube Short stays 25–35 s.
 
 Goal: original, high-quality, catchy horror that viewers enjoy, and that stays eligible for YouTube monetization. YouTube demonetizes whole channels for "inauthentic content" (mass-produced, template-like videos with little variation), so **every episode must look and feel different**.
 
 Never post a video that has not passed every check below. If something can't be fixed, post nothing and tell the user exactly what failed.
 
 Constants: YouTube account id for Windsor.ai = `210251`. TikTok (`tiktok_organic`) account id = `_0001BvE_whLeNejc9RMWE1BNdKncEEJvXTi` ("spooky"). Repo = `murilloswork-hash/scary-stories`. Raw file URL = `https://raw.githubusercontent.com/murilloswork-hash/scary-stories/main/<path>`. Times are America/Los_Angeles.
+
+## Roblox-style stories (user's choice, 2026-12-28)
+
+From 2026-12-28 every **new** Daily Short, Evening TikTok and Night TikTok is a Roblox-style story made with `roblox/` (read `roblox/README.md`; run `roblox/setup.sh` instead of `pipeline/setup.sh`). Where the steps below talk about Blender plates, depth maps, `human.py` or `make_short.sh`, use `roblox/make.sh` instead. Everything else still applies: all content limits, `qa.py`, the Swipe test, the independent review, posting rules and logs. Friday episodes don't change.
+
+What the hits have in common (5 Roblox horror Shorts, 255K-2.5M views). Use the pattern, **never their words, monsters, names or stories**, and never copy or lightly reword anyone's transcript:
+1. The first line is a rule: "In this town, never...", "In this world, if...", "Never ... when ...". Rotate the wording.
+2. The rule threatens someone the narrator loves: a sibling, parent, grandparent or best friend.
+3. Something copies a voice or face they trust.
+4. One small detail (a text, a sound, a habit) proves that person isn't real.
+5. The last line turns on the viewer or leaves the threat open.
+Don't use all five in the same order every time. Keep it spooky, not graphic: no gore, nobody shown being hurt, no child dying on screen. Don't ask viewers to like so that a monster won't get them.
+
+**Every video must be clearly different** (YouTube can demonetize the whole channel for template-like videos): new rule, monster, set, character look and twist, checked against `shorts.md` and `episodes.md`.
+
+Unused original rules to start from (delete each once used, and add your own): never count the kids on the school bus; if your shadow waves first, don't wave back; never accept a friend request from yourself; if the ice cream truck comes at night, hide your shoes; never finish a song you hear in the vent; if your dog barks at Mom, don't hug her; never sit in the empty chair at dinner; if the lifeguard isn't blinking, get out of the pool; never pick up a toy you already threw away; if your teacher takes attendance twice, don't answer.
+
+Kai and Benji (`roblox/examples/`) are a series: Part 1 posted 2026-12-28, Part 2 queued for 2026-12-29. Don't make a Part 3 unless the user asks. Other stories use new characters.
 
 ---
 
@@ -86,13 +104,14 @@ The viewer is a 15-year-old with a thumb on the screen. Any second where nothing
 
 1. Clone the repo as above, read this file and `pipeline/README.md`, then run setup.
 2. Retry every entry in `thumbs/pending.json`, and remove the ones that succeed.
-3. **If `queue/shorts/` has a `.mp4`**, post the oldest one (steps 3a–3e) and stop there; don't make a new Short today.
+3. **If `queue/shorts/` has a `.mp4`** whose `.json` has no `not_before` date later than today, post the oldest one (steps 3a–3e) and stop there; don't make a new Short today.
    a. Run `qa.py short` on it; it must PASS (a Short made before 2026-12-25 may be up to 38+ s). Confirm its raw URL returns HTTP 200.
    b. Upload it with `youtube_upload_video`, account `210251`, using its `.json` metadata: `privacy_status` "public", `category_id` "24", `made_for_kids` false. If the daily limit is reached, stop and try again next run.
    c. TikTok: if `queue/tiktok/<same name>.mp4` exists, run `qa.py tiktok` on it (`qa.py short` for files queued before 2026-12-26), confirm its raw URL, then post it once with `tiktok_organic_create_video_post`, the TikTok account id, that raw URL and `tiktok_caption` (add #ai if missing). See the TikTok rules below.
    d. Clean up as in step 8 below.
    e. Send the user one short message: the YouTube link, and whether TikTok was posted.
-4. **Otherwise make a new standalone Short.** It is a complete mini-story, not a piece of an episode, and it must be as original and as carefully made as an episode:
+   If the `.json` says TikTok is handled separately, don't post it to TikTok.
+4. **Otherwise make a new standalone Short.** (If a video was already uploaded to YouTube today, or the daily limit is reached, make and post only the TikTok cut today and don't queue a Short. On 2026-12-28 the YouTube upload is already used.) It is a complete mini-story, not a piece of an episode, and it must be as original and as carefully made as an episode:
    - Concept: a new strange rule, place, threat and twist, different from every entry in `episodes.md` and `shorts.md` (create `shorts.md` if missing). Same content limits as the Episode run, step 2.
    - Write `shorts/<YYYY-MM-DD>-<slug>/short.txt` (70–90 words, 25–35 s, structure as in Episode run step 7) and `tiktok.txt` (150–210 words, 61–90 s, the same story told longer). The first line is the rule. Rotate the rule format.
    - Write `short_scenes.py` there: 4–6 new vertical plates built with `real.py` surfaces and `human.py` figures, each with a depth map, plus one `render_anim` scare (20 frames). Preview at `PCT=33 SAMP=8`, look at a contact sheet, fix problems, then render finals at `PCT=80 SAMP=14`. Paint out nothing you could fix by re-rendering.
@@ -121,6 +140,10 @@ Every day at about 4 pm Pacific, a third task makes one **TikTok-only** story an
 3. Commit the video under `queue/tiktok/`, confirm its raw URL, then post it once with `tiktok_organic_create_video_post` (caption: the rule, 3–4 hashtags, always #ai, ≤150 characters). Follow the TikTok rules in Daily Short run step 5.
 4. `git rm` the video, keep the script and `short_scenes.py` under `shorts/<YYYY-MM-DD>-<slug>/`, and add a row to `shorts.md` marked "TikTok only". Commit and push.
 5. Send the user one short message: the title and whether it was posted. If anything fails, post nothing and say what failed.
+
+## Night TikTok run
+
+Every day at about 7:30 pm Pacific, a fourth task makes one more TikTok-only story. Follow the Evening TikTok run exactly, with a concept that also differs from both of today's other videos. Mark its row in `shorts.md` "TikTok only (night)". It never uploads to YouTube.
 
 ## What we've learned (update this when the numbers change)
 

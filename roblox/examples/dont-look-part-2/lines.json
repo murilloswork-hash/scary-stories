@@ -1,0 +1,19 @@
+{"tail":1.9,"lines":[
+["a1", "My best friend is at my door.", "My BEST FRIEND is at my DOOR", "am_puck", 1.08, 0.12],
+["a2", "But he's trapped inside a video game.", "but he's TRAPPED inside a video game", "am_puck", 1.06, 0.4],
+["b1", "Ten minutes ago, Kai vanished from Roe-blocks.", "Ten minutes ago Kai VANISHED from Roblox", "am_puck", 1.1, 0.2],
+["b2", "Now he's knocking.", "Now he's KNOCKING", "am_puck", 1.0, 1.0],
+["b3", "I looked through the peephole.", "I looked through the PEEPHOLE", "am_puck", 1.06, 0.25],
+["b4", "He was smiling.", "He was SMILING", "am_puck", 0.98, 0.25],
+["b5", "He never blinked.", "He never BLINKED", "am_puck", 0.92, 0.45],
+["c1", "Then my phone buzzed.", "Then my phone BUZZED", "am_puck", 1.06, 0.3],
+["c2", "Benji, that's not me. I'm still in the game.", "“Benji, that's NOT ME I'm STILL in the game”", "am_fenrir", 1.05, 0.4],
+["d1", "I looked again.", "I looked AGAIN", "am_puck", 1.02, 0.4],
+["d2", "He was gone.", "He was GONE", "am_puck", 0.92, 0.5],
+["e1", "Then the handle turned.", "Then the HANDLE TURNED", "am_puck", 1.0, 0.4],
+["e2", "I held the door shut.", "I held the door SHUT", "am_puck", 1.08, 0.3],
+["f1", "And Kai texted one more time.", "And Kai texted one more time", "am_puck", 1.06, 0.3],
+["f2", "Why are you holding the door?", "“WHY are you HOLDING the DOOR?”", "am_fenrir", 1.0, 0.4],
+["f3", "He's behind you.", "“He's BEHIND YOU”", "am_fenrir", 0.88, 1.7],
+["g1", "You let me in when you looked.", "“You LET ME IN when you LOOKED”", "MON", 0.88, 0.45]
+]}

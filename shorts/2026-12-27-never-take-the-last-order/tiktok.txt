@@ -1,0 +1,58 @@
+TITLE: Never Answer the Drive-Thru After Closing
+SHOT hook
+!tilt
+!sting
+Never answer the drive-thru speaker after closing.
+SHOT ext
+My name is Dana. I close alone at a burger place off the old highway.
+SHOT ext2
+Nobody comes out here after dark.
+SHOT note
+My manager taped one rule above the headset.
+SHOT note2
+After midnight, the speaker stays off. No matter what you hear.
+SHOT counter
+Last night, at twelve-forty, the headset beeped.
+SHOT lane
+!car
+A car had pulled up to the speaker. No headlights.
+SHOT lane2
+The voice in my ear sounded so tired.
+SHOT lane2b
+Like it had been driving for days.
+SHOT lane2c
+V: Just one, please.
+SHOT counter2
+I knew the rule. But I pressed the button, and answered. I said we were closed.
+SHOT lane3
+V: I know. I'll come to the window.
+SHOT lane4
+I waited. The car never moved.
+SHOT lane5
+!door
+!sting
+Then its dome light came on. The driver's seat was empty.
+SHOT window
+I slid the drive-thru window shut, and locked it.
+SHOT window2
+!appear
+!sting
+Then something tapped on the glass.
+!knock 3
+Three slow taps.
+SHOT face
+Its face was pressed to the window.
+!tilt2
+It tilted its head.
+SHOT face2
+V: Your order is ready.
+SHOT screen
+Then the order screen chimed.
+SHOT screen2
+!name
+!sting
+It wasn't food. One item. My name. To go.
+SHOT open
+!sting
+Then I heard the window slide open.
+!beat 1.4

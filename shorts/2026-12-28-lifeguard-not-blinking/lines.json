@@ -1,0 +1,229 @@
+{
+"tail": 2.6,
+"lines": [
+[
+"a1",
+"If the lifeguard isn't blinking, get out of the pool.",
+"If the lifeguard ISN'T BLINKING get OUT of the pool",
+"af_heart",
+1.0,
+0.25
+],
+[
+"a2",
+"That's the one rule at our town pool.",
+"That's the ONE RULE at our town pool",
+"af_heart",
+1.08,
+0.3
+],
+[
+"b1",
+"My big brother Theo is the lifeguard.",
+"My big brother THEO is the lifeguard",
+"af_heart",
+1.05,
+0.2
+],
+[
+"b2",
+"He made me promise.",
+"He made me PROMISE",
+"af_heart",
+1.05,
+0.15
+],
+[
+"b3",
+"If you ever see it, don't scream. Don't splash. Just swim for the ladder.",
+"“If you ever see it DON'T SCREAM Don't splash Just swim for the LADDER”",
+"am_michael",
+1.05,
+0.4
+],
+[
+"c1",
+"Last night, I stayed late. Just me, alone in the water.",
+"Last night I stayed late Just me ALONE in the water",
+"af_heart",
+1.08,
+0.25
+],
+[
+"c2",
+"Theo was up in his tall chair, like always.",
+"Theo was up in his tall chair like always",
+"af_heart",
+1.08,
+0.25
+],
+[
+"c3",
+"I called his name. He didn't answer.",
+"I called his name He DIDN'T answer",
+"af_heart",
+1.02,
+0.3
+],
+[
+"c4",
+"He just stared at me.",
+"He just STARED at me",
+"af_heart",
+0.98,
+0.35
+],
+[
+"c5",
+"I counted. Ten seconds.",
+"I counted TEN seconds",
+"af_heart",
+1.0,
+0.8
+],
+[
+"c6",
+"Twenty.",
+"TWENTY",
+"af_heart",
+0.95,
+0.7
+],
+[
+"c7",
+"He didn't blink. Not once.",
+"He didn't BLINK Not ONCE",
+"af_heart",
+0.95,
+0.4
+],
+[
+"d1",
+"So I swam for the ladder. Slow. No splashing.",
+"So I swam for the ladder SLOW No splashing",
+"af_heart",
+1.05,
+0.3
+],
+[
+"d2",
+"That's when I saw the footprints.",
+"That's when I saw the FOOTPRINTS",
+"af_heart",
+1.02,
+0.25
+],
+[
+"d3",
+"Wet footprints, from the deep end, all the way to his chair.",
+"WET footprints from the DEEP END all the way to his chair",
+"af_heart",
+1.05,
+0.3
+],
+[
+"d4",
+"But Theo hates the water. He never goes in.",
+"But Theo HATES the water He NEVER goes in",
+"af_heart",
+1.02,
+0.45
+],
+[
+"e1",
+"I looked up. The chair was empty.",
+"I looked up The chair was EMPTY",
+"af_heart",
+1.0,
+0.6
+],
+[
+"e2",
+"Then a voice, right above me on the ladder.",
+"Then a voice RIGHT ABOVE ME on the ladder",
+"af_heart",
+1.05,
+0.3
+],
+[
+"e3",
+"Maya. Take my hand.",
+"“MAYA Take my HAND”",
+"MON",
+0.85,
+0.45
+],
+[
+"e4",
+"It had Theo's face. And it still wasn't blinking.",
+"It had THEO'S FACE And it STILL wasn't blinking",
+"af_heart",
+1.0,
+0.4
+],
+[
+"f1",
+"I swam to the other side, and I ran all the way home.",
+"I swam to the other side and I RAN all the way home",
+"af_heart",
+1.1,
+0.3
+],
+[
+"f2",
+"Theo's bed stayed empty all night.",
+"Theo's bed stayed EMPTY all night",
+"af_heart",
+1.02,
+0.45
+],
+[
+"g1",
+"Theo came home the next morning, like nothing happened.",
+"Theo came home the next morning like NOTHING happened",
+"af_heart",
+1.06,
+0.3
+],
+[
+"g2",
+"He's back in his chair every night.",
+"He's back in his chair EVERY NIGHT",
+"af_heart",
+1.04,
+0.3
+],
+[
+"g3",
+"And now, he blinks.",
+"And now he BLINKS",
+"af_heart",
+0.95,
+0.35
+],
+[
+"g4",
+"Every three seconds. Exactly.",
+"Every THREE SECONDS EXACTLY",
+"af_heart",
+0.92,
+0.8
+],
+[
+"h1",
+"So if your lifeguard blinks a little too perfectly,",
+"So if YOUR lifeguard blinks a little TOO PERFECTLY",
+"af_heart",
+1.0,
+0.2
+],
+[
+"h2",
+"get out of the pool.",
+"GET OUT of the pool",
+"af_heart",
+0.92,
+0.3
+]
+]
+}

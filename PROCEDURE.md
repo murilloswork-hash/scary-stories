@@ -22,7 +22,7 @@ Don't use all five in the same order every time. Keep it spooky, not graphic: no
 
 **Every video must be clearly different** (YouTube can demonetize the whole channel for template-like videos): new rule, monster, set, character look and twist, checked against `shorts.md` and `episodes.md`.
 
-Unused original rules to start from (delete each once used, and add your own): never count the kids on the school bus; if your shadow waves first, don't wave back; never accept a friend request from yourself; if the ice cream truck comes at night, hide your shoes; never finish a song you hear in the vent; if your dog barks at Mom, don't hug her; never sit in the empty chair at dinner; never pick up a toy you already threw away; if your teacher takes attendance twice, don't answer.
+Unused original rules to start from (delete each once used, and add your own): never count the kids on the school bus; if your shadow waves first, don't wave back; never accept a friend request from yourself; never finish a song you hear in the vent; if your dog barks at Mom, don't hug her; never sit in the empty chair at dinner; never pick up a toy you already threw away; if your teacher takes attendance twice, don't answer.
 
 Kai and Benji (`roblox/examples/`) are a series: Part 1 posted 2026-12-28, Part 2 queued for 2026-12-29. Don't make a Part 3 unless the user asks. Other stories use new characters, except the user-approved Kai and Benji stories in `queue/scripts/` (standalone stories, not Part 3).
 

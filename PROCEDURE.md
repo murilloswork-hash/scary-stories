@@ -24,7 +24,16 @@ Don't use all five in the same order every time. Keep it spooky, not graphic: no
 
 Unused original rules to start from (delete each once used, and add your own): never count the kids on the school bus; if your shadow waves first, don't wave back; never accept a friend request from yourself; if the ice cream truck comes at night, hide your shoes; never finish a song you hear in the vent; if your dog barks at Mom, don't hug her; never sit in the empty chair at dinner; if the lifeguard isn't blinking, get out of the pool; never pick up a toy you already threw away; if your teacher takes attendance twice, don't answer.
 
-Kai and Benji (`roblox/examples/`) are a series: Part 1 posted 2026-12-28, Part 2 queued for 2026-12-29. Don't make a Part 3 unless the user asks. Other stories use new characters.
+Kai and Benji (`roblox/examples/`) are a series: Part 1 posted 2026-12-28, Part 2 queued for 2026-12-29. Don't make a Part 3 unless the user asks. Other stories use new characters, except the user-approved Kai and Benji stories in `queue/scripts/` (standalone stories, not Part 3).
+
+## Script queue (user-approved, 2026-12-28)
+
+`queue/scripts/<YYYY-MM-DD>-<slug>/` holds stories the user has approved: `short.txt`, `tiktok.txt`, `visuals.md` and `meta.json`. Only the **Daily Short run** uses them, one per day, at step 4: take the oldest folder whose `not_before` is today or earlier, and use it in place of inventing a concept.
+- Keep the story, rule, twist and last line. Small wording trims for timing or captions are fine. Speaker labels (`KAI:`, `BENJI:`) are not spoken, and `TEXT:` lines appear on screen only.
+- Title, description, tags and TikTok caption come from `meta.json`. Every check, the Swipe test and the independent review still apply.
+- If the day's YouTube upload is already used, leave the folder for the next day and invent a new TikTok-only story instead.
+- After posting, `git mv` the folder to `shorts/`, log it in `shorts.md`, and include `pinned_comment` in the message so the user can pin it.
+- Evening and Night TikTok runs never use these, and must pick concepts different from every folder here.
 
 ---
 
@@ -111,7 +120,7 @@ The viewer is a 15-year-old with a thumb on the screen. Any second where nothing
    d. Clean up as in step 8 below.
    e. Send the user one short message: the YouTube link, and whether TikTok was posted.
    If the `.json` says TikTok is handled separately, don't post it to TikTok.
-4. **Otherwise make a new standalone Short.** (If a video was already uploaded to YouTube today, or the daily limit is reached, make and post only the TikTok cut today and don't queue a Short. On 2026-12-28 the YouTube upload is already used.) It is a complete mini-story, not a piece of an episode, and it must be as original and as carefully made as an episode:
+4. **Otherwise make a new standalone Short, from `queue/scripts/` if one is due (see "Script queue").** (If a video was already uploaded to YouTube today, or the daily limit is reached, make and post only the TikTok cut today and don't queue a Short. On 2026-12-28 the YouTube upload is already used.) It is a complete mini-story, not a piece of an episode, and it must be as original and as carefully made as an episode:
    - Concept: a new strange rule, place, threat and twist, different from every entry in `episodes.md` and `shorts.md` (create `shorts.md` if missing). Same content limits as the Episode run, step 2.
    - Write `shorts/<YYYY-MM-DD>-<slug>/short.txt` (70–90 words, 25–35 s, structure as in Episode run step 7) and `tiktok.txt` (150–210 words, 61–90 s, the same story told longer). The first line is the rule. Rotate the rule format.
    - Write `short_scenes.py` there: 4–6 new vertical plates built with `real.py` surfaces and `human.py` figures, each with a depth map, plus one `render_anim` scare (20 frames). Preview at `PCT=33 SAMP=8`, look at a contact sheet, fix problems, then render finals at `PCT=80 SAMP=14`. Paint out nothing you could fix by re-rendering.
@@ -134,7 +143,7 @@ Every day at about 4 pm Pacific, a third task makes one **TikTok-only** story an
 1. Clone the repo, read this file and `pipeline/README.md`, then run setup.
 2. Make a brand-new standalone story exactly as in Daily Short run step 4, with these differences:
    - Only `tiktok.txt` (150–210 words, 61–90 s). No YouTube `short.txt`.
-   - The concept must differ from every entry in `episodes.md` and `shorts.md`, including the Short posted earlier today.
+   - The concept must differ from every entry in `episodes.md` and `shorts.md`, including the Short posted earlier today, and from every story in `queue/scripts/`.
    - Build with `TT_ENDTEXT="FOLLOW FOR MORE" make_short.sh tiktok.txt "HEADLINE" $WORK/tt_tmp.mp4 $WORK/tiktok.mp4`. `qa.py tiktok tiktok.mp4` must PASS.
    - Frame checks, the **Swipe test** and the independent review by a separate agent are required, as for a Daily Short.
 3. Commit the video under `queue/tiktok/`, confirm its raw URL, then post it once with `tiktok_organic_create_video_post` (caption: the rule, 3–4 hashtags, always #ai, ≤150 characters). Follow the TikTok rules in Daily Short run step 5.

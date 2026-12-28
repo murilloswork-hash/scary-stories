@@ -1,0 +1,5 @@
+- Set: small blocky town square at night, big counting sign beside a gate, a ring of 12 little houses, no trees anywhere (plant this early).
+- First second: the sign flips 12 to 13 and turns red over the crowd.
+- New looks: mayor, baker, twins. Kai and Benji keep their usual look.
+- Key shots: everyone stepping back from Kai; Benji's hand grabbing Kai's; the one dark house.
+- The person who vanished is never shown being hurt. They are simply missing.

@@ -1,0 +1,5 @@
+- Set: blocky village at the foot of one huge green hill with two round lakes high on its face. Dusk, then moonlight. Show the lakes in the first shot without comment, so the reveal is fair.
+- First second: tiny lit windows, everyone leaning out toward a hill that fills the frame, with a slow swell already moving it.
+- Movement: houses rise and settle with the breathing; props slide.
+- Key shot: both lakes shut like eyelids, then open. End as the hill's top edge starts to lift; cut to black.
+- MONSTER line uses the MON voice.

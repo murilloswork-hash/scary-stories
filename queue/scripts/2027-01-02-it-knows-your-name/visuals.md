@@ -1,0 +1,6 @@
+- Set: Kai's front hall at night plus the street and Benji's lit window opposite. Build a new hallway; don't reuse Q from Part 2.
+- First second: a lit doorway with a shadow under the door and the rule as the headline.
+- TEXT lines are phone messages: show them big on screen (phone2/toast) and don't voice them.
+- BENJI lines at the door use Benji's normal voice (am_puck), slightly too calm. The real Benji never speaks in this story.
+- Key shot: Kai's phone lit with "Yes I can." while Benji shows two empty hands. Hold it, then cut to black.
+- Keep it days apart from Kai & Benji Part 2, which is also a door story.

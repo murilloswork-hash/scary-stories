@@ -1,0 +1,221 @@
+{
+"tail": 5.6,
+"lines": [
+[
+"a1",
+"Hide your shoes when the ice cream truck comes at night.",
+"HIDE YOUR SHOES when the ICE CREAM truck comes at NIGHT",
+"af_bella",
+1.02,
+0.25
+],
+[
+"a2",
+"Everyone on my street does it.",
+"EVERYONE on my street does it",
+"af_bella",
+1.08,
+0.3
+],
+[
+"b1",
+"My grandpa told me why.",
+"My GRANDPA told me why",
+"af_bella",
+1.05,
+0.25
+],
+[
+"b2",
+"It counts the shoes by your door. That's how it knows who's home.",
+"“It COUNTS the shoes by your door That's how it knows WHO'S HOME”",
+"bm_george",
+0.98,
+0.4
+],
+[
+"c1",
+"Last night, at two in the morning, I heard the music.",
+"Last night at TWO in the morning I heard the MUSIC",
+"af_bella",
+1.05,
+0.35
+],
+[
+"c2",
+"Slow. Like a toy running out of batteries.",
+"SLOW Like a toy running out of BATTERIES",
+"af_bella",
+1.03,
+0.4
+],
+[
+"c3",
+"I ran to the porch, and I grabbed every pair.",
+"I ran to the PORCH and I grabbed EVERY pair",
+"af_bella",
+1.1,
+0.2
+],
+[
+"c4",
+"My sneakers. Grandpa's boots.",
+"My sneakers Grandpa's boots",
+"af_bella",
+1.08,
+0.35
+],
+[
+"c5",
+"Then the music stopped. Right outside our house.",
+"Then the music STOPPED right OUTSIDE our house",
+"af_bella",
+1.02,
+0.4
+],
+[
+"d1",
+"I peeked through the curtain.",
+"I peeked through the CURTAIN",
+"af_bella",
+1.05,
+0.3
+],
+[
+"d2",
+"There was no ice cream in that truck.",
+"There was NO ice cream in that truck",
+"af_bella",
+1.02,
+0.45
+],
+[
+"d3",
+"It was full of shoes.",
+"It was FULL of SHOES",
+"af_bella",
+0.95,
+0.6
+],
+[
+"e1",
+"Then the driver got out. He was taller than our door.",
+"Then the DRIVER got out He was TALLER than our door",
+"af_bella",
+1.03,
+0.4
+],
+[
+"e2",
+"He bent down, and he looked at our mat.",
+"He BENT down and he looked at our MAT",
+"af_bella",
+1.0,
+0.4
+],
+[
+"e3",
+"And I saw what I forgot.",
+"And I saw what I FORGOT",
+"af_bella",
+1.0,
+0.35
+],
+[
+"e4",
+"Grandpa's slippers.",
+"Grandpa's SLIPPERS",
+"af_bella",
+0.95,
+0.45
+],
+[
+"e5",
+"Someone is home.",
+"“SOMEONE is HOME”",
+"MON",
+0.95,
+0.6
+],
+[
+"f1",
+"I pulled Grandpa into the closet. We didn't make a sound.",
+"I pulled Grandpa into the CLOSET We didn't make a SOUND",
+"af_bella",
+1.1,
+0.4
+],
+[
+"f2",
+"The doorknob turned.",
+"The doorknob TURNED",
+"af_bella",
+1.0,
+0.8
+],
+[
+"f3",
+"Then the music started again. And the truck drove away.",
+"Then the music started AGAIN and the truck drove AWAY",
+"af_bella",
+1.03,
+0.4
+],
+[
+"g1",
+"But when we came out, the front door was open.",
+"But when we came out the front door was OPEN",
+"af_bella",
+1.03,
+0.4
+],
+[
+"g2",
+"And next to the slippers, there was another pair of shoes.",
+"And next to the slippers there was ANOTHER pair of shoes",
+"af_bella",
+1.03,
+0.35
+],
+[
+"g3",
+"Long. Black. Still warm.",
+"LONG BLACK Still WARM",
+"af_bella",
+0.92,
+0.45
+],
+[
+"g4",
+"Grandpa squeezed my hand.",
+"Grandpa SQUEEZED my hand",
+"af_bella",
+1.03,
+0.25
+],
+[
+"g5",
+"He always takes them off, before he comes inside.",
+"“He always takes them OFF before he comes INSIDE”",
+"bm_george",
+0.9,
+0.5
+],
+[
+"h1",
+"The truck was gone. The driver wasn't.",
+"The TRUCK was gone The DRIVER wasn't",
+"af_bella",
+0.98,
+0.45
+],
+[
+"h2",
+"And upstairs, someone started humming the ice cream song.",
+"And UPSTAIRS someone started HUMMING the ice cream song",
+"af_bella",
+0.96,
+0.3
+]
+]
+}

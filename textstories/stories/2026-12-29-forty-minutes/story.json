@@ -1,0 +1,15 @@
+{"title":"Forty Minutes","song":"Come and See Me - PARTYNEXTDOOR ft. Drake","bpm":85,"voice":"af_heart","speed":0.95,"tail":0,
+"lines":[
+{"scene":"hook","caption":"You're the only one|driving.","say":"You're the only one driving.","beats":4},
+{"scene":"map","caption":"Forty minutes.|Every single time.","say":"Forty minutes. Every single time.","beats":4},
+{"scene":"pull","caption":"One text,|and you're outside.","say":"One text, and you're outside.","beats":4},
+{"scene":"gate","caption":"You know|their gate code.","say":"You know their gate code.","beats":4},
+{"scene":"dog","caption":"Their neighbor's dog|knows your car.","say":"Their neighbor's dog knows your car.","beats":4},
+{"scene":"street","caption":"They don't even|know your street.","say":"They don't even know your street.","beats":4},
+{"scene":"ask","caption":"So you pull over|and ask, \"my place?\"","say":"So you pull over and ask, my place?","beats":6},
+{"scene":"dots","caption":"Three dots...","say":"Three dots...","beats":4},
+{"scene":"far","caption":"\"that's kinda far\"","say":"That's kinda far.","beats":6,"lead":0.5},
+{"scene":"same","caption":"Same road.|Same forty minutes.","say":"Same road. Same forty minutes.","beats":4},
+{"scene":"turn","caption":"So you turn|the car around.","say":"So you turn the car around.","beats":4},
+{"scene":"home","caption":"Funny how|the drive home|feels shorter.","say":"Funny how the drive home feels shorter.","beats":6}],
+"sfx":[["map",0.05,"whoosh"],["pull",0.1,"buzz"],["gate",0.2,"beep",4],["gate",1.5,"chime"],["street",0.25,"pop"],["ask",1.2,"typing",1.2],["ask",2.6,"pop2"],["far",0.0,"thud"],["far",0.05,"pop"],["turn",0.1,"whoosh"]]}

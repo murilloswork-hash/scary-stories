@@ -18,7 +18,12 @@ Each run makes one new cartoon text-message story for the user's new TikTok acco
      5. The last line is one people would quote, comment or send to someone. No moral, no lecture.
      6. Read it aloud: cut every line that could go without losing the story.
    - Rotate relationships (mom, dad, best friend, sibling, ex, crush, coworker, grandparent, old teacher, group chat) and moods (funny, sweet, petty, bittersweet, proud). Never the same mood or relationship as the video before, and the three videos of one day should all feel different.
-   - **Write it for a song.** Before writing, pick the kind of real R&B or melodic rap track it will sit under (Drake, PARTYNEXTDOOR, Bryson Tiller, SZA, Brent Faiyaz, A Boogie and similar). Check with a web search that the song you suggest exists. Match its mood in your own words: late nights, missing someone, trust, an ex who texts back, loyalty, pride, coming up, finally letting go. Never quote or closely echo its lyrics, and don't use its title as a line.
+   - **Song first, script second** (the user asked for scripts that match the songs more). Do this before writing anything:
+     1. Pick one real, popular song by Drake, PARTYNEXTDOOR, Bryson Tiller, SZA, Brent Faiyaz, A Boogie or similar. Don't reuse a song from the last 21 stories.
+     2. Web search its meaning (who is speaking, what the problem is, how it ends) and its BPM. If sources give half or double the tempo, use the 65 to 100 version.
+     3. Write one sentence: "This song is about ___, so the story is ___." Same situation, same side of the argument, same feeling. If the story would fit any other sad song just as well, it isn't close enough.
+     4. Put `bpm` in story.json and give every line `beats` instead of `min`, so every cut lands on the beat. Use 2, 4, 6 or 8. Start a new part of the story every 8 or 16 beats.
+     5. Your own words only. Never quote, closely reword or finish a lyric, and don't use the title as a line.
    - Leave room for the music: short lines, slow pace, at least two spots of 1 to 1.5 seconds with no talking (use `gap`), and one clear big moment at 15 to 26 seconds where the song can hit. Funny or sweet stories still need to work over a slow song.
    - Look: mostly night, city lights, rain, neon, car, balcony, bedroom glow, rich purples, blues and ambers.
    - Plain spoken words. Cut any line that only repeats the one before.
@@ -31,7 +36,7 @@ Each run makes one new cartoon text-message story for the user's new TikTok acco
 10. **Send.** SendUserFile both finished mp4s (with voice, and captions only for when the song should carry it), then one short plain message:
     - title
     - caption to paste, with 3 to 5 hashtags
-    - one or two real R&B or melodic rap songs that fit, and the second where the big moment lands. The song goes in through TikTok's Add sound: about 20% volume with the voice version, full volume with the captions-only one. Never put a copyrighted song in the file, and never quote lyrics.
+    - the song it was written for, what the song is about in one line, and one backup song, and the second where the big moment lands. The song goes in through TikTok's Add sound: about 20% volume with the voice version, full volume with the captions-only one. Never put a copyrighted song in the file, and never quote lyrics.
     - "New today:" the improvement, in one line
     If something can't be fixed, send no video and say plainly what failed.
 
@@ -44,7 +49,7 @@ Be honest in the log about what worked. Don't claim a video did better without n
 Voices are Kokoro (free). Default is `af_heart`. Others: af_bella, af_nicole, am_michael, am_fenrir, am_puck. Never spend vidIQ credits.
 
 ## Format notes
-- `story.json` line: `scene` (unique name), `caption` (`|` splits screens, about 22 characters each), `say` (spoken words), `min` (shortest scene length in seconds), optional `voice`, `speed`, `gap`. Sounds in `sfx`: `[scene, seconds into it, kind, length]`; kinds: pop, pop2, typing, chime, thud, ring, rain, buzz, whoosh.
+- `story.json` line: `scene` (unique name), `caption` (`|` splits screens, about 22 characters each), `say` (spoken words), `beats` (scene length in beats, with a top-level `bpm`) or `min` (shortest length in seconds), optional `voice`, `speed`, `gap`. Sounds in `sfx`: `[scene, seconds into it, kind, length]`; kinds: pop, pop2, typing, chime, thud, ring, rain, buzz, whoosh, beep.
 - `scenes.js` sets `window.SC = {scene: (t,u,t0) => ...}`: t = video time, u = 0 to 1 through the scene, t0 = scene start. Canvas is 1080x1920. Captions sit at y 1500; keep important things between y 260 and 1400.
 - Every cut snaps in automatically. `window.SHAKE={scene: second}` shakes the picture, for a phone buzz.
-- `engine.js` has: `cam` (zoom), `room`, `kitchen`, `car`, `office`, `loft(t,day)` (city bedroom, 0 night to 1 morning), `cafe`, `kid(t,mood,person,x)` (moods: bed = neutral, smile, laugh, fear = shocked, mom = worried, side = annoyed, smirk, sleep; person options: `style:'locs'`, `hat:'beanie'|'party'`, `shades`, `hands:'none'|'mug'`, `seat:'car'|'desk'|'bed'|'table'`), `shell` + `head` (phone), `bub` (text bubble), `face` (avatar), `heart`, `txt`, `rr`, `el`, `lim`, `pop`, `ez`.
+- `engine.js` has: `cam` (zoom), `room`, `kitchen`, `car`, `office`, `loft(t,day)` (city bedroom, 0 night to 1 morning), `cafe`, `drive(t,mood,person)` (night driving), `kid(t,mood,person,x)` (moods: bed = neutral, smile, laugh, fear = shocked, mom = worried, side = annoyed, smirk, sleep; person options: `style:'locs'`, `hat:'beanie'|'party'`, `shades`, `hands:'none'|'mug'`, `seat:'car'|'desk'|'bed'|'table'`), `shell` + `head` (phone), `bub` (text bubble), `face` (avatar), `heart`, `txt`, `rr`, `el`, `lim`, `pop`, `ez`.

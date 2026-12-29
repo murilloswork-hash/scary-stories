@@ -1,4 +1,4 @@
-# Text-story videos: three runs a day
+# Text-story videos: one a day
 
 Each run makes one new cartoon text-message story for the user's new TikTok account. This is separate from the horror channel: never scary, never mix the two.
 
@@ -19,7 +19,7 @@ Each run makes one new cartoon text-message story for the user's new TikTok acco
      4. A question stays open until the last 5 seconds.
      5. The last line is one people would quote, comment or send to someone. No moral, no lecture.
      6. Read it aloud: cut every line that could go without losing the story.
-   - Rotate relationships (mom, dad, best friend, sibling, ex, crush, coworker, grandparent, old teacher, group chat) and moods (funny, sweet, petty, bittersweet, proud). Never the same mood or relationship as the video before, and the three videos of one day should all feel different.
+   - Rotate relationships (mom, dad, best friend, sibling, ex, crush, coworker, grandparent, old teacher, group chat) and moods (funny, sweet, petty, bittersweet, proud). Never the same mood or relationship as the video before.
    - **Song first, script second** (the user asked for scripts that match the songs more). Do this before writing anything:
      1. Pick one real, popular song by Drake, PARTYNEXTDOOR, Bryson Tiller, SZA, Brent Faiyaz, A Boogie or similar. Don't reuse a song from the last 21 stories.
      2. Web search its meaning (who is speaking, what the problem is, how it ends) and its BPM. If sources give half or double the tempo, use the 65 to 100 version.

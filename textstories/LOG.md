@@ -4,6 +4,7 @@
 - 2026-12-29: Make videos like the cartoon text-story TikTok they shared: flat cartoons, phone texts, "you" stories, quick cuts, word-by-word captions.
 - 2026-12-29: Not scary.
 - 2026-12-29: Likes popular rap songs (A Boogie, Drake) over them. The user adds the song in TikTok.
+- 2026-12-29: Every script has to work with real music over it: Drake, PARTYNEXTDOOR, R&B like that.
 - 2026-12-29: Asked for a calm, sympathetic girl's voice.
 - 2026-12-29: Wants three every day, improved every single time.
 - The new account's name isn't chosen yet. Don't put a name on the videos until it is.

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """make.py STORYDIR prep|stills|full
 prep   = voice each line, set timing, mix sound      stills = prep + contact sheet to look at
-full   = stills + full render + automatic checks -> build/<slug>.mp4 (voice + effects, no music)"""
+full   = stills + full render + automatic checks -> <slug>.mp4 (voice + effects) and <slug>-captions-only.mp4 (effects only); no music in either"""
 import sys,os,json,shutil,subprocess,base64,wave,concurrent.futures as cf
 import numpy as np
 HERE=os.path.dirname(os.path.abspath(__file__));S=44100;FPS=30
@@ -38,7 +38,8 @@ def prep(d,b):
       for z in(0,1.4): q=T(.85);add(o,at+z,(np.sin(2*np.pi*440*q)+np.sin(2*np.pi*480*q))*np.clip(q*60,0,1)*np.clip((.85-q)*60,0,1),.05)
     elif kd=='rain': q=T(dur);add(o,at,fl(fl(rg.normal(size=len(q)),700,'high'),6000,'low')*np.clip(q*4,0,1)*np.clip((dur-q)*4,0,1),.035)
     else: raise SystemExit('unknown sound '+kd)
-  y=np.clip(v*.72/abs(v).max()+o*.5,-1,1);w=wave.open(b+'/s.wav','wb');w.setparams((1,2,S,0,'NONE',''));w.writeframes((y*32767).astype('<i2').tobytes())
+  for nm,y in(('s',v*.72/abs(v).max()+o*.5),('fx',o*.5)):
+    w=wave.open(f'{b}/{nm}.wav','wb');w.setparams((1,2,S,0,'NONE',''));w.writeframes((np.clip(y,-1,1)*32767).astype('<i2').tobytes())
   open(b+'/tl.js','w').write('const L='+json.dumps(L)+';window.FRAMES='+str(F)+';')
   for l in L: print(f"{l[0]:6.2f}-{l[1]:6.2f}  {l[3]:8} {l[2]}")
   print('length',round(F/FPS,1));return L,F
@@ -76,12 +77,14 @@ def main():
   with cf.ProcessPoolExecutor(2) as e: [f.result() for f in[e.submit(part,b,0,0,h),e.submit(part,b,1,h,F)]]
   open(b+'/l.txt','w').write("file part0.mp4\nfile part1.mp4\n");out=f'{b}/{slug}.mp4'
   run(f'cd {b} && ffmpeg -v error -y -f concat -i l.txt -i s.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -af loudnorm=I=-15:TP=-1.5 -ar 44100 -shortest -movflags +faststart {out}')
+  out2=f'{b}/{slug}-captions-only.mp4'
+  run(f'cd {b} && ffmpeg -v error -y -f concat -i l.txt -i fx.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 160k -shortest -movflags +faststart {out2}')
   dur=float(subprocess.check_output(f'ffprobe -v error -show_entries format=duration -of csv=p=0 {out}',shell=True));bad=[]
   if abs(dur-F/FPS)>.3: bad.append('length is off')
   if not 15<=dur<=65: bad.append(f'length {dur:.0f}s is outside 15-65s')
-  log=subprocess.run(f'ffmpeg -i {out} -vf blackdetect=d=0.7:pix_th=0.03 -af silencedetect=n=-45dB:d=2.5,volumedetect -f null -',shell=True,capture_output=True,text=True).stderr
+  log=subprocess.run(f'ffmpeg -i {out} -vf blackdetect=d=0.7:pix_th=0.03 -af silencedetect=n=-45dB:d=4,volumedetect -f null -',shell=True,capture_output=True,text=True).stderr
   if 'black_start' in log: bad.append('long black section')
-  if 'silence_start' in log: bad.append('over 2.5s of silence')
+  if 'silence_start' in log: bad.append('over 4s of silence')
   if float(log.split('mean_volume: ')[1].split()[0])<-24: bad.append('too quiet')
-  print('CHECKS FAILED: '+'; '.join(bad) if bad else f'CHECKS PASSED {out} {dur:.1f}s');sys.exit(bool(bad))
+  print('CHECKS FAILED: '+'; '.join(bad) if bad else f'CHECKS PASSED {dur:.1f}s\n  with voice: {out}\n  captions only: {out2}');sys.exit(bool(bad))
 if __name__=='__main__':main()

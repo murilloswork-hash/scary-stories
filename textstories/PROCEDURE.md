@@ -11,6 +11,9 @@ Each run makes one new cartoon text-message story for the user's new TikTok acco
 4. **Story.** Write 3 different concepts, each with its first line and its last line. Drop any that share a premise, relationship or twist with the last 21 stories. Keep the strongest.
    - "You" story, 11 to 15 lines, 28 to 42 seconds. First line hooks in under 2 seconds and raises a question. Something changes every 2 to 4 seconds. The end is a turn the viewer didn't see coming, funny or touching, and makes them want to send it to someone.
    - Rotate relationships (mom, dad, best friend, sibling, ex, crush, coworker, grandparent, old teacher, group chat) and moods (funny, sweet, petty, bittersweet, proud). Never the same mood or relationship as the video before, and the three videos of one day should all feel different.
+   - **Write it for a song.** Before writing, pick the kind of real R&B or melodic rap track it will sit under (Drake, PARTYNEXTDOOR, Bryson Tiller, SZA, Brent Faiyaz, A Boogie and similar). Check with a web search that the song you suggest exists. Match its mood in your own words: late nights, missing someone, trust, an ex who texts back, loyalty, pride, coming up, finally letting go. Never quote or closely echo its lyrics, and don't use its title as a line.
+   - Leave room for the music: short lines, slow pace, at least two spots of 1 to 1.5 seconds with no talking (use `gap`), and one clear big moment at 15 to 26 seconds where the song can hit. Funny or sweet stories still need to work over a slow song.
+   - Look: mostly night, city lights, rain, neon, car, balcony, bedroom glow, rich purples, blues and ambers.
    - Plain spoken words. Cut any line that only repeats the one before.
    - Original only: no lyrics, no copied scripts, no real people, brands or known characters. No death, self-harm, abuse, sex, drugs or slurs. Couples are adults.
 5. **Build** `textstories/stories/YYYY-MM-DD-slug/` with `story.json` and `scenes.js`. Copy the format from `stories/they-said-you-changed` and `stories/home-safe`. Vary the places, characters, outfits and colors; don't reuse one look all week.
@@ -18,10 +21,10 @@ Each run makes one new cartoon text-message story for the user's new TikTok acco
 7. `python3 textstories/make.py STORYDIR full`. It must print CHECKS PASSED. Never send a video that fails.
 8. **Independent review.** Have a separate agent that hasn't seen your work read the script and look at frames from the finished video. Ask for: any mistake, the weakest 3 seconds, and whether the ending lands. Fix real mistakes and the weakest moment, then rerun step 7.
 9. **Log.** Add the story and this video's improvement to `LOG.md`. Commit only `textstories/` files (never video, audio or model files) and push to main. If the push is rejected because another run pushed, `git pull --rebase origin main` and push again.
-10. **Send.** SendUserFile the finished mp4, then one short plain message:
+10. **Send.** SendUserFile both finished mp4s (with voice, and captions only for when the song should carry it), then one short plain message:
     - title
     - caption to paste, with 3 to 5 hashtags
-    - one or two song ideas by mood, and the second where the big moment lands. The song goes in through TikTok's Add sound at about 20% volume. Never put a copyrighted song in the file, and never quote lyrics.
+    - one or two real R&B or melodic rap songs that fit, and the second where the big moment lands. The song goes in through TikTok's Add sound: about 20% volume with the voice version, full volume with the captions-only one. Never put a copyrighted song in the file, and never quote lyrics.
     - "New today:" the improvement, in one line
     If something can't be fixed, send no video and say plainly what failed.
 

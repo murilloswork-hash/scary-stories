@@ -11,6 +11,15 @@ Each run makes one new cartoon text-message story for the user's new TikTok acco
 4. **Story.** Write 3 different concepts, each with its first line and its last line. Drop any that share a premise, relationship or twist with the last 21 stories. Keep the strongest.
    - "You" story, 16 to 22 lines, 50 to 65 seconds, so the plot has room (the user asked for longer videos on 2026-12-29). Never pad: every line moves the story. First line hooks in under 2 seconds and raises a question. Something changes every 2 to 4 seconds. The end is a turn the viewer didn't see coming, funny or touching, and makes them want to send it to someone.
    - **The plot must add up.** Write one sentence for each, and show every one on screen: who the people are and what they are to each other; what "you" keep doing; why today is different; what the other person does; the moment "you" understand; what "you" do about it; how it ends. Each scene must be caused by the one before. A stranger should be able to retell it after one watch, with the sound off.
+   - **Dramatic endings** (the user asked for this on 2026-12-29). The last 10 to 12 seconds are the most important part after the hook. Write the ending first, then the story that leads to it.
+     1. Raise the stakes right before it: "you" have to choose, or are about to find out. Something real can be lost.
+     2. One final turn that changes how the whole story looks, and it must be a different kind of turn from the last 3 videos (a choice, a reveal, someone at the door, a message that comes too late, the tables turning, silence). Set up fairly, never random.
+     3. Show it, don't explain it. The last image does the work and the last line is 6 words or fewer.
+     4. Build it: slow the cuts down, push the camera in, leave 1 to 2 seconds with no talking, then land the turn on a strong beat with `boom`. Use `heartbeat` or `riser` before it, not both every time.
+     5. End within 3 seconds of the turn. No wrap-up, no lesson, no "and then everyone was fine" scene after it.
+     6. It can hurt, or be petty, or be satisfying, but it can't be neat every time. At most one in three videos ends happy.
+     Dramatic means emotional stakes: still nothing scary, no deaths, no violence, no self-harm.
+     In the independent review, ask the reviewer to rate the ending from 1 to 10 for impact and say what would make it hit harder. Under 8, rewrite the ending and build again.
    - **Reward a second watch** when the story allows it: hide one fair clue in the first 10 seconds, and bring one early line or image back later with a new meaning.
    - **It must be catchy** (the user asked for this on every video). Test it before building; if any answer is no, rewrite:
      1. First line: 6 words or fewer, a command, a confession or a bold claim that makes people need the next line ("Don't answer that text."). Never start with scene-setting.
@@ -57,7 +66,7 @@ Be honest in the log about what worked. Don't claim a video did better without n
 Voices are Kokoro (free). Default is `af_heart`. Others: af_bella, af_nicole, am_michael, am_fenrir, am_puck. Never spend vidIQ credits.
 
 ## Format notes
-- `story.json` line: `scene` (unique name), `caption` (`|` splits screens, about 22 characters each), `say` (spoken words), `beats` (scene length in beats, with a top-level `bpm`) or `min` (shortest length in seconds), optional `voice`, `speed`, `gap`. Sounds in `sfx`: `[scene, seconds into it, kind, length]`; kinds: pop, pop2, typing, chime, thud, ring, rain, buzz, whoosh, beep.
+- `story.json` line: `scene` (unique name), `caption` (`|` splits screens, about 22 characters each), `say` (spoken words), `beats` (scene length in beats, with a top-level `bpm`) or `min` (shortest length in seconds), optional `voice`, `speed`, `gap`. Sounds in `sfx`: `[scene, seconds into it, kind, length]`; kinds: pop, pop2, typing, chime, thud, ring, rain, buzz, whoosh, beep, boom (deep hit for the reveal), heartbeat (tension), riser (builds up to a cut, give it a length).
 - `scenes.js` sets `window.SC = {scene: (t,u,t0) => ...}`: t = video time, u = 0 to 1 through the scene, t0 = scene start. Canvas is 1080x1920. Captions sit at y 1500; keep important things between y 260 and 1400.
 - Every cut snaps in automatically. `window.SHAKE={scene: second}` shakes the picture, for a phone buzz.
 - `engine.js` has: `cam` (zoom), `room`, `kitchen`, `car`, `office`, `loft(t,day)` (city bedroom, 0 night to 1 morning), `cafe`, `dinner(t,options,people)` (apartment table), `drive(t,mood,person)` (night driving), `kid(t,mood,person,x)` (moods: bed = neutral, smile, laugh, fear = shocked, mom = worried, side = annoyed, smirk, sleep; person options: `style:'locs'|'long'`, `hat:'beanie'|'party'`, `shades`, `hands:'none'|'mug'`, `seat:'car'|'desk'|'bed'|'table'`), `shell` + `head` (phone), `bub` (text bubble), `face` (avatar), `heart`, `txt`, `rr`, `el`, `lim`, `pop`, `ez`.

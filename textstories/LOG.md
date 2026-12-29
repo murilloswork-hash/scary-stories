@@ -12,6 +12,7 @@
 - 2026-12-29: Every video needs the voiceover. Send the version with the voice, not captions only.
 - 2026-12-29: Post captions sounded AI generated. Write them like a real person texting (rules in PROCEDURE.md, step 10).
 - 2026-12-29: Characters must look different in every video, no copy and paste. Change things up a bit in each one.
+- 2026-12-29: Make the endings better and more dramatic.
 - 2026-12-29: Asked for a calm, sympathetic girl's voice.
 - 2026-12-29: Wants daily videos, improved every single time. First asked for three a day, then said to go with the recommended number, then decided on two a day.
 - 2026-12-29: The user gives the songs (see SONGS.md). Every video is based on the song. No mistakes, and improve every video.
@@ -36,6 +37,7 @@
 | 2026-12-29 | About 60 seconds with a full plot, two characters in one scene, long hair, apartment dinner, grabbing keys, picture pulses with the beat, phone pictures match the characters | User asked for longer videos, a plot that adds up, and no mistakes |
 | 2026-12-29 | Hidden clue early on ("J" texts her phone at 0:04) that pays off later, lines that come back with a new meaning, sad face with a tear, scene through a window | Gives people a reason to rewatch and comment |
 | 2026-12-29 | Character maker: 11 hair styles, 7 outfits, hats, glasses, beards and more; new phone colors per video; a check that blocks repeat characters | User asked for different characters and more change |
+| 2026-12-29 | Rules for dramatic endings, and boom, heartbeat and riser sounds | User asked for better, more dramatic endings |
 
 ## Ideas not done yet
 - Test a different opening line for the same story

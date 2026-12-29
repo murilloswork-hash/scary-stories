@@ -40,6 +40,13 @@ def prep(d,b):
     elif kd=='whoosh': q=T(.4);add(o,at,fl(rg.normal(size=len(q)),900,'high')*np.sin(np.pi*q/.4)**2,.10)
     elif kd=='beep':
       for z in range(int(dur)): q=T(.09);add(o,at+z*.26,np.sin(2*np.pi*(1200+z*90)*q)*np.clip(q*200,0,1)*np.clip((.09-q)*60,0,1),.09)
+    elif kd=='boom': q=T(1.6);add(o,at,np.tanh(2*np.sin(2*np.pi*np.cumsum(38+90*np.exp(-q*14))/S))*np.exp(-q*2.6)*np.clip(q*200,0,1),.75)
+    elif kd=='heartbeat':
+      z=at
+      while z<at+dur:
+        for h,g in((0,.7),(.22,.45)): q=T(.2);add(o,z+h,np.sin(2*np.pi*np.cumsum(46+50*np.exp(-q*30))/S)*np.exp(-q*15),g)
+        z+=.95
+    elif kd=='riser': q=T(dur);add(o,at,fl(rg.normal(size=len(q)),500,'high')*(q/dur)**3*np.clip((dur-q)*40,0,1),.16)
     elif kd=='thud': q=T(.25);add(o,at,np.sin(2*np.pi*np.cumsum(60+120*np.exp(-q*40))/S)*np.exp(-q*22),.6)
     elif kd=='ring':
       for z in(0,1.4): q=T(.85);add(o,at+z,(np.sin(2*np.pi*440*q)+np.sin(2*np.pi*480*q))*np.clip(q*60,0,1)*np.clip((.85-q)*60,0,1),.05)

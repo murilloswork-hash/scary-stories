@@ -19,6 +19,7 @@ If nothing is "next up", choose a popular R&B or melodic rap song that isn't in 
 | 8 | Recognize, PARTYNEXTDOOR ft. Drake | next up | Planned Fri Jan 1, 12:37 PM run |
 | 9 | Y.D.L.R., Tory Lanez | next up | Planned Fri Jan 1, 5:37 PM run |
 | 10 | D.T.B. (Interlude), A Boogie wit da Hoodie (Artist, 2016) | next up | Planned Sat Jan 2, 12:37 PM run. See below |
+| 11 | Wasting Time, Brent Faiyaz ft. Drake (2021) | next up | Planned Sat Jan 2, 5:37 PM run. Not researched yet: look up the meaning and BPM first |
 
 ## Notes
 

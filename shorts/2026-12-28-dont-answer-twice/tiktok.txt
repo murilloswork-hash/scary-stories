@@ -1,0 +1,30 @@
+TITLE: Don't Answer Twice
+AVA: If your teacher takes attendance twice, don't answer the second time.
+AVA: Every kid at my school knows that rule.
+AVA: Yesterday, Mr. Hale took attendance like always.
+HALE: Ava?
+AVA: Here.
+HALE: Leo?
+LEO: Here!
+AVA: Then the lights flickered. And the clock stopped.
+AVA: Mr. Hale opened his book again, and he started over.
+HALE (second time): Ava.
+AVA: Nobody made a sound. He went down the list, slower and slower.
+AVA: Then he got to my best friend.
+HALE (second time): Leo.
+AVA: Leo has never missed a day in his life. He hates being marked absent.
+AVA: I grabbed his sleeve. But he said it anyway.
+LEO: Here.
+AVA: Mr. Hale smiled, and he drew a big red X next to Leo's name.
+AVA: Then the lights came back on, and Leo just laughed at me.
+AVA: The next morning, Leo was already in his seat. Smiling.
+AVA: Leo always signs his name with a little smiley face.
+AVA: But today, his paper just said one word.
+TEXT: HERE
+AVA: Then Mr. Hale took attendance. And then he took it again.
+HALE (second time): Ava.
+AVA: I didn't answer. So he kept going. And one by one, every kid said, "Here."
+AVA: Then the whole class turned around to look at me.
+AVA: And every paper, on every desk, said the same word.
+AVA: I'm the last one who hasn't answered.
+AVA: And tomorrow, he'll call my name again.

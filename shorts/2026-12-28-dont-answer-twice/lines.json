@@ -1,0 +1,229 @@
+{
+"tail": 3.8,
+"lines": [
+[
+"a1",
+"If your teacher takes attendance twice, don't answer the second time.",
+"If your teacher takes ATTENDANCE TWICE don't ANSWER the second time",
+"af_heart",
+1.0,
+0.3
+],
+[
+"a2",
+"Every kid at my school knows that rule.",
+"EVERY kid at my school knows that RULE",
+"af_heart",
+1.08,
+0.3
+],
+[
+"b1",
+"Yesterday, Mister Hale took attendance like always.",
+"YESTERDAY Mr. HALE took attendance like ALWAYS",
+"af_heart",
+1.08,
+0.2
+],
+[
+"b2",
+"Ayva?",
+"\u201cAVA?\u201d",
+"bm_george",
+1.0,
+0.15
+],
+[
+"b3",
+"Here.",
+"\u201cHERE\u201d",
+"af_heart",
+1.05,
+0.2
+],
+[
+"b4",
+"Leo?",
+"\u201cLEO?\u201d",
+"bm_george",
+1.0,
+0.15
+],
+[
+"b5",
+"Here!",
+"\u201cHERE!\u201d",
+"am_puck",
+1.05,
+0.35
+],
+[
+"c1",
+"Then the lights flickered. And the clock stopped.",
+"Then the lights FLICKERED and the clock STOPPED",
+"af_heart",
+1.05,
+0.35
+],
+[
+"c2",
+"Mister Hale opened his book again, and he started over.",
+"Mr. Hale opened his book AGAIN and he started OVER",
+"af_heart",
+1.05,
+0.3
+],
+[
+"c3",
+"Ayva.",
+"\u201cAVA\u201d",
+"MON",
+0.9,
+0.5
+],
+[
+"c4",
+"Nobody made a sound. He went down the list, slower and slower.",
+"NOBODY made a sound He went down the list SLOWER and SLOWER",
+"af_heart",
+1.08,
+0.3
+],
+[
+"c5",
+"Then he got to my best friend.",
+"Then he got to my BEST FRIEND",
+"af_heart",
+1.05,
+0.25
+],
+[
+"c6",
+"Leo.",
+"\u201cLEO\u201d",
+"MON",
+0.9,
+0.45
+],
+[
+"c7",
+"Leo has never missed a day in his life. He hates being marked absent.",
+"Leo has NEVER missed a day in his life He HATES being marked absent",
+"af_heart",
+1.1,
+0.3
+],
+[
+"d1",
+"I grabbed his sleeve. But he said it anyway.",
+"I grabbed his SLEEVE But he said it ANYWAY",
+"af_heart",
+1.05,
+0.3
+],
+[
+"d2",
+"Here.",
+"\u201cHERE\u201d",
+"am_puck",
+0.95,
+0.45
+],
+[
+"d3",
+"Mister Hale smiled, and he drew a big red X next to Leo's name.",
+"Mr. Hale SMILED and he drew a big RED X next to Leo's name",
+"af_heart",
+1.05,
+0.4
+],
+[
+"e1",
+"Then the lights came back on, and Leo just laughed at me.",
+"Then the lights came BACK ON and Leo just LAUGHED at me",
+"af_heart",
+1.08,
+0.4
+],
+[
+"f1",
+"The next morning, Leo was already in his seat. Smiling.",
+"The next morning Leo was ALREADY in his seat SMILING",
+"af_heart",
+1.05,
+0.35
+],
+[
+"f2",
+"Leo always signs his name with a little smiley face.",
+"Leo ALWAYS signs his name with a little SMILEY face",
+"af_heart",
+1.08,
+0.3
+],
+[
+"f3",
+"But today, his paper just said one word.",
+"But TODAY his paper just said ONE word",
+"af_heart",
+1.03,
+2.1
+],
+[
+"g1",
+"Then Mister Hale took attendance. And then he took it again.",
+"Then Mr. Hale took attendance And then he took it AGAIN",
+"af_heart",
+1.05,
+0.35
+],
+[
+"g2",
+"Ayva.",
+"\u201cAVA\u201d",
+"MON",
+0.88,
+0.5
+],
+[
+"g3",
+"I didn't answer. So he kept going. And one by one, every kid said, here.",
+"I DIDN'T answer So he KEPT GOING And one by one EVERY kid said HERE",
+"af_heart",
+1.05,
+0.35
+],
+[
+"g4",
+"Then the whole class turned around to look at me.",
+"Then the WHOLE CLASS turned around to look at ME",
+"af_heart",
+1.02,
+0.4
+],
+[
+"g5",
+"And every paper, on every desk, said the same word.",
+"And EVERY paper on EVERY desk said the SAME word",
+"af_heart",
+1.0,
+0.5
+],
+[
+"h1",
+"I'm the last one who hasn't answered.",
+"I'm the LAST one who hasn't answered",
+"af_heart",
+1.0,
+0.35
+],
+[
+"h2",
+"And tomorrow, he'll call my name again.",
+"And TOMORROW he'll call my name AGAIN",
+"af_heart",
+0.96,
+0.3
+]
+]
+}

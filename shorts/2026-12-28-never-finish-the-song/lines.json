@@ -1,0 +1,189 @@
+{
+"tail": 5.0,
+"lines": [
+[
+"a1",
+"Never finish the song you hear in the vents.",
+"NEVER finish the SONG you hear in the VENTS",
+"af_bella",
+1.0,
+3.35
+],
+[
+"a2",
+"It's eight notes long. But it always stops at seven.",
+"It's EIGHT notes long | but it always STOPS at SEVEN",
+"af_bella",
+1.06,
+0.3
+],
+[
+"a3",
+"It wants you to hum the last one. If you do, it keeps you.",
+"It wants YOU to hum the LAST one | If you DO it KEEPS YOU",
+"af_bella",
+1.06,
+0.35
+],
+[
+"b1",
+"My little brother Milo hums all day. He even hums in his sleep.",
+"My little brother MILO hums ALL day | He even hums in his SLEEP",
+"af_bella",
+1.08,
+0.3
+],
+[
+"b2",
+"So when Mom works nights, I sleep on his floor.",
+"So when MOM works NIGHTS | I sleep on his FLOOR",
+"af_bella",
+1.08,
+0.35
+],
+[
+"c1",
+"Last night, it started.",
+"Last night | it STARTED",
+"af_bella",
+1.04,
+3.2
+],
+[
+"c2",
+"Then it went quiet. It was waiting.",
+"Then it went QUIET | It was WAITING",
+"af_bella",
+1.0,
+0.45
+],
+[
+"c3",
+"And in the dark, I heard Milo start to hum.",
+"And in the DARK | I heard MILO start to HUM",
+"af_bella",
+1.05,
+1.75
+],
+[
+"n5",
+"Five.",
+"FIVE",
+"af_bella",
+1.0,
+0.12
+],
+[
+"n6",
+"Six.",
+"SIX",
+"af_bella",
+1.0,
+0.12
+],
+[
+"n7",
+"Seven!",
+"SEVEN!",
+"af_bella",
+1.05,
+0.12
+],
+[
+"d1",
+"I put my hand over his mouth.",
+"I put my HAND over his MOUTH",
+"af_bella",
+1.05,
+0.7
+],
+[
+"d2",
+"But the humming didn't stop.",
+"But the HUMMING didn't STOP",
+"af_bella",
+0.98,
+1.5
+],
+[
+"d3",
+"It wasn't Milo. It was under his bed.",
+"It wasn't MILO | It was UNDER his BED",
+"af_bella",
+1.0,
+0.6
+],
+[
+"m1",
+"Finish it.",
+"FINISH IT",
+"MON",
+0.9,
+0.45
+],
+[
+"e1",
+"I grabbed Milo, and we ran all the way to Grandma's house.",
+"I GRABBED Milo | and we RAN all the way to GRANDMA'S house",
+"af_bella",
+1.1,
+0.3
+],
+[
+"e2",
+"It's really old. It doesn't have any vents. I checked.",
+"It's really OLD | It doesn't have ANY vents | I CHECKED",
+"af_bella",
+1.06,
+0.4
+],
+[
+"f1",
+"This morning, Grandma made us pancakes. And she was humming.",
+"This morning | GRANDMA made us PANCAKES | And she was HUMMING",
+"af_bella",
+1.06,
+3.1
+],
+[
+"f2",
+"Seven notes. Then she stopped.",
+"SEVEN notes | Then she STOPPED",
+"af_bella",
+1.0,
+0.35
+],
+[
+"f3",
+"Her head turned all the way around. And she waited.",
+"Her HEAD turned ALL the way AROUND | And she WAITED",
+"af_bella",
+1.0,
+0.9
+],
+[
+"g1",
+"I covered Milo's mouth. I held my breath.",
+"I covered Milo's MOUTH | I held my BREATH",
+"af_bella",
+1.02,
+0.45
+],
+[
+"h1",
+"But you heard the song too.",
+"But YOU heard the song TOO",
+"af_bella",
+1.0,
+0.4
+],
+[
+"h2",
+"And you just finished it in your head. Didn't you?",
+"And YOU just finished it in your HEAD | Didn't YOU?",
+"af_bella",
+0.98,
+0.4
+]
+]
+}

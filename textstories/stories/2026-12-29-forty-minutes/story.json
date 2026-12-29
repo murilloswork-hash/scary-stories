@@ -1,15 +1,246 @@
-{"title":"Forty Minutes","song":"Come and See Me - PARTYNEXTDOOR ft. Drake","bpm":85,"voice":"af_heart","speed":0.95,"tail":0,
-"lines":[
-{"scene":"hook","caption":"You're the only one|driving.","say":"You're the only one driving.","beats":4},
-{"scene":"map","caption":"Forty minutes.|Every single time.","say":"Forty minutes. Every single time.","beats":4},
-{"scene":"pull","caption":"One text,|and you're outside.","say":"One text, and you're outside.","beats":4},
-{"scene":"gate","caption":"You know|their gate code.","say":"You know their gate code.","beats":4},
-{"scene":"dog","caption":"Their neighbor's dog|knows your car.","say":"Their neighbor's dog knows your car.","beats":4},
-{"scene":"street","caption":"They don't even|know your street.","say":"They don't even know your street.","beats":4},
-{"scene":"ask","caption":"So you pull over|and ask, \"my place?\"","say":"So you pull over and ask, my place?","beats":6},
-{"scene":"dots","caption":"Three dots...","say":"Three dots...","beats":4},
-{"scene":"far","caption":"\"that's kinda far\"","say":"That's kinda far.","beats":6,"lead":0.5},
-{"scene":"same","caption":"Same road.|Same forty minutes.","say":"Same road. Same forty minutes.","beats":4},
-{"scene":"turn","caption":"So you turn|the car around.","say":"So you turn the car around.","beats":4},
-{"scene":"home","caption":"Funny how|the drive home|feels shorter.","say":"Funny how the drive home feels shorter.","beats":6}],
-"sfx":[["map",0.05,"whoosh"],["pull",0.1,"buzz"],["gate",0.2,"beep",4],["gate",1.5,"chime"],["street",0.25,"pop"],["ask",1.2,"typing",1.2],["ask",2.6,"pop2"],["far",0.0,"thud"],["far",0.05,"pop"],["turn",0.1,"whoosh"]]}
+{
+ "title": "Forty Minutes",
+ "song": "Come and See Me - PARTYNEXTDOOR ft. Drake",
+ "bpm": 85,
+ "voice": "af_heart",
+ "speed": 0.95,
+ "tail": 0,
+ "lines": [
+  {
+   "scene": "hook",
+   "caption": "You're the only one|driving.",
+   "say": "You're the only one driving.",
+   "beats": 4
+  },
+  {
+   "scene": "dee",
+   "caption": "Eight months|with Dee.",
+   "say": "Eight months with Dee.",
+   "beats": 4
+  },
+  {
+   "scene": "map",
+   "caption": "Forty minutes|each way.",
+   "say": "Forty minutes each way.",
+   "beats": 4
+  },
+  {
+   "scene": "pull",
+   "caption": "One text,|and you're outside.",
+   "say": "One text, and you're outside.",
+   "beats": 4
+  },
+  {
+   "scene": "gate",
+   "caption": "You know|Dee's gate code.",
+   "say": "You know Dee's gate code.",
+   "beats": 4
+  },
+  {
+   "scene": "dog",
+   "caption": "Even the|neighbor's dog|knows your car.",
+   "say": "Even the neighbor's dog knows your car.",
+   "beats": 4
+  },
+  {
+   "scene": "place",
+   "caption": "Dee has never|seen your place.",
+   "say": "Dee has never seen your place.",
+   "beats": 4
+  },
+  {
+   "scene": "street",
+   "caption": "Doesn't even|know your street.",
+   "say": "Doesn't even know your street.",
+   "beats": 4
+  },
+  {
+   "scene": "cook",
+   "caption": "But tonight,|you cooked.",
+   "say": "But tonight, you cooked.",
+   "beats": 4
+  },
+  {
+   "scene": "ask",
+   "caption": "So you finally ask,|\"my place tonight?\"",
+   "say": "So you finally ask, my place tonight?",
+   "beats": 6
+  },
+  {
+   "scene": "far",
+   "caption": "\"that's kinda far.|just come here.\"",
+   "say": "That's kinda far. Just come here.",
+   "beats": 6
+  },
+  {
+   "scene": "keys",
+   "caption": "And out of habit,|you grab your keys.",
+   "say": "And out of habit, you grab your keys.",
+   "beats": 4
+  },
+  {
+   "scene": "hits",
+   "caption": "Twenty minutes in,|it hits you.",
+   "say": "Twenty minutes in, it hits you.",
+   "beats": 4
+  },
+  {
+   "scene": "never",
+   "caption": "It was never|too far.",
+   "say": "It was never too far.",
+   "beats": 4
+  },
+  {
+   "scene": "want",
+   "caption": "Dee just didn't|want to drive.",
+   "say": "Dee just didn't want to drive.",
+   "beats": 4
+  },
+  {
+   "scene": "turn",
+   "caption": "So you turn|the car around.",
+   "say": "So you turn the car around.",
+   "beats": 4
+  },
+  {
+   "scene": "warm",
+   "caption": "Dinner's|still warm.",
+   "say": "Dinner's still warm.",
+   "beats": 4
+  },
+  {
+   "scene": "mo",
+   "caption": "And you text|your best friend.",
+   "say": "And you text your best friend.",
+   "beats": 4
+  },
+  {
+   "scene": "five",
+   "caption": "Five minutes later,|they're outside.",
+   "say": "Five minutes later, they're outside.",
+   "beats": 4
+  },
+  {
+   "scene": "end",
+   "caption": "No directions|needed.",
+   "say": "No directions needed.",
+   "beats": 6,
+   "lead": 0.7
+  }
+ ],
+ "sfx": [
+  [
+   "map",
+   0.05,
+   "whoosh"
+  ],
+  [
+   "pull",
+   0.05,
+   "pop"
+  ],
+  [
+   "pull",
+   1.3,
+   "pop2"
+  ],
+  [
+   "gate",
+   0.2,
+   "beep",
+   4
+  ],
+  [
+   "gate",
+   1.5,
+   "chime"
+  ],
+  [
+   "street",
+   0.1,
+   "pop"
+  ],
+  [
+   "street",
+   0.65,
+   "pop"
+  ],
+  [
+   "street",
+   1.2,
+   "pop"
+  ],
+  [
+   "ask",
+   0.15,
+   "typing",
+   1.4
+  ],
+  [
+   "ask",
+   1.75,
+   "pop2"
+  ],
+  [
+   "far",
+   0,
+   "thud"
+  ],
+  [
+   "far",
+   0.02,
+   "pop"
+  ],
+  [
+   "far",
+   1.4,
+   "pop"
+  ],
+  [
+   "keys",
+   1.15,
+   "beep",
+   2
+  ],
+  [
+   "hits",
+   1.5,
+   "thud"
+  ],
+  [
+   "turn",
+   0.1,
+   "whoosh"
+  ],
+  [
+   "warm",
+   0.1,
+   "chime"
+  ],
+  [
+   "mo",
+   0.1,
+   "pop2"
+  ],
+  [
+   "mo",
+   1.5,
+   "pop"
+  ],
+  [
+   "mo",
+   2.0,
+   "pop"
+  ],
+  [
+   "five",
+   1.0,
+   "pop"
+  ],
+  [
+   "end",
+   0.05,
+   "chime"
+  ]
+ ]
+}

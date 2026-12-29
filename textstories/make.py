@@ -47,7 +47,7 @@ def prep(d,b):
     else: raise SystemExit('unknown sound '+kd)
   for nm,y in(('s',v*.72/abs(v).max()+o*.5),('fx',o*.5)):
     w=wave.open(f'{b}/{nm}.wav','wb');w.setparams((1,2,S,0,'NONE',''));w.writeframes((np.clip(y,-1,1)*32767).astype('<i2').tobytes())
-  open(b+'/tl.js','w').write('const L='+json.dumps(L)+';window.FRAMES='+str(F)+';')
+  open(b+'/tl.js','w').write('const L='+json.dumps(L)+';'+(f'window.BPM={bpm};' if bpm else '')+'window.FRAMES='+str(F)+';')
   for l in L: print(f"{l[0]:6.2f}-{l[1]:6.2f}  {l[3]:8} {l[2]}")
   print('length',round(F/FPS,1));return L,F
 def page(p,b):
@@ -86,12 +86,13 @@ def main():
   run(f'cd {b} && ffmpeg -v error -y -f concat -i l.txt -i s.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -af loudnorm=I=-15:TP=-1.5 -ar 44100 -shortest -movflags +faststart {out}')
   out2=f'{b}/{slug}-captions-only.mp4'
   run(f'cd {b} && ffmpeg -v error -y -f concat -i l.txt -i fx.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 160k -shortest -movflags +faststart {out2}')
+  run(f'cd {b} && rm -f d_*.jpg && ffmpeg -v error -y -i {out} -vf fps=1,scale=216:-2 d_%03d.jpg && montage d_*.jpg -tile 12x -geometry +3+3 seconds.jpg')
   dur=float(subprocess.check_output(f'ffprobe -v error -show_entries format=duration -of csv=p=0 {out}',shell=True));bad=[]
   if abs(dur-F/FPS)>.3: bad.append('length is off')
-  if not 15<=dur<=65: bad.append(f'length {dur:.0f}s is outside 15-65s')
+  if not 15<=dur<=75: bad.append(f'length {dur:.0f}s is outside 15-75s')
   log=subprocess.run(f'ffmpeg -i {out} -vf blackdetect=d=0.7:pix_th=0.03 -af silencedetect=n=-45dB:d=4,volumedetect -f null -',shell=True,capture_output=True,text=True).stderr
   if 'black_start' in log: bad.append('long black section')
   if 'silence_start' in log: bad.append('over 4s of silence')
   if float(log.split('mean_volume: ')[1].split()[0])<-24: bad.append('too quiet')
-  print('CHECKS FAILED: '+'; '.join(bad) if bad else f'CHECKS PASSED {dur:.1f}s\n  with voice: {out}\n  captions only: {out2}');sys.exit(bool(bad))
+  print('CHECKS FAILED: '+'; '.join(bad) if bad else f'CHECKS PASSED {dur:.1f}s\n  with voice: {out}\n  captions only: {out2}\n  now look at {b}/seconds.jpg (one frame per second)');sys.exit(bool(bad))
 if __name__=='__main__':main()

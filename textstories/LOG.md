@@ -7,6 +7,7 @@
 - 2026-12-29: Every script has to work with real music over it: Drake, PARTYNEXTDOOR, R&B like that.
 - 2026-12-29: They must all be catchy and make viewers want to keep watching.
 - 2026-12-29: Scripts have to match the song more closely: same situation and feeling, not only the same mood.
+- 2026-12-29: A little longer so the plot adds up. Said the videos are getting better. Keep improving. No mistakes.
 - 2026-12-29: Asked for a calm, sympathetic girl's voice.
 - 2026-12-29: Wants three every day, improved every single time.
 - The new account's name isn't chosen yet. Don't put a name on the videos until it is.
@@ -17,7 +18,7 @@
 | 2026-12-29 | Home Safe | mom | funny, sweet | You text first; mom asks where her real child is |
 | 2026-12-29 | They Said You Changed | friends, mom | proud, bittersweet | The one who mattered asked if you ate |
 | 2026-12-29 | You Up? | ex | petty, late night | You sleep, then text back "sorry, who's this?" at 7 AM |
-| 2026-12-29 | Forty Minutes (for "Come and See Me", 85 BPM) | situationship | petty, tired, freeing | You ask them to come to you once; "that's kinda far"; you turn around |
+| 2026-12-29 | Forty Minutes (for "Come and See Me", 85 BPM) | situationship | petty, tired, freeing | You cook and ask them over once; "that's kinda far"; you turn around, and your best friend shows up in five minutes |
 
 ## Improvements
 | Date | What changed | Why |
@@ -25,6 +26,7 @@
 | 2026-12-29 | Voice, captions and scene lengths are timed together automatically | Captions follow the narrator |
 | 2026-12-29 | Cuts snap in, the phone buzz shakes the picture, new character (locs), city bedroom and cafe, new faces (annoyed, smirk, asleep) | Stronger first second and more variety |
 | 2026-12-29 | Every cut lands on the song's beat; stories are written from the song's meaning; night driving, map, gate, dog and U-turn scenes | User asked for scripts that match the songs |
+| 2026-12-29 | About 60 seconds with a full plot, two characters in one scene, long hair, apartment dinner, grabbing keys, picture pulses with the beat, phone pictures match the characters | User asked for longer videos, a plot that adds up, and no mistakes |
 
 ## Ideas not done yet
 - Mouth moves when a character talks

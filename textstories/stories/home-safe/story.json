@@ -1,0 +1,152 @@
+{
+ "title": "Home Safe",
+ "voice": "af_heart",
+ "speed": 0.95,
+ "lines": [
+  {
+   "scene": "sofa",
+   "caption": "Every night, your mom|sends the same text.",
+   "say": "Every night, your mom sends the same text.",
+   "min": 2.9
+  },
+  {
+   "scene": "q",
+   "caption": "\"Home safe?\"",
+   "say": "Home safe?",
+   "min": 1.9
+  },
+  {
+   "scene": "yep",
+   "caption": "You're busy, so|you just say \"yep.\"",
+   "say": "You're busy, so you just say, yep.",
+   "min": 2.4
+  },
+  {
+   "scene": "oops",
+   "caption": "Some nights,|you forget to answer.",
+   "say": "Some nights, you forget to answer.",
+   "min": 2.4
+  },
+  {
+   "scene": "mom",
+   "caption": "But she never|goes to bed...",
+   "say": "But she never goes to bed...",
+   "min": 2.5
+  },
+  {
+   "scene": "mom2",
+   "caption": "until she knows|you're home.",
+   "say": "until she knows you're home.",
+   "min": 2.0
+  },
+  {
+   "scene": "idea",
+   "caption": "So tonight,|you text her first.",
+   "say": "So tonight, you text her first.",
+   "min": 2.4
+  },
+  {
+   "scene": "type",
+   "caption": "\"Home safe, mom.|Love you.\"",
+   "say": "Home safe, mom. Love you.",
+   "min": 3.0
+  },
+  {
+   "scene": "dots",
+   "caption": "Three dots...",
+   "say": "Three dots...",
+   "min": 1.8
+  },
+  {
+   "scene": "joke",
+   "caption": "\"Who is this? Where|is my real child?\"",
+   "say": "Who is this? Where is my real child?",
+   "min": 3.6
+  },
+  {
+   "scene": "both",
+   "caption": "She's laughing.|So are you.",
+   "say": "She's laughing. So are you.",
+   "min": 2.0
+  },
+  {
+   "scene": "end",
+   "caption": "Go text|your mom.",
+   "say": "Go text your mom.",
+   "min": 2.0
+  }
+ ],
+ "sfx": [
+  [
+   "q",
+   0.05,
+   "pop"
+  ],
+  [
+   "q",
+   0.42,
+   "pop"
+  ],
+  [
+   "q",
+   0.8,
+   "pop"
+  ],
+  [
+   "yep",
+   0.55,
+   "pop2"
+  ],
+  [
+   "yep",
+   0.9,
+   "pop2"
+  ],
+  [
+   "yep",
+   1.25,
+   "pop2"
+  ],
+  [
+   "oops",
+   0.05,
+   "pop"
+  ],
+  [
+   "oops",
+   0.95,
+   "pop"
+  ],
+  [
+   "oops",
+   1.55,
+   "pop"
+  ],
+  [
+   "type",
+   0.2,
+   "typing",
+   1.8
+  ],
+  [
+   "type",
+   2.25,
+   "pop2"
+  ],
+  [
+   "joke",
+   0.05,
+   "pop"
+  ],
+  [
+   "joke",
+   1.35,
+   "pop"
+  ],
+  [
+   "both",
+   0.05,
+   "chime"
+  ]
+ ]
+}

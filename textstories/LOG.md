@@ -1,0 +1,28 @@
+# Text-story log
+
+## User feedback (follow all of it)
+- 2026-12-29: Make videos like the cartoon text-story TikTok they shared: flat cartoons, phone texts, "you" stories, quick cuts, word-by-word captions.
+- 2026-12-29: Not scary.
+- 2026-12-29: Likes popular rap songs (A Boogie, Drake) over them. The user adds the song in TikTok.
+- 2026-12-29: Asked for a calm, sympathetic girl's voice.
+- 2026-12-29: Wants one every day, improved every single time.
+- The new account's name isn't chosen yet. Don't put a name on the videos until it is.
+
+## Stories
+| Date | Title | Who | Mood | Turn |
+|---|---|---|---|---|
+| 2026-12-29 | Home Safe | mom | funny, sweet | You text first; mom asks where her real child is |
+| 2026-12-29 | They Said You Changed | friends, mom | proud, bittersweet | The one who mattered asked if you ate |
+
+## Improvements
+| Date | What changed | Why |
+|---|---|---|
+| 2026-12-29 | Voice, captions and scene lengths are timed together automatically | Captions follow the narrator |
+
+## Ideas not done yet
+- Mouth moves when a character talks
+- Hands that gesture instead of always holding the phone
+- Slide and zoom transitions between scenes
+- New places: bus, school hallway, bedroom, front door, restaurant
+- A stronger moving opening shot in the first second
+- More body types, hair and outfits

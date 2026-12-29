@@ -1,0 +1,87 @@
+#!/usr/bin/env python3
+"""make.py STORYDIR prep|stills|full
+prep   = voice each line, set timing, mix sound      stills = prep + contact sheet to look at
+full   = stills + full render + automatic checks -> build/<slug>.mp4 (voice + effects, no music)"""
+import sys,os,json,shutil,subprocess,base64,wave,concurrent.futures as cf
+import numpy as np
+HERE=os.path.dirname(os.path.abspath(__file__));S=44100;FPS=30
+def run(c): subprocess.run(c,shell=True,check=True)
+def prep(d,b):
+  from kokoro_onnx import Kokoro
+  from scipy.signal import resample_poly,butter,sosfilt
+  m=os.path.expanduser('~/tsmodels/');k=Kokoro(m+'kokoro-v1.0.int8.onnx',m+'voices-v1.0.bin')
+  st=json.load(open(d+'/story.json'));L=[];t=.1;segs=[];pos={}
+  for i,l in enumerate(st['lines']):
+    assert l['scene'] not in pos,'scene names must be unique: '+l['scene']
+    a,r=k.create(l['say'],voice=l.get('voice',st['voice']),speed=l.get('speed',st['speed']),lang='en-us')
+    a=resample_poly(a,S,r);on=np.where(abs(a)>.012)[0];a=a[max(0,on[0]-900):on[-1]+2500].copy();a[:300]*=np.linspace(0,1,300);a[-1500:]*=np.linspace(1,0,1500)
+    n=len(a)/S;lead=l.get('lead',.25 if i==0 else .12);D=max(l.get('min',0),n+lead+l.get('gap',.3))
+    pos[l['scene']]=t;L.append([round(t,3),round(t+D,3),l['caption'],l['scene'],round(t+lead,3),round(t+lead+n,3)]);segs.append((t+lead,a));t+=D
+  F=int((t+st.get('tail',.4))*FPS);N=int(F/FPS*S);v=np.zeros(N);o=np.zeros(N);rg=np.random.default_rng(5)
+  T=lambda q:np.arange(int(q*S))/S;fl=lambda y,f,kd:sosfilt(butter(2,f,kd,fs=S,output='sos'),y)
+  def add(z,at,y,g):
+    i=int(at*S);y=y[:max(0,N-i)];z[i:i+len(y)]+=y*g
+  def pop(f): q=T(.13);return np.sin(2*np.pi*np.cumsum(f*(1+1.2*q/.13))/S)*np.exp(-q*22)
+  click=lambda:fl(rg.normal(size=1300),1500,'high')*np.exp(-np.arange(1300)/200)
+  for at,a in segs: add(v,at,a,1)
+  for e in st.get('sfx',[]):
+    at=pos[e[0]]+e[1];kd=e[2];dur=e[3] if len(e)>3 else 1
+    if kd=='pop': add(o,at,pop(520),.28)
+    elif kd=='pop2': add(o,at,pop(760),.28)
+    elif kd=='typing':
+      z=at
+      while z<at+dur: add(o,z,click(),rg.uniform(.05,.1));z+=rg.uniform(.06,.15)
+    elif kd=='chime':
+      for j,f in enumerate((660,830,990)): q=T(1.2);add(o,at+j*.09,np.sin(2*np.pi*f*q)*np.exp(-q*4),.14)
+    elif kd=='thud': q=T(.25);add(o,at,np.sin(2*np.pi*np.cumsum(60+120*np.exp(-q*40))/S)*np.exp(-q*22),.6)
+    elif kd=='ring':
+      for z in(0,1.4): q=T(.85);add(o,at+z,(np.sin(2*np.pi*440*q)+np.sin(2*np.pi*480*q))*np.clip(q*60,0,1)*np.clip((.85-q)*60,0,1),.05)
+    elif kd=='rain': q=T(dur);add(o,at,fl(fl(rg.normal(size=len(q)),700,'high'),6000,'low')*np.clip(q*4,0,1)*np.clip((dur-q)*4,0,1),.035)
+    else: raise SystemExit('unknown sound '+kd)
+  y=np.clip(v*.72/abs(v).max()+o*.5,-1,1);w=wave.open(b+'/s.wav','wb');w.setparams((1,2,S,0,'NONE',''));w.writeframes((y*32767).astype('<i2').tobytes())
+  open(b+'/tl.js','w').write('const L='+json.dumps(L)+';window.FRAMES='+str(F)+';')
+  for l in L: print(f"{l[0]:6.2f}-{l[1]:6.2f}  {l[3]:8} {l[2]}")
+  print('length',round(F/FPS,1));return L,F
+def page(p,b):
+  br=p.chromium.launch(executable_path=shutil.which('google-chrome') or shutil.which('chromium'),args=['--no-sandbox','--allow-file-access-from-files']);pg=br.new_page();er=[];pg.on('pageerror',lambda e:er.append(str(e)))
+  pg.goto('file://'+b+'/index.html');pg.evaluate("Promise.all(['500 40px Inter','600 40px Inter','700 40px Inter','800 40px Inter','800 40px Montserrat'].map(f=>document.fonts.load(f)))")
+  if er: raise SystemExit('page error: '+er[0])
+  return br,pg
+G=lambda pg,t:base64.b64decode(pg.evaluate("t=>{draw(t);return c.toDataURL('image/jpeg',.92).split(',')[1]}",t))
+def part(b,i,a,z):
+  from playwright.sync_api import sync_playwright
+  with sync_playwright() as p:
+    br,pg=page(p,b);f=subprocess.Popen(f"ffmpeg -v error -y -f image2pipe -framerate {FPS} -c:v mjpeg -i - -c:v libx264 -crf 18 -preset veryfast -pix_fmt yuv420p {b}/part{i}.mp4",shell=True,stdin=subprocess.PIPE)
+    for n in range(a,z): f.stdin.write(G(pg,n/FPS))
+    f.stdin.close();assert f.wait()==0;br.close()
+def stills(b,L):
+  from playwright.sync_api import sync_playwright
+  run(f'rm -f {b}/s_*.jpg')
+  with sync_playwright() as p:
+    br,pg=page(p,b);wide=[c for c in pg.evaluate('capWidths()') if c[1]>1010]
+    for i,l in enumerate(L):
+      for j,q in enumerate((.12,.88)): open(f'{b}/s_{i:02}{j}.jpg','wb').write(G(pg,l[0]+(l[1]-l[0])*q))
+    br.close()
+  run(f'cd {b} && montage s_*.jpg -tile 8x -geometry 250x+3+3 sheet.jpg')
+  if wide: raise SystemExit(f'captions too wide, split them with |: {wide}')
+  print('look at',b+'/sheet.jpg')
+def main():
+  d=os.path.abspath(sys.argv[1]);cmd=sys.argv[2];slug=os.path.basename(d);b='/home/claude/build/'+slug;os.makedirs(b,exist_ok=True)
+  for f in(HERE+'/index.html',HERE+'/engine.js',d+'/scenes.js'): shutil.copy(f,b)
+  L,F=prep(d,b)
+  if cmd=='prep':return
+  stills(b,L)
+  if cmd!='full':return
+  h=F//2
+  with cf.ProcessPoolExecutor(2) as e: [f.result() for f in[e.submit(part,b,0,0,h),e.submit(part,b,1,h,F)]]
+  open(b+'/l.txt','w').write("file part0.mp4\nfile part1.mp4\n");out=f'{b}/{slug}.mp4'
+  run(f'cd {b} && ffmpeg -v error -y -f concat -i l.txt -i s.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -af loudnorm=I=-15:TP=-1.5 -ar 44100 -shortest -movflags +faststart {out}')
+  dur=float(subprocess.check_output(f'ffprobe -v error -show_entries format=duration -of csv=p=0 {out}',shell=True));bad=[]
+  if abs(dur-F/FPS)>.3: bad.append('length is off')
+  if not 15<=dur<=65: bad.append(f'length {dur:.0f}s is outside 15-65s')
+  log=subprocess.run(f'ffmpeg -i {out} -vf blackdetect=d=0.7:pix_th=0.03 -af silencedetect=n=-45dB:d=2.5,volumedetect -f null -',shell=True,capture_output=True,text=True).stderr
+  if 'black_start' in log: bad.append('long black section')
+  if 'silence_start' in log: bad.append('over 2.5s of silence')
+  if float(log.split('mean_volume: ')[1].split()[0])<-24: bad.append('too quiet')
+  print('CHECKS FAILED: '+'; '.join(bad) if bad else f'CHECKS PASSED {out} {dur:.1f}s');sys.exit(bool(bad))
+if __name__=='__main__':main()

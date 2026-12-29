@@ -1,0 +1,39 @@
+# Text-story videos: daily run
+
+One new cartoon text-message story a day for the user's new TikTok account. This is separate from the horror channel: never scary, never mix the two.
+
+**Never post anything.** The user adds a popular song in TikTok and posts it by hand. Finish by sending the video to the user in the run's chat.
+
+## Steps, in order
+1. `bash textstories/setup.sh`.
+2. Read all of `LOG.md`: user feedback, past stories, past improvements, ideas. User feedback beats everything else here. If the memory tools are available, also check the user's notes on the text-story account for newer feedback, and add it to the log.
+3. **Choose one real improvement for today** (see "Improving"). Write it down before you start.
+4. **Story.** Write 3 different concepts, each with its first line and its last line. Drop any that share a premise, relationship or twist with the last 14 stories. Keep the strongest.
+   - "You" story, 11 to 15 lines, 28 to 42 seconds. First line hooks in under 2 seconds and raises a question. Something changes every 2 to 4 seconds. The end is a turn the viewer didn't see coming, funny or touching, and makes them want to send it to someone.
+   - Rotate relationships (mom, dad, best friend, sibling, ex, crush, coworker, grandparent, old teacher, group chat) and moods (funny, sweet, petty, bittersweet, proud). Never the same mood two days running.
+   - Plain spoken words. Cut any line that only repeats the one before.
+   - Original only: no lyrics, no copied scripts, no real people, brands or known characters. No death, self-harm, abuse, sex, drugs or slurs. Couples are adults.
+5. **Build** `textstories/stories/YYYY-MM-DD-slug/` with `story.json` and `scenes.js`. Copy the format from `stories/they-said-you-changed` and `stories/home-safe`. Vary the places, characters, outfits and colors; don't reuse one look all week.
+6. `python3 textstories/make.py STORYDIR stills`, then look at `sheet.jpg` and at several `s_*.jpg` full size. Check: words match the captions, no text cut off or overlapping, no garbled characters, hands and faces intact, phone times and dates make sense, right person says each line. Fix and repeat until clean.
+7. `python3 textstories/make.py STORYDIR full`. It must print CHECKS PASSED. Never send a video that fails.
+8. **Independent review.** Have a separate agent that hasn't seen your work read the script and look at frames from the finished video. Ask for: any mistake, the weakest 3 seconds, and whether the ending lands. Fix real mistakes and the weakest moment, then rerun step 7.
+9. **Log.** Add the story and today's improvement to `LOG.md`. Commit only `textstories/` files (never video, audio or model files) and push to main. If the push is rejected because another run pushed, `git pull --rebase origin main` and push again.
+10. **Send.** SendUserFile the finished mp4, then one short plain message:
+    - title
+    - caption to paste, with 3 to 5 hashtags
+    - one or two song ideas by mood, and the second where the big moment lands. The song goes in through TikTok's Add sound at about 20% volume. Never put a copyrighted song in the file, and never quote lyrics.
+    - "New today:" the improvement, in one line
+    If something can't be fixed, send no video and say plainly what failed.
+
+## Improving
+Make one improvement a viewer would notice each day, and keep every earlier one. Go in this order: a request or complaint from the user; view and watch-time numbers, if the new account is ever connected (the "spooky" account is the horror one, don't use its numbers); the weakest point in the last review; the ideas list in the log.
+Good ones: hands that gesture, lip movement, a new room, walking, better transitions, closer caption timing, a stronger opening shot, new sounds. Put reusable work in `engine.js` or `make.py` so later days get it. After changing either, run `stills` on `stories/home-safe` and look, to be sure nothing older broke.
+Be honest in the log about what worked. Don't claim a video did better without numbers.
+
+## Free only
+Voices are Kokoro (free). Default is `af_heart`. Others: af_bella, af_nicole, am_michael, am_fenrir, am_puck. Never spend vidIQ credits.
+
+## Format notes
+- `story.json` line: `scene` (unique name), `caption` (`|` splits screens, about 22 characters each), `say` (spoken words), `min` (shortest scene length in seconds), optional `voice`, `speed`, `gap`. Sounds in `sfx`: `[scene, seconds into it, kind, length]`; kinds: pop, pop2, typing, chime, thud, ring, rain.
+- `scenes.js` sets `window.SC = {scene: (t,u,t0) => ...}`: t = video time, u = 0 to 1 through the scene, t0 = scene start. Canvas is 1080x1920. Captions sit at y 1500; keep important things between y 260 and 1400.
+- `engine.js` has: `cam` (zoom), `room`, `kitchen`, `car`, `office`, `kid(t,mood,person,x)` (moods: bed = neutral, smile, laugh, fear = shocked, mom = worried), `shell` + `head` (phone), `bub` (text bubble), `face` (avatar), `heart`, `txt`, `rr`, `el`, `lim`, `pop`, `ez`.

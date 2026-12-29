@@ -1,0 +1,178 @@
+{
+ "title": "They Said You Changed",
+ "voice": "af_heart",
+ "speed": 0.92,
+ "lines": [
+  {
+   "scene": "car",
+   "caption": "They said|you changed.",
+   "say": "They said you changed.",
+   "min": 2.8
+  },
+  {
+   "scene": "close",
+   "caption": "They're right.",
+   "say": "They're right.",
+   "min": 2.0
+  },
+  {
+   "scene": "p1",
+   "caption": "Two years ago, you|texted everyone|your dream.",
+   "say": "Two years ago, you texted everyone your dream.",
+   "min": 3.3
+  },
+  {
+   "scene": "p2",
+   "caption": "One person laughed.",
+   "say": "One person laughed.",
+   "min": 2.0
+  },
+  {
+   "scene": "p3",
+   "caption": "One said,|\"be realistic.\"",
+   "say": "One said, be realistic.",
+   "min": 2.2
+  },
+  {
+   "scene": "p4",
+   "caption": "The rest left|you on read.",
+   "say": "The rest left you on read.",
+   "min": 2.5
+  },
+  {
+   "scene": "down",
+   "caption": "So you stopped|telling people.",
+   "say": "So you stopped telling people.",
+   "min": 2.4
+  },
+  {
+   "scene": "work",
+   "caption": "And you|started working.",
+   "say": "And you started working.",
+   "min": 2.8
+  },
+  {
+   "scene": "prof",
+   "caption": "No posts.|No announcements.",
+   "say": "No posts. No announcements.",
+   "min": 2.5
+  },
+  {
+   "scene": "win",
+   "caption": "Then one day,|it worked.",
+   "say": "Then one day, it worked.",
+   "min": 2.4
+  },
+  {
+   "scene": "flood",
+   "caption": "Now everyone|\"always knew.\"",
+   "say": "Now everyone always knew.",
+   "min": 2.9
+  },
+  {
+   "scene": "scroll",
+   "caption": "You scroll|past all of them...",
+   "say": "You scroll past all of them...",
+   "min": 2.3
+  },
+  {
+   "scene": "mom",
+   "caption": "to the one who asked,|\"did you eat today?\"",
+   "say": "to the one who asked, did you eat today?",
+   "min": 3.8
+  },
+  {
+   "scene": "call",
+   "caption": "You call|her first.",
+   "say": "You call her first.",
+   "min": 2.6
+  }
+ ],
+ "sfx": [
+  [
+   "car",
+   0,
+   "rain",
+   4.6
+  ],
+  [
+   "p1",
+   0.3,
+   "typing",
+   1.6
+  ],
+  [
+   "p1",
+   2.1,
+   "pop2"
+  ],
+  [
+   "p2",
+   0.5,
+   "pop"
+  ],
+  [
+   "p3",
+   0.8,
+   "pop"
+  ],
+  [
+   "down",
+   0.85,
+   "thud"
+  ],
+  [
+   "work",
+   0.05,
+   "typing",
+   2.6
+  ],
+  [
+   "win",
+   0,
+   "rain",
+   2.6
+  ],
+  [
+   "win",
+   0.6,
+   "chime"
+  ],
+  [
+   "flood",
+   0.1,
+   "pop"
+  ],
+  [
+   "flood",
+   0.5,
+   "pop"
+  ],
+  [
+   "flood",
+   0.9,
+   "pop"
+  ],
+  [
+   "flood",
+   1.3,
+   "pop"
+  ],
+  [
+   "mom",
+   1.7,
+   "pop"
+  ],
+  [
+   "call",
+   0,
+   "rain",
+   2.6
+  ],
+  [
+   "call",
+   0.2,
+   "ring"
+  ]
+ ]
+}

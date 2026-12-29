@@ -35,10 +35,10 @@ Each run makes one new cartoon text-message story for the user's new TikTok acco
 7. `python3 textstories/make.py STORYDIR full`. It must print CHECKS PASSED. Then look at `seconds.jpg`, one frame for every second, and go through the step 6 list again on the finished video. Never send a video that fails.
 8. **Independent review.** Have a separate agent that hasn't seen your work read the script and look at frames from the finished video. Ask for: any mistake, the weakest 3 seconds, and whether the ending lands. Fix real mistakes and the weakest moment, then rerun step 7.
 9. **Log.** Add the story and this video's improvement to `LOG.md`. Commit only `textstories/` files (never video, audio or model files) and push to main. If the push is rejected because another run pushed, `git pull --rebase origin main` and push again.
-10. **Send.** SendUserFile both finished mp4s (with voice, and captions only for when the song should carry it), then one short plain message:
+10. **Send.** SendUserFile the finished mp4 with the voiceover (the user wants the voice on every video; send captions only just when asked), then one short plain message:
     - title
     - caption to paste, with 3 to 5 hashtags
-    - the song it was written for, what the song is about in one line, and one backup song, and the second where the big moment lands. The song goes in through TikTok's Add sound: about 20% volume with the voice version, full volume with the captions-only one. Never put a copyrighted song in the file, and never quote lyrics.
+    - the song it was written for, what the song is about in one line, and one backup song, and the second where the big moment lands. The song goes in through TikTok's Add sound: about 20% volume, so the voice stays clear. Never put a copyrighted song in the file, and never quote lyrics.
     - "New today:" the improvement, in one line
     If something can't be fixed, send no video and say plainly what failed.
 

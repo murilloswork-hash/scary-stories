@@ -9,6 +9,7 @@
 - 2026-12-29: Scripts have to match the song more closely: same situation and feeling, not only the same mood.
 - 2026-12-29: A little longer so the plot adds up. Said the videos are getting better. Keep improving. No mistakes.
 - 2026-12-29: Liked "Forty Minutes" and its script. Asked for a version where Dee has another guy and that's why she won't come over. Betrayal twists are welcome.
+- 2026-12-29: Every video needs the voiceover. Send the version with the voice, not captions only.
 - 2026-12-29: Asked for a calm, sympathetic girl's voice.
 - 2026-12-29: Wants three every day, improved every single time.
 - The new account's name isn't chosen yet. Don't put a name on the videos until it is.

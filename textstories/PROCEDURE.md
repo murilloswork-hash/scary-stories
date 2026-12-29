@@ -1,23 +1,23 @@
-# Text-story videos: daily run
+# Text-story videos: three runs a day
 
-One new cartoon text-message story a day for the user's new TikTok account. This is separate from the horror channel: never scary, never mix the two.
+Each run makes one new cartoon text-message story for the user's new TikTok account. This is separate from the horror channel: never scary, never mix the two.
 
 **Never post anything.** The user adds a popular song in TikTok and posts it by hand. Finish by sending the video to the user in the run's chat.
 
 ## Steps, in order
 1. `bash textstories/setup.sh`.
 2. Read all of `LOG.md`: user feedback, past stories, past improvements, ideas. User feedback beats everything else here. If the memory tools are available, also check the user's notes on the text-story account for newer feedback, and add it to the log.
-3. **Choose one real improvement for today** (see "Improving"). Write it down before you start.
-4. **Story.** Write 3 different concepts, each with its first line and its last line. Drop any that share a premise, relationship or twist with the last 14 stories. Keep the strongest.
+3. **Choose one real improvement for this video** (see "Improving"). Write it down before you start.
+4. **Story.** Write 3 different concepts, each with its first line and its last line. Drop any that share a premise, relationship or twist with the last 21 stories. Keep the strongest.
    - "You" story, 11 to 15 lines, 28 to 42 seconds. First line hooks in under 2 seconds and raises a question. Something changes every 2 to 4 seconds. The end is a turn the viewer didn't see coming, funny or touching, and makes them want to send it to someone.
-   - Rotate relationships (mom, dad, best friend, sibling, ex, crush, coworker, grandparent, old teacher, group chat) and moods (funny, sweet, petty, bittersweet, proud). Never the same mood two days running.
+   - Rotate relationships (mom, dad, best friend, sibling, ex, crush, coworker, grandparent, old teacher, group chat) and moods (funny, sweet, petty, bittersweet, proud). Never the same mood or relationship as the video before, and the three videos of one day should all feel different.
    - Plain spoken words. Cut any line that only repeats the one before.
    - Original only: no lyrics, no copied scripts, no real people, brands or known characters. No death, self-harm, abuse, sex, drugs or slurs. Couples are adults.
 5. **Build** `textstories/stories/YYYY-MM-DD-slug/` with `story.json` and `scenes.js`. Copy the format from `stories/they-said-you-changed` and `stories/home-safe`. Vary the places, characters, outfits and colors; don't reuse one look all week.
 6. `python3 textstories/make.py STORYDIR stills`, then look at `sheet.jpg` and at several `s_*.jpg` full size. Check: words match the captions, no text cut off or overlapping, no garbled characters, hands and faces intact, phone times and dates make sense, right person says each line. Fix and repeat until clean.
 7. `python3 textstories/make.py STORYDIR full`. It must print CHECKS PASSED. Never send a video that fails.
 8. **Independent review.** Have a separate agent that hasn't seen your work read the script and look at frames from the finished video. Ask for: any mistake, the weakest 3 seconds, and whether the ending lands. Fix real mistakes and the weakest moment, then rerun step 7.
-9. **Log.** Add the story and today's improvement to `LOG.md`. Commit only `textstories/` files (never video, audio or model files) and push to main. If the push is rejected because another run pushed, `git pull --rebase origin main` and push again.
+9. **Log.** Add the story and this video's improvement to `LOG.md`. Commit only `textstories/` files (never video, audio or model files) and push to main. If the push is rejected because another run pushed, `git pull --rebase origin main` and push again.
 10. **Send.** SendUserFile the finished mp4, then one short plain message:
     - title
     - caption to paste, with 3 to 5 hashtags
@@ -26,7 +26,7 @@ One new cartoon text-message story a day for the user's new TikTok account. This
     If something can't be fixed, send no video and say plainly what failed.
 
 ## Improving
-Make one improvement a viewer would notice each day, and keep every earlier one. Go in this order: a request or complaint from the user; view and watch-time numbers, if the new account is ever connected (the "spooky" account is the horror one, don't use its numbers); the weakest point in the last review; the ideas list in the log.
+Make one improvement a viewer would notice in every video, and keep every earlier one. Go in this order: a request or complaint from the user; view and watch-time numbers, if the new account is ever connected (the "spooky" account is the horror one, don't use its numbers); the weakest point in the last review; the ideas list in the log.
 Good ones: hands that gesture, lip movement, a new room, walking, better transitions, closer caption timing, a stronger opening shot, new sounds. Put reusable work in `engine.js` or `make.py` so later days get it. After changing either, run `stills` on `stories/home-safe` and look, to be sure nothing older broke.
 Be honest in the log about what worked. Don't claim a video did better without numbers.
 

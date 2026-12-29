@@ -10,7 +10,7 @@ If nothing is "next up", choose a popular R&B or melodic rap song that isn't in 
 |---|---|---|---|
 | 1 | Come and See Me, PARTYNEXTDOOR ft. Drake | done (2026-12-29) | Forty Minutes, and Forty Minutes (The Other Guy). 85 BPM |
 | - | Over My Dead Body, Drake | done (2026-12-29) | They Said You Changed |
-| 2 | Redemption, Drake (Views, 2016) | making (2026-12-29, 12:37 PM run) | See below |
+| 2 | Redemption, Drake (Views, 2016) | done (2026-12-29) | One Word. 120 BPM |
 | 3 | Fucking Fans, Drake (Certified Lover Boy, 2021) | next up | See below |
 | 4 | And This Is Just the Intro, Tory Lanez | next up | Planned Wed Dec 30, 12:37 PM run |
 | 5 | Since Way Back, Drake ft. PARTYNEXTDOOR | next up | Planned Wed Dec 30, 5:37 PM run |

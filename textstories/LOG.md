@@ -27,6 +27,7 @@
 | 2026-12-29 | You Up? | ex | petty, late night | You sleep, then text back "sorry, who's this?" at 7 AM |
 | 2026-12-29 | Forty Minutes (for "Come and See Me", 85 BPM) | situationship | petty, tired, freeing | You cook and ask them over once; "that's kinda far"; you turn around, and your best friend shows up in five minutes |
 | 2026-12-29 | Forty Minutes, The Other Guy (same song) | girlfriend | betrayal, then loyal friend | You bring her a plate; his car is in your spot and the dog knows him too |
+| 2026-12-29 | One Word (for "Redemption", 120 BPM) | girlfriend | regret, too late | You type an apology every night and delete it; she saw you typing the whole time; your one word lands a minute after her number is gone |
 
 ## Improvements
 | Date | What changed | Why |
@@ -38,10 +39,12 @@
 | 2026-12-29 | Hidden clue early on ("J" texts her phone at 0:04) that pays off later, lines that come back with a new meaning, sad face with a tear, scene through a window | Gives people a reason to rewatch and comment |
 | 2026-12-29 | Character maker: 11 hair styles, 7 outfits, hats, glasses, beards and more; new phone colors per video; a check that blocks repeat characters | User asked for different characters and more change |
 | 2026-12-29 | Rules for dramatic endings, and boom, heartbeat and riser sounds | User asked for better, more dramatic endings |
+| 2026-12-29 | Close-up keyboard with thumbs that really type and delete letter by letter, singing mouth, captions that wait for the voice on a twist and clear for a silent last shot; new places: theater, night bus, laundromat, train | Stronger moving first second, and the story is about typing and never sending. Reviewer rated the ending 7, then 8 after a rebuild |
 
 ## Ideas not done yet
 - Test a different opening line for the same story
-- Mouth moves when a character talks
+- Use the new `talk` mouth in a real conversation scene
+- Reviewer: both people wear one outfit across months; try a change of clothes in flashbacks
 - Hands that gesture instead of always holding the phone
 - Slide and zoom transitions between scenes
 - New places: bus, school hallway, bedroom, front door, restaurant

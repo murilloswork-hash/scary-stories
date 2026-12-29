@@ -19,7 +19,7 @@ def prep(d,b):
     if bpm:
       D=l['beats']*60/bpm
       if n+lead+.08>D: raise SystemExit(f"line '{l['scene']}' needs {(n+lead+.08)*bpm/60:.1f} beats, has {l['beats']}")
-    pos[l['scene']]=t;L.append([round(t,3),round(t+D,3),l['caption'],l['scene'],round(t+lead,3),round(t+lead+n,3)]);segs.append((t+lead,a));t+=D
+    pos[l['scene']]=t;L.append([round(t,3),round(t+D,3),l['caption'],l['scene'],round(t+lead,3),round(t+lead+n,3)]+[int(bool(l.get('hold'))),l.get('until',0)]);segs.append((t+lead,a));t+=D
   F=int((t+st.get('tail',.4))*FPS);N=int(F/FPS*S);v=np.zeros(N);o=np.zeros(N);rg=np.random.default_rng(5)
   T=lambda q:np.arange(int(q*S))/S;fl=lambda y,f,kd:sosfilt(butter(2,f,kd,fs=S,output='sos'),y)
   def add(z,at,y,g):

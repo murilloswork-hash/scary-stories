@@ -1,0 +1,357 @@
+{
+ "title": "One Word",
+ "song": "Redemption - Drake",
+ "bpm": 120,
+ "voice": "af_heart",
+ "speed": 0.95,
+ "tail": 0,
+ "theme": {
+  "me": "#c93f74",
+  "them": "#2c5268",
+  "bg1": "#081826",
+  "bg2": "#1f5560",
+  "screen": "#0a1a26",
+  "frame": "#5f9aa8",
+  "glow": "rgba(110,230,220,.35)",
+  "hi": "#7df0d2"
+ },
+ "cast": {
+  "You": {
+   "sk": "#6f4630",
+   "ear": "#5f3b28",
+   "hair": "#15101a",
+   "hi": "#4a3b52",
+   "style": "fade",
+   "top": "#2f6f8f",
+   "dk": "#1f4f69",
+   "fit": "jacket",
+   "in": "#e9e2d0",
+   "glasses": "#d8c27a",
+   "round": 1
+  },
+  "Imani": {
+   "sk": "#a9683f",
+   "ear": "#955a35",
+   "hair": "#4a2230",
+   "hi": "#7d4155",
+   "style": "afro",
+   "top": "#d8a23a",
+   "dk": "#a87820",
+   "fit": "turtle",
+   "studs": "#ff8fb5",
+   "lashes": 1,
+   "size": 0.96,
+   "hw": 0.96
+  }
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "caption": "This one's|your fault.",
+   "say": "This one's your fault.",
+   "beats": 4
+  },
+  {
+   "scene": "show",
+   "caption": "Your girl's|first show.",
+   "say": "Your girl's first show.",
+   "beats": 4
+  },
+  {
+   "scene": "seat",
+   "caption": "She saved you|a seat.",
+   "say": "She saved you a seat.",
+   "beats": 4
+  },
+  {
+   "scene": "work",
+   "caption": "You texted,|\"stuck at work.\"",
+   "say": "You texted, stuck at work.",
+   "beats": 6
+  },
+  {
+   "scene": "party",
+   "caption": "You weren't|at work.",
+   "say": "You weren't at work.",
+   "beats": 4
+  },
+  {
+   "scene": "how",
+   "caption": "After, she asked,|\"how was work?\"",
+   "say": "After, she asked, how was work?",
+   "beats": 6
+  },
+  {
+   "scene": "pic",
+   "caption": "She already saw|the picture.",
+   "say": "She already saw the picture.",
+   "beats": 6
+  },
+  {
+   "scene": "ok",
+   "caption": "She just said,|\"ok.\"",
+   "say": "She just said, okay.",
+   "beats": 4
+  },
+  {
+   "scene": "bus",
+   "caption": "Every night since,|you type sorry.",
+   "say": "Every night since, you type sorry.",
+   "beats": 6
+  },
+  {
+   "scene": "del",
+   "caption": "Every night,|you delete it.",
+   "say": "Every night, you delete it.",
+   "beats": 4
+  },
+  {
+   "scene": "drafts",
+   "caption": "Too long.|Too short.|Too late.",
+   "say": "Too long. Too short. Too late.",
+   "beats": 8,
+   "speed": 0.8
+  },
+  {
+   "scene": "months",
+   "caption": "Four months of|finding the words.",
+   "say": "Four months of finding the words.",
+   "beats": 6
+  },
+  {
+   "scene": "post",
+   "caption": "Then tonight,|she posts this.",
+   "say": "Then tonight, she posts this.",
+   "beats": 8
+  },
+  {
+   "scene": "mid",
+   "caption": "At midnight,|you lose her.",
+   "say": "At midnight, you lose her.",
+   "beats": 6
+  },
+  {
+   "scene": "typ",
+   "caption": "So you type|like never before.",
+   "say": "So you type like never before.",
+   "beats": 4
+  },
+  {
+   "scene": "fix",
+   "caption": "You fix it.|You fix it again.",
+   "say": "You fix it. You fix it again.",
+   "beats": 6
+  },
+  {
+   "scene": "buzz",
+   "caption": "Then she texts,|\"i see you typing.\"",
+   "say": "Then she texts, I see you typing.",
+   "beats": 6
+  },
+  {
+   "scene": "every",
+   "caption": "\"i saw it|every night.\"",
+   "say": "I saw it every night.",
+   "beats": 4
+  },
+  {
+   "scene": "up",
+   "caption": "She stayed up|waiting for it.",
+   "say": "She stayed up waiting for it.",
+   "beats": 6
+  },
+  {
+   "scene": "one",
+   "caption": "\"i just needed|one word.\"",
+   "say": "I just needed one word.",
+   "beats": 6
+  },
+  {
+   "scene": "send",
+   "caption": "So you delete it all,|and type one.",
+   "say": "So you delete it all, and type one.",
+   "beats": 8
+  },
+  {
+   "scene": "end",
+   "caption": "One minute late.",
+   "say": "One minute late.",
+   "beats": 10,
+   "lead": 1.1,
+   "hold": 1,
+   "until": 2.1
+  }
+ ],
+ "sfx": [
+  [
+   "hook",
+   0.1,
+   "typing",
+   0.9
+  ],
+  [
+   "show",
+   0.05,
+   "chime"
+  ],
+  [
+   "seat",
+   0.05,
+   "whoosh"
+  ],
+  [
+   "work",
+   0.1,
+   "pop"
+  ],
+  [
+   "work",
+   0.9,
+   "pop2"
+  ],
+  [
+   "party",
+   0,
+   "thud"
+  ],
+  [
+   "party",
+   1.15,
+   "beep",
+   2
+  ],
+  [
+   "how",
+   0.1,
+   "pop"
+  ],
+  [
+   "how",
+   1.9,
+   "pop2"
+  ],
+  [
+   "pic",
+   0,
+   "boom"
+  ],
+  [
+   "ok",
+   0.35,
+   "pop"
+  ],
+  [
+   "bus",
+   0,
+   "rain",
+   3
+  ],
+  [
+   "del",
+   0.1,
+   "typing",
+   1.6
+  ],
+  [
+   "drafts",
+   0.1,
+   "typing",
+   3.6
+  ],
+  [
+   "months",
+   0.1,
+   "whoosh"
+  ],
+  [
+   "months",
+   0.8,
+   "whoosh"
+  ],
+  [
+   "months",
+   1.5,
+   "whoosh"
+  ],
+  [
+   "months",
+   2.2,
+   "whoosh"
+  ],
+  [
+   "post",
+   0.1,
+   "pop"
+  ],
+  [
+   "mid",
+   0,
+   "thud"
+  ],
+  [
+   "typ",
+   0,
+   "typing",
+   1.9
+  ],
+  [
+   "fix",
+   0,
+   "typing",
+   2.8
+  ],
+  [
+   "buzz",
+   0.9,
+   "buzz"
+  ],
+  [
+   "buzz",
+   0.9,
+   "pop"
+  ],
+  [
+   "every",
+   0.1,
+   "pop"
+  ],
+  [
+   "up",
+   0,
+   "rain",
+   3
+  ],
+  [
+   "one",
+   0.3,
+   "pop"
+  ],
+  [
+   "send",
+   0.1,
+   "typing",
+   1.9
+  ],
+  [
+   "send",
+   2.0,
+   "heartbeat",
+   1.4
+  ],
+  [
+   "end",
+   0.02,
+   "pop2"
+  ],
+  [
+   "end",
+   0.6,
+   "boom"
+  ],
+  [
+   "end",
+   3.0,
+   "thud"
+  ]
+ ]
+}

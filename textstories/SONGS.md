@@ -11,15 +11,15 @@ If nothing is "next up", choose a popular R&B or melodic rap song that isn't in 
 | 1 | Come and See Me, PARTYNEXTDOOR ft. Drake | done (2026-12-29) | Forty Minutes, and Forty Minutes (The Other Guy). 85 BPM |
 | - | Over My Dead Body, Drake | done (2026-12-29) | They Said You Changed |
 | 2 | Redemption, Drake (Views, 2016) | done (2026-12-29) | One Word. 120 BPM |
-| 3 | Fucking Fans, Drake (Certified Lover Boy, 2021) | next up | See below |
-| 4 | And This Is Just the Intro, Tory Lanez | next up | Planned Wed Dec 30, 12:37 PM run |
-| 5 | Since Way Back, Drake ft. PARTYNEXTDOOR | next up | Planned Wed Dec 30, 5:37 PM run |
-| 6 | Right My Wrongs, Bryson Tiller | next up | Planned Thu Dec 31, 12:37 PM run |
-| 7 | Exchange, Bryson Tiller | next up | Planned Thu Dec 31, 5:37 PM run |
-| 8 | Recognize, PARTYNEXTDOOR ft. Drake | next up | Planned Fri Jan 1, 12:37 PM run |
-| 9 | Y.D.L.R., Tory Lanez | next up | Planned Fri Jan 1, 5:37 PM run |
-| 10 | D.T.B. (Interlude), A Boogie wit da Hoodie (Artist, 2016) | next up | Planned Sat Jan 2, 12:37 PM run. See below |
-| 11 | Wasting Time, Brent Faiyaz ft. Drake (2021) | next up | Planned Sat Jan 2, 5:37 PM run. Not researched yet: look up the meaning and BPM first |
+| 3 | Fucking Fans, Drake (Certified Lover Boy, 2021) | making (2026-12-29, batch the user asked for in chat) | See below |
+| 4 | And This Is Just the Intro, Tory Lanez | making (2026-12-29, batch the user asked for in chat) | Planned Wed Dec 30, 12:37 PM run |
+| 5 | Since Way Back, Drake ft. PARTYNEXTDOOR | making (2026-12-29, batch the user asked for in chat) | Planned Wed Dec 30, 5:37 PM run |
+| 6 | Right My Wrongs, Bryson Tiller | making (2026-12-29, batch the user asked for in chat) | Planned Thu Dec 31, 12:37 PM run |
+| 7 | Exchange, Bryson Tiller | making (2026-12-29, batch the user asked for in chat) | Planned Thu Dec 31, 5:37 PM run |
+| 8 | Recognize, PARTYNEXTDOOR ft. Drake | making (2026-12-29, batch the user asked for in chat) | Planned Fri Jan 1, 12:37 PM run |
+| 9 | Y.D.L.R., Tory Lanez | making (2026-12-29, batch the user asked for in chat) | Planned Fri Jan 1, 5:37 PM run |
+| 10 | D.T.B. (Interlude), A Boogie wit da Hoodie (Artist, 2016) | making (2026-12-29, batch the user asked for in chat) | Planned Sat Jan 2, 12:37 PM run. See below |
+| 11 | Wasting Time, Brent Faiyaz ft. Drake (2021) | making (2026-12-29, batch the user asked for in chat) | Planned Sat Jan 2, 5:37 PM run. Not researched yet: look up the meaning and BPM first |
 
 ## Notes
 

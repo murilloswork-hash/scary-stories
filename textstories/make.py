@@ -73,10 +73,33 @@ def stills(b,L):
   run(f'cd {b} && montage s_*.jpg -tile 8x -geometry 250x+3+3 sheet.jpg')
   if wide: raise SystemExit(f'captions too wide, split them with |: {wide}')
   print('look at',b+'/sheet.jpg')
+LOOK=('sk','hair','style','top','fit','hat','glasses','beard')
+def cast_check(d):
+  """Everyone on screen is listed in story.json "cast" as {name: look}. Nobody may repeat or nearly repeat someone from an older story."""
+  import glob
+  me=json.load(open(d+'/story.json'));cast=me.get('cast')
+  if not cast: raise SystemExit('story.json needs "cast": {"Name": {look}} for everyone on screen (see PROCEDURE.md)')
+  if 'CAST' not in open(d+'/scenes.js').read(): raise SystemExit('scenes.js must draw people from CAST.<Name>, so the check covers what is really on screen')
+  bad=[];names=list(cast)
+  def near(a,b): return (a.get('style')==b.get('style') and (a.get('hair')==b.get('hair') or a.get('top')==b.get('top'))) or sum(a.get(k)==b.get(k) for k in LOOK if a.get(k) or b.get(k))>=4
+  for i,n in enumerate(names):
+    for o in names[i+1:]:
+      if cast[n].get('style')==cast[o].get('style'): bad.append(f'{n} and {o} have the same hair style')
+  old=[json.load(open(f)) for f in sorted(glob.glob(os.path.dirname(d)+'/*/story.json')) if os.path.dirname(f)!=d]
+  if not me.get('same_cast_as'):
+    for st in old:
+      for o,q in (st.get('cast') or {}).items():
+        bad+=[f"{n} looks too much like {o} from {st['title']}" for n in names if near(cast[n],q)]
+    if any(me.get('theme')==q.get('theme') for q in old[-3:]): bad.append('same phone colors as one of the last 3 videos: change "theme"')
+  if bad: raise SystemExit('CAST CHECK FAILED: '+'; '.join(bad))
+  print('cast check passed:',', '.join(names))
 def main():
   d=os.path.abspath(sys.argv[1]);cmd=sys.argv[2];slug=os.path.basename(d);b='/home/claude/build/'+slug;os.makedirs(b,exist_ok=True)
   for f in(HERE+'/index.html',HERE+'/engine.js',d+'/scenes.js'): shutil.copy(f,b)
+  st=json.load(open(d+'/story.json'))
+  if not st.get('legacy'): cast_check(d)
   L,F=prep(d,b)
+  open(b+'/tl.js','a').write('const CAST='+json.dumps(st.get('cast') or {})+';'+('window.THEME='+json.dumps(st['theme'])+';' if st.get('theme') else ''))
   if cmd=='prep':return
   stills(b,L)
   if cmd!='full':return

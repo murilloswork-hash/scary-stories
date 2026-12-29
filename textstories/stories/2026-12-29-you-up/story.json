@@ -1,15 +1,171 @@
-{"title":"You Up?","voice":"af_heart","speed":0.92,"tail":0.5,
-"lines":[
-{"scene":"hook","caption":"Don't answer|that text.","say":"Don't answer that text.","min":2.3,"lead":0.45},
-{"scene":"name","caption":"You saved their name|as \"do not answer.\"","say":"You saved their name as, do not answer.","min":3.1},
-{"scene":"late","caption":"They only miss you|after midnight.","say":"They only miss you after midnight.","min":2.9},
-{"scene":"lunch","caption":"Never at lunch.","say":"Never at lunch.","min":1.9},
-{"scene":"bday","caption":"Never on|your birthday.","say":"Never on your birthday.","min":2.7},
-{"scene":"typing","caption":"So you type|everything.","say":"So you type everything.","min":2.6},
-{"scene":"typed","caption":"Every single thing|you never said.","say":"Every single thing you never said.","min":3.6},
-{"scene":"del","caption":"Then you|delete it.","say":"Then you delete it.","min":2.7},
-{"scene":"sleep","caption":"And for once...|you sleep.","say":"And for once... you sleep.","min":4.2},
-{"scene":"morning","caption":"Seven A.M.|You text back.","say":"Seven A M. You text back.","min":3.0},
-{"scene":"reply","caption":"\"Sorry.|Who's this?\"","say":"Sorry. Who's this?","min":3.4,"lead":0.75},
-{"scene":"end","caption":"Now who's up?","say":"Now who's up?","min":2.4}],
-"sfx":[["hook",0.02,"buzz"],["name",0.05,"whoosh"],["late",0.1,"pop"],["late",0.55,"pop"],["late",1.0,"pop"],["bday",0,"whoosh"],["typing",0.1,"typing",2.4],["typed",0,"typing",2.3],["del",0.45,"typing",1.5],["sleep",0.9,"thud"],["morning",0,"chime"],["reply",0.7,"pop2"],["end",0.05,"buzz"],["end",0.7,"buzz"]]}
+{
+ "title": "You Up?",
+ "voice": "af_heart",
+ "speed": 0.92,
+ "tail": 0.5,
+ "lines": [
+  {
+   "scene": "hook",
+   "caption": "Don't answer|that text.",
+   "say": "Don't answer that text.",
+   "min": 2.3,
+   "lead": 0.45
+  },
+  {
+   "scene": "name",
+   "caption": "You saved their name|as \"do not answer.\"",
+   "say": "You saved their name as, do not answer.",
+   "min": 3.1
+  },
+  {
+   "scene": "late",
+   "caption": "They only miss you|after midnight.",
+   "say": "They only miss you after midnight.",
+   "min": 2.9
+  },
+  {
+   "scene": "lunch",
+   "caption": "Never at lunch.",
+   "say": "Never at lunch.",
+   "min": 1.9
+  },
+  {
+   "scene": "bday",
+   "caption": "Never on|your birthday.",
+   "say": "Never on your birthday.",
+   "min": 2.7
+  },
+  {
+   "scene": "typing",
+   "caption": "So you type|everything.",
+   "say": "So you type everything.",
+   "min": 2.6
+  },
+  {
+   "scene": "typed",
+   "caption": "Every single thing|you never said.",
+   "say": "Every single thing you never said.",
+   "min": 3.6
+  },
+  {
+   "scene": "del",
+   "caption": "Then you|delete it.",
+   "say": "Then you delete it.",
+   "min": 2.7
+  },
+  {
+   "scene": "sleep",
+   "caption": "And for once...|you sleep.",
+   "say": "And for once... you sleep.",
+   "min": 4.2
+  },
+  {
+   "scene": "morning",
+   "caption": "Seven A.M.|You text back.",
+   "say": "Seven A M. You text back.",
+   "min": 3.0
+  },
+  {
+   "scene": "reply",
+   "caption": "\"Sorry.|Who's this?\"",
+   "say": "Sorry. Who's this?",
+   "min": 3.4,
+   "lead": 0.75
+  },
+  {
+   "scene": "end",
+   "caption": "Now who's up?",
+   "say": "Now who's up?",
+   "min": 2.4
+  }
+ ],
+ "sfx": [
+  [
+   "hook",
+   0.02,
+   "buzz"
+  ],
+  [
+   "name",
+   0.05,
+   "whoosh"
+  ],
+  [
+   "late",
+   0.1,
+   "pop"
+  ],
+  [
+   "late",
+   0.55,
+   "pop"
+  ],
+  [
+   "late",
+   1.0,
+   "pop"
+  ],
+  [
+   "bday",
+   0,
+   "whoosh"
+  ],
+  [
+   "typing",
+   0.1,
+   "typing",
+   2.4
+  ],
+  [
+   "typed",
+   0,
+   "typing",
+   2.3
+  ],
+  [
+   "del",
+   0.45,
+   "typing",
+   1.5
+  ],
+  [
+   "sleep",
+   0.9,
+   "thud"
+  ],
+  [
+   "morning",
+   0,
+   "chime"
+  ],
+  [
+   "reply",
+   0.7,
+   "pop2"
+  ],
+  [
+   "end",
+   0.05,
+   "buzz"
+  ],
+  [
+   "end",
+   0.7,
+   "buzz"
+  ]
+ ],
+ "cast": {
+  "You": {
+   "sk": "#8f5a3c",
+   "hair": "#1f1722",
+   "style": "locs",
+   "top": "#b0344f",
+   "fit": "hoodie"
+  }
+ },
+ "legacy": true,
+ "theme": {
+  "me": "#e07a4f",
+  "them": "#4a4270"
+ }
+}

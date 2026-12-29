@@ -148,5 +148,27 @@
    0.05,
    "chime"
   ]
- ]
+ ],
+ "cast": {
+  "You": {
+   "sk": "#bd7b52",
+   "hair": "#33223a",
+   "style": "curls",
+   "top": "#e8a33d",
+   "fit": "hoodie"
+  },
+  "Mom": {
+   "sk": "#c98a60",
+   "hair": "#5c4a55",
+   "style": "bun",
+   "top": "#7a5bb0",
+   "glasses": "#e5b94e",
+   "fit": "hoodie"
+  }
+ },
+ "legacy": true,
+ "theme": {
+  "me": "#e07a4f",
+  "them": "#4a4270"
+ }
 }

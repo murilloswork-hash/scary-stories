@@ -242,5 +242,34 @@
    0.05,
    "chime"
   ]
- ]
+ ],
+ "cast": {
+  "You": {
+   "sk": "#c48a5e",
+   "hair": "#2a1d1a",
+   "style": "curls",
+   "top": "#5f7a3a",
+   "hat": "beanie",
+   "fit": "hoodie"
+  },
+  "Dee": {
+   "sk": "#e0ab7e",
+   "hair": "#2a1c18",
+   "style": "long",
+   "top": "#8a5bd0",
+   "fit": "hoodie"
+  },
+  "Mo": {
+   "sk": "#8f5a3c",
+   "hair": "#1f1722",
+   "style": "locs",
+   "top": "#3f8f8a",
+   "fit": "hoodie"
+  }
+ },
+ "legacy": true,
+ "theme": {
+  "me": "#e07a4f",
+  "them": "#4a4270"
+ }
 }

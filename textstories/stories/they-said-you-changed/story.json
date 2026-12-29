@@ -174,5 +174,19 @@
    0.2,
    "ring"
   ]
- ]
+ ],
+ "cast": {
+  "You": {
+   "sk": "#bd7b52",
+   "hair": "#33223a",
+   "style": "curls",
+   "top": "#3d4a6b",
+   "fit": "hoodie"
+  }
+ },
+ "legacy": true,
+ "theme": {
+  "me": "#e07a4f",
+  "them": "#4a4270"
+ }
 }

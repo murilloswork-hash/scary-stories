@@ -5,6 +5,7 @@
 - 2026-12-29: Not scary.
 - 2026-12-29: Likes popular rap songs (A Boogie, Drake) over them. The user adds the song in TikTok.
 - 2026-12-29: Every script has to work with real music over it: Drake, PARTYNEXTDOOR, R&B like that.
+- 2026-12-29: They must all be catchy and make viewers want to keep watching.
 - 2026-12-29: Asked for a calm, sympathetic girl's voice.
 - 2026-12-29: Wants three every day, improved every single time.
 - The new account's name isn't chosen yet. Don't put a name on the videos until it is.
@@ -14,11 +15,13 @@
 |---|---|---|---|---|
 | 2026-12-29 | Home Safe | mom | funny, sweet | You text first; mom asks where her real child is |
 | 2026-12-29 | They Said You Changed | friends, mom | proud, bittersweet | The one who mattered asked if you ate |
+| 2026-12-29 | You Up? | ex | petty, late night | You sleep, then text back "sorry, who's this?" at 7 AM |
 
 ## Improvements
 | Date | What changed | Why |
 |---|---|---|
 | 2026-12-29 | Voice, captions and scene lengths are timed together automatically | Captions follow the narrator |
+| 2026-12-29 | Cuts snap in, the phone buzz shakes the picture, new character (locs), city bedroom and cafe, new faces (annoyed, smirk, asleep) | Stronger first second and more variety |
 
 ## Ideas not done yet
 - Mouth moves when a character talks

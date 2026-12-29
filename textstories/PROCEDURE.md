@@ -10,6 +10,13 @@ Each run makes one new cartoon text-message story for the user's new TikTok acco
 3. **Choose one real improvement for this video** (see "Improving"). Write it down before you start.
 4. **Story.** Write 3 different concepts, each with its first line and its last line. Drop any that share a premise, relationship or twist with the last 21 stories. Keep the strongest.
    - "You" story, 11 to 15 lines, 28 to 42 seconds. First line hooks in under 2 seconds and raises a question. Something changes every 2 to 4 seconds. The end is a turn the viewer didn't see coming, funny or touching, and makes them want to send it to someone.
+   - **It must be catchy** (the user asked for this on every video). Test it before building; if any answer is no, rewrite:
+     1. First line: 6 words or fewer, a command, a confession or a bold claim that makes people need the next line ("Don't answer that text."). Never start with scene-setting.
+     2. First frame: something is already moving or already wrong, and it makes sense with the sound off.
+     3. Specific and relatable: at least two details people will recognise from their own phone or life.
+     4. A question stays open until the last 5 seconds.
+     5. The last line is one people would quote, comment or send to someone. No moral, no lecture.
+     6. Read it aloud: cut every line that could go without losing the story.
    - Rotate relationships (mom, dad, best friend, sibling, ex, crush, coworker, grandparent, old teacher, group chat) and moods (funny, sweet, petty, bittersweet, proud). Never the same mood or relationship as the video before, and the three videos of one day should all feel different.
    - **Write it for a song.** Before writing, pick the kind of real R&B or melodic rap track it will sit under (Drake, PARTYNEXTDOOR, Bryson Tiller, SZA, Brent Faiyaz, A Boogie and similar). Check with a web search that the song you suggest exists. Match its mood in your own words: late nights, missing someone, trust, an ex who texts back, loyalty, pride, coming up, finally letting go. Never quote or closely echo its lyrics, and don't use its title as a line.
    - Leave room for the music: short lines, slow pace, at least two spots of 1 to 1.5 seconds with no talking (use `gap`), and one clear big moment at 15 to 26 seconds where the song can hit. Funny or sweet stories still need to work over a slow song.
@@ -37,6 +44,7 @@ Be honest in the log about what worked. Don't claim a video did better without n
 Voices are Kokoro (free). Default is `af_heart`. Others: af_bella, af_nicole, am_michael, am_fenrir, am_puck. Never spend vidIQ credits.
 
 ## Format notes
-- `story.json` line: `scene` (unique name), `caption` (`|` splits screens, about 22 characters each), `say` (spoken words), `min` (shortest scene length in seconds), optional `voice`, `speed`, `gap`. Sounds in `sfx`: `[scene, seconds into it, kind, length]`; kinds: pop, pop2, typing, chime, thud, ring, rain.
+- `story.json` line: `scene` (unique name), `caption` (`|` splits screens, about 22 characters each), `say` (spoken words), `min` (shortest scene length in seconds), optional `voice`, `speed`, `gap`. Sounds in `sfx`: `[scene, seconds into it, kind, length]`; kinds: pop, pop2, typing, chime, thud, ring, rain, buzz, whoosh.
 - `scenes.js` sets `window.SC = {scene: (t,u,t0) => ...}`: t = video time, u = 0 to 1 through the scene, t0 = scene start. Canvas is 1080x1920. Captions sit at y 1500; keep important things between y 260 and 1400.
-- `engine.js` has: `cam` (zoom), `room`, `kitchen`, `car`, `office`, `kid(t,mood,person,x)` (moods: bed = neutral, smile, laugh, fear = shocked, mom = worried), `shell` + `head` (phone), `bub` (text bubble), `face` (avatar), `heart`, `txt`, `rr`, `el`, `lim`, `pop`, `ez`.
+- Every cut snaps in automatically. `window.SHAKE={scene: second}` shakes the picture, for a phone buzz.
+- `engine.js` has: `cam` (zoom), `room`, `kitchen`, `car`, `office`, `loft(t,day)` (city bedroom, 0 night to 1 morning), `cafe`, `kid(t,mood,person,x)` (moods: bed = neutral, smile, laugh, fear = shocked, mom = worried, side = annoyed, smirk, sleep; person options: `style:'locs'`, `hat:'beanie'|'party'`, `shades`, `hands:'none'|'mug'`, `seat:'car'|'desk'|'bed'|'table'`), `shell` + `head` (phone), `bub` (text bubble), `face` (avatar), `heart`, `txt`, `rr`, `el`, `lim`, `pop`, `ez`.

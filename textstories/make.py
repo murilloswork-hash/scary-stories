@@ -33,6 +33,8 @@ def prep(d,b):
       while z<at+dur: add(o,z,click(),rg.uniform(.05,.1));z+=rg.uniform(.06,.15)
     elif kd=='chime':
       for j,f in enumerate((660,830,990)): q=T(1.2);add(o,at+j*.09,np.sin(2*np.pi*f*q)*np.exp(-q*4),.14)
+    elif kd=='buzz': q=T(.45);add(o,at,np.tanh(3*np.sin(2*np.pi*155*q))*(np.sin(2*np.pi*24*q)>-.3)*np.clip((.45-q)*20,0,1),.22)
+    elif kd=='whoosh': q=T(.4);add(o,at,fl(rg.normal(size=len(q)),900,'high')*np.sin(np.pi*q/.4)**2,.10)
     elif kd=='thud': q=T(.25);add(o,at,np.sin(2*np.pi*np.cumsum(60+120*np.exp(-q*40))/S)*np.exp(-q*22),.6)
     elif kd=='ring':
       for z in(0,1.4): q=T(.85);add(o,at+z,(np.sin(2*np.pi*440*q)+np.sin(2*np.pi*480*q))*np.clip(q*60,0,1)*np.clip((.85-q)*60,0,1),.05)

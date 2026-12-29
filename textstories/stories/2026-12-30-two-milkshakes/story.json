@@ -1,0 +1,319 @@
+{
+ "title": "Two Milkshakes",
+ "song": "Since Way Back - Drake ft. PARTYNEXTDOOR",
+ "voice": "af_heart",
+ "speed": 0.95,
+ "tail": 0,
+ "theme": {
+  "me": "#c62f48",
+  "them": "#33456f",
+  "bg1": "#0a1230",
+  "bg2": "#39306a",
+  "screen": "#0d1534",
+  "frame": "#e8d9bd",
+  "glow": "rgba(255,215,170,.3)",
+  "hi": "#ff98a4"
+ },
+ "cast": {
+  "You": {
+   "sk": "#f2c9a8",
+   "ear": "#dfae8a",
+   "hair": "#b4532e",
+   "hi": "#dd7f52",
+   "style": "bob",
+   "top": "#b8263f",
+   "dk": "#861a2c",
+   "fit": "jacket",
+   "in": "#f3e6cb",
+   "freckles": 1,
+   "lashes": 1,
+   "size": 0.98
+  },
+  "Cal": {
+   "sk": "#9a6744",
+   "ear": "#855637",
+   "hair": "#2c1a12",
+   "hi": "#5a3c2a",
+   "style": "swoop",
+   "top": "#3f7a58",
+   "dk": "#2b573d",
+   "fit": "stripes",
+   "hat": "cap",
+   "hatc": "#e6d9bb",
+   "hatc2": "#b8a57c",
+   "beard": 1,
+   "size": 1.02
+  },
+  "Waitress": {
+   "sk": "#d8a07a",
+   "ear": "#c48a64",
+   "hair": "#a3a7bd",
+   "hi": "#d5d8e6",
+   "style": "pony",
+   "top": "#6fb9b6",
+   "dk": "#4a918e",
+   "fit": "overall",
+   "in": "#fbf3e2",
+   "glasses": "#d9364f",
+   "size": 0.95
+  }
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "caption": "Don't drive|past his house.",
+   "say": "Don't drive past his house.",
+   "min": 2.3
+  },
+  {
+   "scene": "town",
+   "caption": "You're home|for one night.",
+   "say": "You're home for one night.",
+   "min": 2.3
+  },
+  {
+   "scene": "twice",
+   "caption": "And you already|drove by twice.",
+   "say": "And you already drove by twice.",
+   "min": 2.8
+  },
+  {
+   "scene": "mail",
+   "caption": "There's a new name|on the mailbox.",
+   "say": "There's a new name on the mailbox.",
+   "min": 2.6
+  },
+  {
+   "scene": "num",
+   "caption": "You still know|his number by heart.",
+   "say": "You still know his number by heart.",
+   "min": 2.8
+  },
+  {
+   "scene": "his",
+   "caption": "You don't know|if it's still his.",
+   "say": "You don't know if it's still his.",
+   "min": 2.8
+  },
+  {
+   "scene": "walk",
+   "caption": "So you|walk instead.",
+   "say": "So you walk instead.",
+   "min": 2.4,
+   "gap": 0.5
+  },
+  {
+   "scene": "gym",
+   "caption": "The movie theater|is a gym now.",
+   "say": "The movie theater is a gym now.",
+   "min": 2.7
+  },
+  {
+   "scene": "gone",
+   "caption": "The record store|is gone.",
+   "say": "The record store is gone.",
+   "min": 2.5
+  },
+  {
+   "scene": "diner",
+   "caption": "But your diner|is still open.",
+   "say": "But your diner is still open.",
+   "min": 2.7
+  },
+  {
+   "scene": "booth",
+   "caption": "Seven years ago,|that was you two.",
+   "say": "Seven years ago, that was you two.",
+   "min": 2.9
+  },
+  {
+   "scene": "napkin",
+   "caption": "The night you left,|he gave you this.",
+   "say": "The night you left, he gave you this.",
+   "min": 4.0
+  },
+  {
+   "scene": "never",
+   "caption": "You said yes.|You never came.",
+   "say": "You said yes. ... You never came.",
+   "min": 3.4
+  },
+  {
+   "scene": "nobody",
+   "caption": "He won't be there.|Nobody waits|seven years.",
+   "say": "He won't be there. Nobody waits seven years.",
+   "min": 4.2
+  },
+  {
+   "scene": "empty",
+   "caption": "And your booth|is empty.",
+   "say": "And your booth is empty.",
+   "min": 3.4,
+   "gap": 1.2
+  },
+  {
+   "scene": "counter",
+   "caption": "So you sit|at the counter.",
+   "say": "So you sit at the counter.",
+   "min": 2.6
+  },
+  {
+   "scene": "shakes",
+   "caption": "The waitress brings|two milkshakes.",
+   "say": "The waitress brings two milkshakes.",
+   "min": 3.0
+  },
+  {
+   "scene": "order",
+   "caption": "You say,|\"i didn't order.\"",
+   "say": "You say, I didn't order.",
+   "min": 2.6
+  },
+  {
+   "scene": "every",
+   "caption": "She says, \"he does.|every year.\"",
+   "say": "She says, he does. Every year.",
+   "min": 3.6,
+   "speed": 0.88
+  },
+  {
+   "scene": "end",
+   "caption": "He never stopped|ordering yours.",
+   "say": "He never stopped ordering yours.",
+   "min": 8.3,
+   "lead": 0.5,
+   "hold": 1,
+   "until": 3.0
+  }
+ ],
+ "sfx": [
+  [
+   "hook",
+   0,
+   "whoosh"
+  ],
+  [
+   "twice",
+   0.1,
+   "whoosh"
+  ],
+  [
+   "twice",
+   1.3,
+   "whoosh"
+  ],
+  [
+   "mail",
+   0,
+   "thud"
+  ],
+  [
+   "num",
+   0.15,
+   "beep",
+   7
+  ],
+  [
+   "walk",
+   0.1,
+   "chime"
+  ],
+  [
+   "gym",
+   0,
+   "whoosh"
+  ],
+  [
+   "gone",
+   0,
+   "whoosh"
+  ],
+  [
+   "diner",
+   0.1,
+   "chime"
+  ],
+  [
+   "napkin",
+   1.75,
+   "pop"
+  ],
+  [
+   "never",
+   0,
+   "thud"
+  ],
+  [
+   "empty",
+   0.1,
+   "thud"
+  ],
+  [
+   "shakes",
+   0.75,
+   "thud"
+  ],
+  [
+   "shakes",
+   1.35,
+   "thud"
+  ],
+  [
+   "every",
+   0,
+   "heartbeat",
+   1.6
+  ],
+  [
+   "every",
+   1.75,
+   "boom"
+  ],
+  [
+   "end",
+   3.2,
+   "riser",
+   1.9
+  ],
+  [
+   "end",
+   5.1,
+   "boom"
+  ],
+  [
+   "end",
+   0.03,
+   "pop"
+  ],
+  [
+   "end",
+   0.36,
+   "pop"
+  ],
+  [
+   "end",
+   0.69,
+   "pop"
+  ],
+  [
+   "end",
+   1.02,
+   "pop"
+  ],
+  [
+   "end",
+   1.35,
+   "pop"
+  ],
+  [
+   "end",
+   1.68,
+   "pop"
+  ],
+  [
+   "end",
+   2.01,
+   "pop"
+  ]
+ ]
+}

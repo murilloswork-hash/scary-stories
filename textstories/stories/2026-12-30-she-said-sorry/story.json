@@ -1,0 +1,303 @@
+{
+ "title": "She Said Sorry",
+ "song": "F***ing Fans - Drake",
+ "voice": "af_heart",
+ "speed": 0.92,
+ "tail": 0,
+ "theme": {
+  "me": "#b8323f",
+  "them": "#5b3c30",
+  "bg1": "#1c0810",
+  "bg2": "#5c1f2e",
+  "screen": "#190b10",
+  "frame": "#b98a4a",
+  "glow": "rgba(255,190,110,.33)",
+  "hi": "#ffd27a"
+ },
+ "cast": {
+  "You": {
+   "sk": "#cc9a70",
+   "ear": "#b9875e",
+   "hair": "#7a4a28",
+   "hi": "#a8733f",
+   "style": "swoop",
+   "top": "#4a5878",
+   "dk": "#333f5a",
+   "fit": "jacket",
+   "beard": 1,
+   "in": "#f0ead8"
+  },
+  "Carla": {
+   "sk": "#edc29c",
+   "ear": "#dcae86",
+   "hair": "#1d1416",
+   "hi": "#4b3338",
+   "style": "bob",
+   "top": "#2e7f6c",
+   "dk": "#1f5b4d",
+   "fit": "overall",
+   "lashes": 1,
+   "studs": "#ffd76a",
+   "size": 0.97,
+   "in": "#f3dfc0"
+  }
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "caption": "You called|her crazy.",
+   "say": "You called her crazy.",
+   "min": 2.3,
+   "lead": 0.15
+  },
+  {
+   "scene": "fly",
+   "caption": "You travel|for work.",
+   "say": "You travel for work.",
+   "min": 2.1
+  },
+  {
+   "scene": "home",
+   "caption": "Your wife|waits at home.",
+   "say": "Your wife waits at home.",
+   "min": 2.8
+  },
+  {
+   "scene": "laugh",
+   "caption": "In March, she heard|someone laugh.",
+   "say": "In March, she heard someone laugh.",
+   "min": 3.0
+  },
+  {
+   "scene": "tv",
+   "caption": "\"It's just|the TV.\"",
+   "say": "It's just the TV.",
+   "min": 2.4,
+   "voice": "am_michael",
+   "speed": 0.95
+  },
+  {
+   "scene": "rec",
+   "caption": "In June, she found|a receipt.",
+   "say": "In June, she found a receipt.",
+   "min": 2.9
+  },
+  {
+   "scene": "mike",
+   "caption": "\"That was Mike.|From work.\"",
+   "say": "That was Mike. From work.",
+   "min": 2.7,
+   "voice": "am_michael",
+   "speed": 0.95
+  },
+  {
+   "scene": "blame",
+   "caption": "So she started|blaming herself.",
+   "say": "So she started blaming herself.",
+   "min": 3.2
+  },
+  {
+   "scene": "nomike",
+   "caption": "There is|no Mike.",
+   "say": "There is no Mike.",
+   "min": 3.3,
+   "lead": 0.5,
+   "speed": 0.85,
+   "hold": 1
+  },
+  {
+   "scene": "over",
+   "caption": "Tonight, you end it|with the other woman.",
+   "say": "Tonight, you end it with the other woman.",
+   "min": 3.6
+  },
+  {
+   "scene": "lift",
+   "caption": "And you're going|to tell her.",
+   "say": "And you're going to tell her.",
+   "min": 3.0
+  },
+  {
+   "scene": "cook",
+   "caption": "But she cooked|your favorite.",
+   "say": "But she cooked your favorite.",
+   "min": 2.8
+  },
+  {
+   "scene": "sorry1",
+   "caption": "\"I owe you|an apology.\"",
+   "say": "I owe you an apology.",
+   "min": 3.5,
+   "voice": "af_bella",
+   "speed": 0.88,
+   "lead": 1.0,
+   "hold": 1
+  },
+  {
+   "scene": "sorry2",
+   "caption": "\"I'm sorry I|didn't trust you.\"",
+   "say": "I'm sorry I didn't trust you.",
+   "min": 3.3,
+   "voice": "af_bella",
+   "speed": 0.85
+  },
+  {
+   "scene": "now",
+   "caption": "This is it.|Tell her.",
+   "say": "This is it. Tell her.",
+   "min": 3.2,
+   "speed": 0.85
+  },
+  {
+   "scene": "okay",
+   "caption": "\"It's okay.\"",
+   "say": "It's okay.",
+   "min": 3.0,
+   "voice": "am_michael",
+   "speed": 0.85,
+   "lead": 0.5,
+   "hold": 1
+  },
+  {
+   "scene": "turn",
+   "caption": "She turns the|tablet around.",
+   "say": "She turns the tablet around.",
+   "min": 2.7
+  },
+  {
+   "scene": "all",
+   "caption": "She read it all|tonight.",
+   "say": "She read it all tonight.",
+   "min": 3.7,
+   "lead": 1.2,
+   "hold": 1,
+   "speed": 0.85
+  },
+  {
+   "scene": "end",
+   "caption": "And you let her|apologize.",
+   "say": "And you let her apologize.",
+   "min": 6.2,
+   "lead": 0.4,
+   "hold": 1,
+   "until": 2.6,
+   "speed": 0.85
+  }
+ ],
+ "sfx": [
+  [
+   "hook",
+   0.05,
+   "pop"
+  ],
+  [
+   "hook",
+   0.75,
+   "pop2"
+  ],
+  [
+   "fly",
+   0,
+   "whoosh"
+  ],
+  [
+   "home",
+   0.95,
+   "buzz"
+  ],
+  [
+   "laugh",
+   0.9,
+   "pop"
+  ],
+  [
+   "tv",
+   0,
+   "thud"
+  ],
+  [
+   "rec",
+   0.05,
+   "whoosh"
+  ],
+  [
+   "mike",
+   0.35,
+   "pop2"
+  ],
+  [
+   "blame",
+   0.1,
+   "pop"
+  ],
+  [
+   "blame",
+   1.9,
+   "pop2"
+  ],
+  [
+   "nomike",
+   0.0,
+   "boom"
+  ],
+  [
+   "nomike",
+   1.5,
+   "pop"
+  ],
+  [
+   "over",
+   0.0,
+   "typing",
+   0.4
+  ],
+  [
+   "over",
+   0.45,
+   "pop2"
+  ],
+  [
+   "over",
+   1.5,
+   "pop2"
+  ],
+  [
+   "lift",
+   0.9,
+   "beep",
+   1
+  ],
+  [
+   "cook",
+   0.1,
+   "thud"
+  ],
+  [
+   "now",
+   1.2,
+   "heartbeat",
+   1.8
+  ],
+  [
+   "turn",
+   0.1,
+   "riser",
+   2.5
+  ],
+  [
+   "all",
+   0,
+   "boom"
+  ],
+  [
+   "end",
+   2.6,
+   "boom"
+  ],
+  [
+   "end",
+   4.1,
+   "boom"
+  ]
+ ]
+}

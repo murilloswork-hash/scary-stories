@@ -1,0 +1,311 @@
+{
+ "title": "One Viewer",
+ "song": "And This Is Just the Intro - Tory Lanez",
+ "bpm": 138,
+ "voice": "af_heart",
+ "speed": 0.95,
+ "tail": 0,
+ "theme": {
+  "me": "#a86210",
+  "them": "#1d5343",
+  "bg1": "#050a09",
+  "bg2": "#133f32",
+  "screen": "#07130f",
+  "frame": "#c99a45",
+  "glow": "rgba(255,185,80,.32)",
+  "hi": "#ffc24d"
+ },
+ "cast": {
+  "You": {
+   "sk": "#d9a06b",
+   "ear": "#c48a56",
+   "hair": "#2b1a12",
+   "hi": "#5a3d2a",
+   "style": "bald",
+   "top": "#1c4a3b",
+   "dk": "#113227",
+   "fit": "jacket",
+   "in": "#15181a",
+   "beard": 1,
+   "chain": 1,
+   "hw": 1.04
+  },
+  "Lena": {
+   "sk": "#f3cfae",
+   "ear": "#e0b890",
+   "hair": "#8f3f1f",
+   "hi": "#c9693a",
+   "style": "pony",
+   "top": "#7fae8e",
+   "dk": "#5a8a6b",
+   "fit": "overall",
+   "in": "#fff1d6",
+   "freckles": 1,
+   "lashes": 1,
+   "size": 0.95
+  },
+  "Brother": {
+   "sk": "#f3cfae",
+   "ear": "#e0b890",
+   "hair": "#8f3f1f",
+   "hi": "#c9693a",
+   "style": "swoop",
+   "top": "#34507a",
+   "dk": "#22385a",
+   "fit": "tee",
+   "freckles": 1,
+   "hw": 1.03
+  }
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "caption": "You got rich|out of spite.",
+   "say": "You got rich out of spite.",
+   "beats": 6
+  },
+  {
+   "scene": "left",
+   "caption": "Lena left you|in a nicer car.",
+   "say": "Lena left you in a nicer car.",
+   "beats": 8
+  },
+  {
+   "scene": "text",
+   "caption": "You texted her,|\"enjoy the car.\"",
+   "say": "You texted her, enjoy the car.",
+   "beats": 8
+  },
+  {
+   "scene": "decide",
+   "caption": "You decided it|was about money.",
+   "say": "You decided it was about money.",
+   "beats": 6
+  },
+  {
+   "scene": "work",
+   "caption": "So you worked|every single night.",
+   "say": "So you worked every single night.",
+   "beats": 6
+  },
+  {
+   "scene": "car",
+   "caption": "You bought|a nicer car.",
+   "say": "You bought a nicer car.",
+   "beats": 6
+  },
+  {
+   "scene": "watch",
+   "caption": "The watch.",
+   "say": "The watch.",
+   "beats": 4
+  },
+  {
+   "scene": "climb",
+   "caption": "The forty-second|floor.",
+   "say": "The forty-second floor.",
+   "beats": 8
+  },
+  {
+   "scene": "post",
+   "caption": "You posted|all of it.",
+   "say": "You posted all of it.",
+   "beats": 6
+  },
+  {
+   "scene": "list",
+   "caption": "And every night, you|checked who watched.",
+   "say": "And every night, you checked who watched.",
+   "beats": 8
+  },
+  {
+   "scene": "never",
+   "caption": "One name was|never there.",
+   "say": "One name was never there.",
+   "beats": 6
+  },
+  {
+   "scene": "tonight",
+   "caption": "Until tonight.",
+   "say": "Until tonight.",
+   "beats": 6,
+   "lead": 0.3
+  },
+  {
+   "scene": "smug",
+   "caption": "So you open her chat|to brag.",
+   "say": "So you open her chat to brag.",
+   "beats": 8
+  },
+  {
+   "scene": "see",
+   "caption": "And you see it.|Still unplayed.",
+   "say": "And you see it. Still unplayed.",
+   "beats": 8
+  },
+  {
+   "scene": "proud",
+   "caption": "You were too proud|to press play.",
+   "say": "You were too proud to press play.",
+   "beats": 8
+  },
+  {
+   "scene": "v1",
+   "caption": "\"hey. that's my|brother outside.\"",
+   "say": "Hey. That's my brother outside.",
+   "beats": 8,
+   "lead": 0.9,
+   "hold": 1,
+   "voice": "af_bella",
+   "speed": 0.86
+  },
+  {
+   "scene": "v2",
+   "caption": "\"it was never|about money.\"",
+   "say": "It was never about money.",
+   "beats": 6,
+   "voice": "af_bella",
+   "speed": 0.86
+  },
+  {
+   "scene": "v3",
+   "caption": "\"i just wanted you|home for dinner.\"",
+   "say": "I just wanted you home for dinner.",
+   "beats": 8,
+   "lead": 0.3,
+   "voice": "af_bella",
+   "speed": 0.86
+  },
+  {
+   "scene": "end",
+   "caption": "You're home|for dinner now.",
+   "say": "You're home for dinner now.",
+   "beats": 16,
+   "lead": 3.6,
+   "hold": 1
+  }
+ ],
+ "sfx": [
+  [
+   "hook",
+   0,
+   "whoosh"
+  ],
+  [
+   "hook",
+   0.1,
+   "chime"
+  ],
+  [
+   "left",
+   0,
+   "rain",
+   3.4
+  ],
+  [
+   "left",
+   1.5,
+   "whoosh"
+  ],
+  [
+   "text",
+   0.1,
+   "pop"
+  ],
+  [
+   "text",
+   1.5,
+   "pop2"
+  ],
+  [
+   "work",
+   0.1,
+   "typing",
+   2.2
+  ],
+  [
+   "car",
+   0,
+   "whoosh"
+  ],
+  [
+   "car",
+   0.15,
+   "chime"
+  ],
+  [
+   "watch",
+   0,
+   "thud"
+  ],
+  [
+   "climb",
+   0,
+   "riser",
+   3.2
+  ],
+  [
+   "post",
+   0.05,
+   "pop"
+  ],
+  [
+   "post",
+   0.9,
+   "pop2"
+  ],
+  [
+   "post",
+   1.75,
+   "pop"
+  ],
+  [
+   "list",
+   0.05,
+   "whoosh"
+  ],
+  [
+   "never",
+   0.15,
+   "typing",
+   0.7
+  ],
+  [
+   "never",
+   1.1,
+   "thud"
+  ],
+  [
+   "tonight",
+   0,
+   "boom"
+  ],
+  [
+   "smug",
+   0.4,
+   "typing",
+   1.6
+  ],
+  [
+   "see",
+   0,
+   "heartbeat",
+   3.2
+  ],
+  [
+   "v1",
+   0.35,
+   "pop2"
+  ],
+  [
+   "end",
+   0,
+   "thud"
+  ],
+  [
+   "end",
+   3.0,
+   "boom"
+  ]
+ ]
+}

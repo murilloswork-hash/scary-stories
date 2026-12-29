@@ -158,6 +158,19 @@ Every day at about 7:30 pm Pacific, a fourth task makes one more TikTok-only sto
 
 Added 2026-12-28 because the user wants more on TikTok. They start at about 5:15 am and 2 pm Pacific and each makes one more TikTok-only story. Follow the Evening TikTok run exactly. Mark the row in `shorts.md` "TikTok only (morning)" or "TikTok only (afternoon)". They never upload to YouTube.
 
+## Make every video better than the last (user's instruction, 2026-12-28)
+
+Every run that makes a video must try to make it better than the previous one, not just as good. That applies to every Daily Short, TikTok-only and Episode run.
+1. **Before choosing a concept:** read `IMPROVEMENTS.md`. Then pull the YouTube and TikTok numbers for the last few posts with Windsor `get_data`: YouTube account `210251`, fields `video_title, published_at, video_view_count, video_like_count`, `date_preset` "last_7dT". Note what did best and why it might have.
+2. **Pick at least 2 concrete improvements** for this video from the open items in `IMPROVEMENTS.md` and from the numbers. Examples: a stronger first second, a new kind of shot, better sound, tighter pacing, or a fix for a defect the last review found. Build them into the video.
+3. **Never repeat a defect already listed** in `IMPROVEMENTS.md`. Before the independent review, check the video against that list yourself.
+4. **After posting:** add a dated entry to `IMPROVEMENTS.md` covering:
+   - what you improved this time
+   - every defect the reviewer found
+   - what to try next time
+   Move an item to "Solved" once a video has done it well. Commit it with the run's other changes.
+5. Mention the improvements in one line of the message to the user.
+
 ## Rules for every run that makes a new story
 
 Runs can overlap, and five stories a day makes repeats easy, so:
@@ -167,6 +180,8 @@ Runs can overlap, and five stories a day makes repeats easy, so:
 4. **Retry once.** If a TikTok-only video still has a blocking defect after its review rounds, and less than 2 hours have passed, make one simpler new story (one set, two characters, few props) and put it through every check. If that fails too, post nothing and tell the user why. Never lower a check to get a video out.
 
 ## What we've learned (update this when the numbers change)
+
+- 2026-12-28: the first Roblox-style Short (Kai & Benji Part 1) had 1,137 views and 16 likes about 5 hours after posting. That is the best of any video so far, and its like rate (~1.4%) is about 3x the older Shorts.
 
 - 2026-12-26: Shorts views kept rising (96, 112, 197, 799) while full episodes stayed at 0–7 views. The user moved to one episode a week plus daily Shorts on YouTube and TikTok. Shorts can't carry a clickable link in the description; the user can set each Short's "Related video" to its episode in YouTube Studio.
 - 2026-12-24 TikTok (The Night Lift, 47 s): viewers watched ~9 s on average, 5% to the end. Front-load tension and keep cutting every 3–5 s.

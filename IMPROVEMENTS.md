@@ -13,6 +13,9 @@ Every run reads this before making a video and adds an entry after posting (see 
 - Story holes, such as where the loved one was during the scare. One line fixes it, and the line must be shown on screen.
 - Wording that echoes a past title (e.g. "wave back" after "Don't Wave Back").
 - A raised arm hidden behind the head when a swimmer waves. Check gestures in a test frame.
+- Characters holding hands or touching: join the inner arms (use `armTo` in Never Finish the Song), keep bodies about 0.4 units apart, and check a burst of frames. An arm made narrower than normal needs its shoulder moved in, or it looks detached.
+- A rule whose consequence the story then breaks (e.g. "that's how it finds you" when it already found them). Test every plot beat against the rule.
+- "Next morning, the relative is wrong" ending: used in Lifeguard, Don't Answer Twice and Never Finish the Song. Don't use it in the next few videos.
 
 ## Open ideas to try
 - Keep the hook moving: start pushing in from frame 1, add a sting, and show the threat's face clearly.
@@ -22,6 +25,12 @@ Every run reads this before making a video and adds an entry after posting (see 
 - Change the colour scheme from video to video (warm, green or red) so the channel doesn't look like a template.
 
 ## Log
+- 2026-12-28 Never Finish the Song (TikTok only, night, 72 s):
+  - **New this time:** a tune the viewer can finish themselves, shown as a note counter on screen; a hook that moves from frame 1 and starts on the scary grin; a character in nearly every middle shot; a head turning 180 degrees; a green then warm yellow colour scheme; four new sets (bedroom, air duct, street, kitchen); a comment prompt on the end card ("DID YOU HUM IT?").
+  - **Engine:** `|` in a caption forces a new caption group, so sentences don't run together.
+  - **Reviewer found:** the rule's consequence contradicted the plot; Milo floated when carried; arms clipped or looked detached; four seconds with no faces after the big scare; the end card "?" sat under TikTok's buttons. All of them were fixed before posting.
+  - **Next time:** put something wrong in the calm scene after the big scare (the breakfast is still the slowest part); a different kind of ending; compare watch time with Don't Answer Twice (22 s average, the best so far) to see whether the sound hook helps.
+  - **Build note:** for a small fix, render only the changed frames with `render.py seg` and splice them into p1/p2 instead of rendering everything again.
 - 2026-12-28 If the Lifeguard Isn't Blinking (TikTok only, 70 s):
   - **New this time:** the pool, porch and bedroom sets; a counter overlay synced to the narration; a blink stopwatch payoff; the copy's wet hair and a drip effect; new `calm`, `stare`, `smile`, `shut` and `shutflat` faces and a `bare` avatar kind in the engine.
   - **Reviewer found:** the porch Theo used a different model; the timer was labelled backwards; the blink was a face swap; the counter lagged the narration; dark or overexposed shots; faces cut off or hidden; a story hole about where Theo was; a "wave back" echo. All of them were fixed before posting.

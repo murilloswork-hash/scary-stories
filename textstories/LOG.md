@@ -10,6 +10,7 @@
 - 2026-12-29: A little longer so the plot adds up. Said the videos are getting better. Keep improving. No mistakes.
 - 2026-12-29: Liked "Forty Minutes" and its script. Asked for a version where Dee has another guy and that's why she won't come over. Betrayal twists are welcome.
 - 2026-12-29: Every video needs the voiceover. Send the version with the voice, not captions only.
+- 2026-12-29: Post captions sounded AI generated. Write them like a real person texting (rules in PROCEDURE.md, step 10).
 - 2026-12-29: Asked for a calm, sympathetic girl's voice.
 - 2026-12-29: Wants daily videos, improved every single time. First asked for three a day, then said to go with the recommended number, then decided on two a day.
 - 2026-12-29: The user gives the songs (see SONGS.md). Every video is based on the song. No mistakes, and improve every video.

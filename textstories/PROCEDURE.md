@@ -37,7 +37,7 @@ Each run makes one new cartoon text-message story for the user's new TikTok acco
 9. **Log.** Add the story and this video's improvement to `LOG.md`. Commit only `textstories/` files (never video, audio or model files) and push to main. If the push is rejected because another run pushed, `git pull --rebase origin main` and push again.
 10. **Send.** SendUserFile the finished mp4 with the voiceover (the user wants the voice on every video; send captions only just when asked), then one short plain message:
     - title
-    - caption to paste, with 3 to 5 hashtags
+    - caption to paste. It must sound like a real person typed it on their phone (the user said the old ones sounded AI generated): lowercase, short, under about 10 words, a bit blunt or funny, like a comment to a friend. No "who caught the clue" or "tag someone" lines, no neat two-part sentences, no slogans, no em dashes, at most one emoji and usually none. 2 or 3 hashtags at most. Good: "nah the dog knew the whole time", "i would've ate that plate in the car". Same rules for the comment to pin.
     - the song it was written for, what the song is about in one line, and one backup song, and the second where the big moment lands. The song goes in through TikTok's Add sound: about 20% volume, so the voice stays clear. Never put a copyrighted song in the file, and never quote lyrics.
     - "New today:" the improvement, in one line
     If something can't be fixed, send no video and say plainly what failed.

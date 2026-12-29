@@ -1,4 +1,4 @@
-# Text-story videos: one a day
+# Text-story videos: two a day
 
 Each run makes one new cartoon text-message story for the user's new TikTok account. This is separate from the horror channel: never scary, never mix the two.
 
@@ -21,7 +21,7 @@ Each run makes one new cartoon text-message story for the user's new TikTok acco
      6. Read it aloud: cut every line that could go without losing the story.
    - Rotate relationships (mom, dad, best friend, sibling, ex, crush, coworker, grandparent, old teacher, group chat) and moods (funny, sweet, petty, bittersweet, proud). Never the same mood or relationship as the video before.
    - **Song first, script second** (the user asked for scripts that match the songs more). Do this before writing anything:
-     1. Pick one real, popular song by Drake, PARTYNEXTDOOR, Bryson Tiller, SZA, Brent Faiyaz, A Boogie or similar. Don't reuse a song from the last 21 stories.
+     1. Take the next song from `SONGS.md` and follow the rules and notes there. The user picks the songs.
      2. Web search its meaning (who is speaking, what the problem is, how it ends) and its BPM. If sources give half or double the tempo, use the 65 to 100 version.
      3. Write one sentence: "This song is about ___, so the story is ___." Same situation, same side of the argument, same feeling. If the story would fit any other sad song just as well, it isn't close enough.
      4. Put `bpm` in story.json and give every line `beats` instead of `min`, so every cut lands on the beat. Use 2, 4, 6 or 8. Start a new part of the story every 8 or 16 beats.

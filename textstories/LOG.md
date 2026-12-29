@@ -11,7 +11,8 @@
 - 2026-12-29: Liked "Forty Minutes" and its script. Asked for a version where Dee has another guy and that's why she won't come over. Betrayal twists are welcome.
 - 2026-12-29: Every video needs the voiceover. Send the version with the voice, not captions only.
 - 2026-12-29: Asked for a calm, sympathetic girl's voice.
-- 2026-12-29: Wants daily videos, improved every single time. First asked for three a day, then said to go with the recommended number, which is one a day.
+- 2026-12-29: Wants daily videos, improved every single time. First asked for three a day, then said to go with the recommended number, then decided on two a day.
+- 2026-12-29: The user gives the songs (see SONGS.md). Every video is based on the song. No mistakes, and improve every video.
 - 2026-12-29: Asked for videos to go to TikTok drafts. Tested with vidIQ: it only posts straight to the profile, not to drafts, so send the video in chat.
 - 2026-12-29: The account is "unsent.stories" (TikTok username unsent.stories5, connected in vidIQ). The name shows in a small tag at the top of every video.
 

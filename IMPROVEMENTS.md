@@ -16,6 +16,12 @@ Every run reads this before making a video and adds an entry after posting (see 
 - Characters holding hands or touching: join the inner arms (use `armTo` in Never Finish the Song), keep bodies about 0.4 units apart, and check a burst of frames. An arm made narrower than normal needs its shoulder moved in, or it looks detached.
 - A rule whose consequence the story then breaks (e.g. "that's how it finds you" when it already found them). Test every plot beat against the rule.
 - "Next morning, the relative is wrong" ending: used in Lifeguard, Don't Answer Twice and Never Finish the Song. Don't use it in the next few videos.
+- A hand drawn as one block over a mouth looks like a long nose. Use `palm` + `cover` (four fingers) from Cover the Last One.
+- An overlay hand or thumb whose lower end is visible looks like a severed finger. Run it off the edge of the frame.
+- Round hair puffs on both sides of a head look like a famous mouse. Use braids instead.
+- A prop that changes in the story (e.g. a "?" photo that has been uncovered) must look changed in every later shot.
+- Two characters side by side at fov 44-50 get cut off. Use fov 58-62 from about 8 units, one of them 1 unit further back.
+- Covering a mouth to stay silent (Never Finish the Song, Cover the Last One, queued It Knows Your Name) and "it's you, the viewer" endings (Never Finish the Song, Cover the Last One): don't use either in the next few videos.
 
 ## Open ideas to try
 - Keep the hook moving: start pushing in from frame 1, add a sting, and show the threat's face clearly.
@@ -25,6 +31,12 @@ Every run reads this before making a video and adds an entry after posting (see 
 - Change the colour scheme from video to video (warm, green or red) so the channel doesn't look like a template.
 
 ## Log
+- 2026-12-29 Cover the Last One (TikTok only, morning, 71 s):
+  - **Numbers before this one:** average watch time was best for Never Finish the Song (15.9 s) and Don't Answer Twice (18.5 s); both have a count the viewer follows. So this one has a checklist (RED LIGHTS / CROWN / SCREAM) that ticks off as the picture comes true.
+  - **New this time:** real rendered photos used inside the story (`snap`, `strip`, `photo`); a clue visible from 21 s that only makes sense at 44 s (the arm); the threat stays on screen for the whole first line and lurks in the calm shots; something wrong in the calm scene after the scare (every arcade screen smiles); a different kind of ending; neon pink and blue, then red.
+  - **Reviewer found:** a floating thumb in the hook; braid clipping through a sleeve; a bored face at a tense moment; hands down with no scream shown; a caption over the "6" card; Dex grinning after the attack; a 4 s still end card. All fixed before posting. Left as minor: 23.5-27 s and 43-48 s are the slowest parts; "SMILE" touches the monster's chin.
+  - **Next time:** no more than 4 s on one photo or overlay; show hands moving, not switching between frames; see whether the checklist lifts watch time above 18.5 s.
+  - **Build note:** adding effects can push the true peak over the limit after AAC. `alimiter=limit=0.6,loudnorm=I=-15:TP=-4` on raw.wav fixed it. Run `sound.py` once before starting a full render, so a sound error shows up straight away.
 - 2026-12-28 Never Finish the Song (TikTok only, night, 72 s):
   - **New this time:** a tune the viewer can finish themselves, shown as a note counter on screen; a hook that moves from frame 1 and starts on the scary grin; a character in nearly every middle shot; a head turning 180 degrees; a green then warm yellow colour scheme; four new sets (bedroom, air duct, street, kitchen); a comment prompt on the end card ("DID YOU HUM IT?").
   - **Engine:** `|` in a caption forces a new caption group, so sentences don't run together.

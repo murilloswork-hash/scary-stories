@@ -132,5 +132,7 @@ function cap(t){const l=L.find(l=>t>=l[0]&&t<l[1]);if(!l)return;const ph=l[2].sp
 window.draw=t=>{x.setTransform(1,0,0,1,0,0);x.globalAlpha=1;const l=L.find(l=>t<l[1]);
  if(!l){x.fillStyle='#000';x.fillRect(0,0,1080,1920);return}
  const t0=l[0],u=(t-t0)/(l[1]-t0);{const e=t-t0,z=1+.07*(1-ez(e/.22))+(window.BPM?.007*Math.exp(-((t*BPM/60)%1)*5):0),sh=(window.SHAKE&&SHAKE[l[3]]!=null&&e>=SHAKE[l[3]]&&e<SHAKE[l[3]]+.5)?Math.sin(e*95)*9:0;x.save();x.translate(540+sh,840);x.scale(z,z);x.translate(-540,-840);SC[l[3]](t,u,t0);x.restore()}
- const g=x.createRadialGradient(540,860,420,540,900,1250);g.addColorStop(0,'rgba(0,0,0,0)');g.addColorStop(1,window.VIG||'rgba(3,4,18,.6)');x.fillStyle=g;x.fillRect(0,0,1080,1920);cap(t)};
+ const g=x.createRadialGradient(540,860,420,540,900,1250);g.addColorStop(0,'rgba(0,0,0,0)');g.addColorStop(1,window.VIG||'rgba(3,4,18,.6)');x.fillStyle=g;x.fillRect(0,0,1080,1920);cap(t);
+ // account name
+ x.font='800 34px Inter';const nw=x.measureText('unsent.stories').width+52;x.save();x.globalAlpha=.92;rr(540-nw/2,158,nw,60,30,'#ffcf5c',INK,6);txt('unsent.stories',540,190,34,'#1a1430','center',800);x.restore()};
 window.capWidths=()=>L.flatMap(l=>l[2].split('|').map(p=>{x.font='800 72px Montserrat';return[p,Math.round(x.measureText(p).width+76)]}));

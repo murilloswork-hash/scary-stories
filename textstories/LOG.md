@@ -12,7 +12,7 @@
 - 2026-12-29: Every video needs the voiceover. Send the version with the voice, not captions only.
 - 2026-12-29: Asked for a calm, sympathetic girl's voice.
 - 2026-12-29: Wants three every day, improved every single time.
-- The new account's name isn't chosen yet. Don't put a name on the videos until it is.
+- 2026-12-29: The account is "unsent.stories" (TikTok username unsent.stories5, connected in vidIQ). The name shows in a small tag at the top of every video.
 
 ## Stories
 | Date | Title | Who | Mood | Turn |
@@ -33,6 +33,7 @@
 | 2026-12-29 | Hidden clue early on ("J" texts her phone at 0:04) that pays off later, lines that come back with a new meaning, sad face with a tear, scene through a window | Gives people a reason to rewatch and comment |
 
 ## Ideas not done yet
+- Test a different opening line for the same story
 - Mouth moves when a character talks
 - Hands that gesture instead of always holding the phone
 - Slide and zoom transitions between scenes

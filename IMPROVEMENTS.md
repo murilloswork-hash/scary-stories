@@ -21,16 +21,25 @@ Every run reads this before making a video and adds an entry after posting (see 
 - Round hair puffs on both sides of a head look like a famous mouse. Use braids instead.
 - A prop that changes in the story (e.g. a "?" photo that has been uncovered) must look changed in every later shot.
 - Two characters side by side at fov 44-50 get cut off. Use fov 58-62 from about 8 units, one of them 1 unit further back.
+- A recurring character lit red or by a streetlight looks like a different person (The Stop That Isn't There). Keep a neutral key light on faces.
 - Covering a mouth to stay silent (Never Finish the Song, Cover the Last One, queued It Knows Your Name) and "it's you, the viewer" endings (Never Finish the Song, Cover the Last One): don't use either in the next few videos.
 
 ## Open ideas to try
-- Keep the hook moving: start pushing in from frame 1, add a sting, and show the threat's face clearly.
 - Put a character in more of the shots in the middle of the video. Four empty-set shots in a row felt slow (Lifeguard, 31–35 s).
 - Add a bit more animation: walking cycles, the head turning slowly toward the camera, hands reaching.
 - Test whether a part 2 or series hook at the end ("Comment for PART 2") gets more comments than "FOLLOW FOR MORE".
 - Change the colour scheme from video to video (warm, green or red) so the channel doesn't look like a template.
 
+## Solved
+- Keep the hook moving from frame 1 with the threat's face clearly visible (done in Never Finish the Song, Cover the Last One and The Stop That Isn't There).
+
 ## Log
+- 2026-12-29 The Stop That Isn't There (TikTok only, evening, 74 s):
+  - **Numbers before this one:** average watch time was best for Cover the Last One (20.6 s), then Don't Answer Twice (18.4 s). Both have something the viewer tracks, so this one has a route tracker (12 stops, a red "FINN" stop that appears) and a clue the viewer can check in every shot (breath clouds).
+  - **New this time:** a whole bus inside and out (school-bus nose, folding doors, glowing two-line LED stop sign); breath clouds as the clue (everyone's breath fogs except the copy's); a hook that starts wide through the door and rushes into the grin; falling snow; a clue planted before the payoff (the copy is faintly visible in the dark back seat at 51 s, before the reveal at 65 s); a different ending (the threat follows them home and the real relative is fine); cold blue and amber colours.
+  - **Reviewer found:** the fake Mom's skin looked darker under red light (it read as a colour swap); the back-window copy was washed red and didn't read as Mom; the real Mom's hair looked darker than the copy's under the streetlight; a black frame where the camera sat inside Finn; a highlight ellipse drawn across her mouth; small captions on long chunks; close-ups that cut off the top of the head; "waving" echoed "Don't Wave Back"; a hole about how it got on the bus. All fixed before posting (one Mom model with a neutral key light in every shot, the "I never checked the back seat" line). Left as minor: 9-13 s is the softest stretch; the idea (a copy given away by a missing body signal) is close to Lifeguard.
+  - **Next time:** light a recurring character the same way in every shot; never colour a face with red light, use a red rim and keep a neutral key on the face. A camera near characters who move between shots can end up inside them, so check a frame at the start of every shot. Find a new kind of clue (not a missing body signal). Cut setup lines harder in the first 15 s.
+  - **Build note:** for small fixes, render only the changed frame ranges with `render.py seg A B sX.mp4` and splice them in with one ffmpeg `trim`/`concat` pass over p1+p2. Run the long ffmpeg pass with nohup: a tool call is cut off after 2 minutes and leaves a truncated file. `sleep` in the shell may not wait; `python3 -c "import time;time.sleep(100)"` does.
 - 2026-12-29 Cover the Last One (TikTok only, morning, 71 s):
   - **Numbers before this one:** average watch time was best for Never Finish the Song (15.9 s) and Don't Answer Twice (18.5 s); both have a count the viewer follows. So this one has a checklist (RED LIGHTS / CROWN / SCREAM) that ticks off as the picture comes true.
   - **New this time:** real rendered photos used inside the story (`snap`, `strip`, `photo`); a clue visible from 21 s that only makes sense at 44 s (the arm); the threat stays on screen for the whole first line and lurks in the calm shots; something wrong in the calm scene after the scare (every arcade screen smiles); a different kind of ending; neon pink and blue, then red.

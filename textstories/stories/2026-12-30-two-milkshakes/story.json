@@ -63,62 +63,71 @@
    "scene": "hook",
    "caption": "Don't drive|past his house.",
    "say": "Don't drive past his house.",
-   "min": 2.3
+   "min": 2.0,
+   "gap": 0.12
   },
   {
    "scene": "town",
    "caption": "You're home|for one night.",
    "say": "You're home for one night.",
-   "min": 2.3
+   "min": 1.9,
+   "gap": 0.12
   },
   {
    "scene": "twice",
    "caption": "And you already|drove by twice.",
    "say": "And you already drove by twice.",
-   "min": 2.8
+   "min": 2.4,
+   "gap": 0.12
   },
   {
    "scene": "mail",
    "caption": "There's a new name|on the mailbox.",
    "say": "There's a new name on the mailbox.",
-   "min": 2.6
+   "min": 2.3,
+   "gap": 0.12
   },
   {
    "scene": "num",
    "caption": "You still know|his number by heart.",
    "say": "You still know his number by heart.",
-   "min": 2.8
+   "min": 2.3,
+   "gap": 0.12
   },
   {
    "scene": "his",
    "caption": "You don't know|if it's still his.",
    "say": "You don't know if it's still his.",
-   "min": 2.8
+   "min": 2.3,
+   "gap": 0.12
   },
   {
    "scene": "walk",
    "caption": "So you|walk instead.",
    "say": "So you walk instead.",
-   "min": 2.4,
-   "gap": 0.5
+   "min": 2.0,
+   "gap": 0.12
   },
   {
    "scene": "gym",
    "caption": "The movie theater|is a gym now.",
    "say": "The movie theater is a gym now.",
-   "min": 2.7
+   "min": 2.4,
+   "gap": 0.12
   },
   {
    "scene": "gone",
    "caption": "The record store|is gone.",
    "say": "The record store is gone.",
-   "min": 2.5
+   "min": 2.2,
+   "gap": 0.12
   },
   {
    "scene": "diner",
    "caption": "But your diner|is still open.",
    "say": "But your diner is still open.",
-   "min": 2.7
+   "min": 2.5,
+   "gap": 0.12
   },
   {
    "scene": "booth",
@@ -142,13 +151,14 @@
    "scene": "nobody",
    "caption": "He won't be there.|Nobody waits|seven years.",
    "say": "He won't be there. Nobody waits seven years.",
-   "min": 4.2
+   "min": 3.7,
+   "gap": 0.12
   },
   {
    "scene": "empty",
    "caption": "And your booth|is empty.",
    "say": "And your booth is empty.",
-   "min": 3.4,
+   "min": 3.3,
    "gap": 1.2
   },
   {
@@ -199,7 +209,7 @@
   ],
   [
    "twice",
-   1.3,
+   1.1,
    "whoosh"
   ],
   [

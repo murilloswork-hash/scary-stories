@@ -119,7 +119,7 @@ def main():
   run(f'cd {b} && rm -f d_*.jpg && ffmpeg -v error -y -i {out} -vf fps=1,scale=216:-2 d_%03d.jpg && montage d_*.jpg -tile 12x -geometry +3+3 seconds.jpg')
   dur=float(subprocess.check_output(f'ffprobe -v error -show_entries format=duration -of csv=p=0 {out}',shell=True));bad=[]
   if abs(dur-F/FPS)>.3: bad.append('length is off')
-  if not 15<=dur<=75: bad.append(f'length {dur:.0f}s is outside 15-75s')
+  if not 59<=dur<=60.05: bad.append(f'length {dur:.1f}s: it has to be 59 to 60 seconds (TikTok plays 60 seconds of a song)')
   log=subprocess.run(f'ffmpeg -i {out} -vf blackdetect=d=0.7:pix_th=0.03 -af silencedetect=n=-45dB:d=4,volumedetect -f null -',shell=True,capture_output=True,text=True).stderr
   if 'black_start' in log: bad.append('long black section')
   if 'silence_start' in log: bad.append('over 4s of silence')

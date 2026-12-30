@@ -109,8 +109,8 @@
    "scene": "drafts",
    "caption": "Too long.|Too short.|Too late.",
    "say": "Too long. Too short. Too late.",
-   "beats": 8,
-   "speed": 0.8
+   "beats": 6,
+   "speed": 0.88
   },
   {
    "scene": "months",
@@ -122,7 +122,7 @@
    "scene": "post",
    "caption": "Then tonight,|she posts this.",
    "say": "Then tonight, she posts this.",
-   "beats": 8
+   "beats": 6
   },
   {
    "scene": "mid",
@@ -164,7 +164,7 @@
    "scene": "one",
    "caption": "\"i just needed|one word.\"",
    "say": "I just needed one word.",
-   "beats": 6
+   "beats": 4
   },
   {
    "scene": "send",
@@ -256,7 +256,7 @@
    "drafts",
    0.1,
    "typing",
-   3.6
+   2.7
   ],
   [
    "months",

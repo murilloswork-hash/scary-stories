@@ -12,7 +12,7 @@ If nothing is "next up", choose a popular R&B or melodic rap song that isn't in 
 | - | Over My Dead Body, Drake | done (2026-12-29) | They Said You Changed |
 | 2 | Redemption, Drake (Views, 2016) | done (2026-12-29) | One Word. 120 BPM |
 | 3 | Fucking Fans, Drake (Certified Lover Boy, 2021) | done (2026-12-29) | She Said Sorry. BPM sources disagree, not beat-matched |
-| 4 | And This Is Just the Intro, Tory Lanez | done (2026-12-29) | One Viewer. 69 BPM (138) |
+| 4 | And This Is Just the Intro, Tory Lanez | done (2026-12-29) | One Empty Seat (replaced One Viewer: user said it made no sense). 69 BPM (138) |
 | 5 | Since Way Back, Drake ft. PARTYNEXTDOOR | done (2026-12-29) | Two Milkshakes. BPM sources disagree, not beat-matched |
 | 6 | Right My Wrongs, Bryson Tiller | making (2026-12-29, batch the user asked for in chat) | Planned Thu Dec 31, 12:37 PM run |
 | 7 | Exchange, Bryson Tiller | making (2026-12-29, batch the user asked for in chat) | Planned Thu Dec 31, 5:37 PM run |

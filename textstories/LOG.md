@@ -18,6 +18,8 @@
 - 2026-12-29: The user gives the songs (see SONGS.md). Every video is based on the song. No mistakes, and improve every video.
 - 2026-12-29: Asked for videos to go to TikTok drafts. Tested with vidIQ: it only posts straight to the profile, not to drafts, so send the video in chat.
 - 2026-12-29: The account is "unsent.stories" (TikTok username unsent.stories5, connected in vidIQ). The name shows in a small tag at the top of every video.
+- 2026-12-29: "One Viewer" didn't make sense. Read the song's lyrics and base the story on what happens in them.
+- 2026-12-29: Every video has to be 60 seconds long, because a song on TikTok is 60 seconds.
 
 ## Stories
 | Date | Title | Who | Mood | Turn |

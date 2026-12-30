@@ -1,0 +1,205 @@
+{
+"tail": 3.0,
+"lines": [
+[
+"a1",
+"If the elevator says it's full, and it's just you, get out.",
+"If the ELEVATOR | says it's FULL | and it's JUST YOU | GET OUT",
+"af_heart",
+1.02,
+0.3
+],
+[
+"a2",
+"And don't look up.",
+"And DON'T | LOOK UP",
+"af_heart",
+0.95,
+0.5
+],
+[
+"b1",
+"I live on the ninth floor. Every night, I walk my dog, Biscuit.",
+"I live on | the NINTH floor | Every NIGHT | I walk my DOG | BISCUIT",
+"af_heart",
+1.12,
+0.25
+],
+[
+"b2",
+"The screen shows how full it is. Me and Biscuit? Nine percent. Every time.",
+"The SCREEN shows | HOW FULL it is | Me and Biscuit? | NINE percent | EVERY time",
+"af_heart",
+1.12,
+0.35
+],
+[
+"c1",
+"But last night, it said thirty.",
+"But LAST NIGHT | it said THIRTY",
+"af_heart",
+1.0,
+0.4
+],
+[
+"c2",
+"And nobody else was in there.",
+"And NOBODY ELSE | was in there",
+"af_heart",
+1.02,
+0.35
+],
+[
+"c3",
+"Then Biscuit looked up.",
+"Then BISCUIT | LOOKED UP",
+"af_heart",
+0.98,
+0.7
+],
+[
+"d1",
+"I didn't. I just watched the number.",
+"I DIDN'T | I just watched | the NUMBER",
+"af_heart",
+1.03,
+0.3
+],
+[
+"d2",
+"Forty-five.",
+"FORTY-FIVE",
+"af_heart",
+0.95,
+0.35
+],
+[
+"d3",
+"Sixty.",
+"SIXTY",
+"af_heart",
+0.92,
+0.5
+],
+[
+"e1",
+"The doors opened on seven. Mrs. Bell was there with her laundry.",
+"The doors opened | on SEVEN | MRS. BELL | was there with | her LAUNDRY",
+"af_heart",
+1.12,
+0.25
+],
+[
+"e2",
+"She looked at me. Then she looked over my head.",
+"She looked | at ME | Then she looked | OVER MY HEAD",
+"af_heart",
+1.0,
+0.3
+],
+[
+"e3",
+"And she dropped the basket.",
+"And she DROPPED | the BASKET",
+"af_heart",
+1.02,
+0.35
+],
+[
+"e4",
+"The doors closed before she could say a word.",
+"The doors CLOSED | before she could | say a WORD",
+"af_heart",
+1.08,
+0.4
+],
+[
+"f1",
+"Then I saw the shadow on the floor.",
+"Then I saw | the SHADOW | on the FLOOR",
+"af_heart",
+1.0,
+0.3
+],
+[
+"f2",
+"It was climbing in. One arm at a time.",
+"It was | CLIMBING IN | ONE ARM | at a TIME",
+"af_heart",
+0.98,
+0.45
+],
+[
+"g1",
+"Ninety. Ninety-five.",
+"NINETY | NINETY-FIVE",
+"af_heart",
+1.0,
+0.35
+],
+[
+"g2",
+"Elevator full.",
+"ELEVATOR FULL",
+"bf_emma",
+0.9,
+0.45
+],
+[
+"g3",
+"The doors opened on four. I grabbed Biscuit, and I ran.",
+"The doors opened | on FOUR | I GRABBED Biscuit | and I RAN",
+"af_heart",
+1.14,
+0.35
+],
+[
+"h1",
+"Halfway down the hall, I looked back.",
+"HALFWAY | down the hall | I LOOKED BACK",
+"af_heart",
+1.05,
+0.35
+],
+[
+"h2",
+"The elevator was empty. We made it.",
+"The elevator | was EMPTY | We MADE it",
+"af_heart",
+1.0,
+0.45
+],
+[
+"h3",
+"Then I saw the screen. Zero percent.",
+"Then I saw | the SCREEN | ZERO percent",
+"af_heart",
+0.98,
+0.45
+],
+[
+"h4",
+"It wasn't in the elevator anymore. It got out when we did.",
+"It wasn't in | the ELEVATOR | anymore | It GOT OUT | when WE did",
+"af_heart",
+1.03,
+0.45
+],
+[
+"i1",
+"I took the stairs home. I locked the door. I checked the closet, and under the bed.",
+"I took the STAIRS | HOME | I LOCKED the door | I checked | the CLOSET | and UNDER | the BED",
+"af_heart",
+1.1,
+0.4
+],
+[
+"i2",
+"But Biscuit is still looking up.",
+"But BISCUIT | is STILL | LOOKING UP",
+"af_heart",
+0.92,
+0.3
+]
+]
+}

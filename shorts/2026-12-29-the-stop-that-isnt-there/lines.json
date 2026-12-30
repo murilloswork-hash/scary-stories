@@ -1,0 +1,237 @@
+{
+"tail": 2.9,
+"lines": [
+[
+"a1",
+"Never get off at a bus stop that isn't there.",
+"NEVER get off | at a BUS STOP | that ISN'T THERE",
+"af_bella",
+1.0,
+0.4
+],
+[
+"a2",
+"Even if someone you love is waiting at it.",
+"Even if someone you LOVE | is WAITING at it",
+"af_bella",
+1.02,
+0.5
+],
+[
+"b1",
+"Every Thursday, my little brother Finn and I take the late bus home.",
+"Every THURSDAY | my little brother FINN and I | take the LATE BUS home",
+"af_bella",
+1.1,
+0.3
+],
+[
+"b2",
+"Twelve stops. I know every one.",
+"TWELVE stops | I know EVERY one",
+"af_bella",
+1.05,
+0.3
+],
+[
+"b3",
+"The heater was broken. Our breath came out in clouds.",
+"The heater was BROKEN | Our BREATH came out in CLOUDS",
+"af_bella",
+1.06,
+0.45
+],
+[
+"c1",
+"Then the sign at the front changed.",
+"Then the SIGN | at the front CHANGED",
+"af_bella",
+1.02,
+0.7
+],
+[
+"c2",
+"Next stop... Finn?",
+"NEXT STOP... | FINN?",
+"am_puck",
+0.92,
+0.6
+],
+[
+"d1",
+"The bus pulled over in the middle of the woods.",
+"The bus PULLED OVER | in the middle of the WOODS",
+"af_bella",
+1.06,
+0.3
+],
+[
+"d2",
+"No sign. No houses. Just a bench.",
+"No sign. | No houses. | Just a BENCH",
+"af_bella",
+1.0,
+0.45
+],
+[
+"d3",
+"And Mom was sitting on it.",
+"And MOM | was SITTING on it",
+"af_bella",
+0.98,
+0.6
+],
+[
+"e1",
+"Finn! There you are, sweetie. Let's go home.",
+"FINN! | There you are, SWEETIE | Let's go HOME",
+"bf_emma",
+1.04,
+0.4
+],
+[
+"e2",
+"Finn grabbed his backpack. I grabbed Finn.",
+"Finn grabbed his BACKPACK | I grabbed FINN",
+"af_bella",
+1.06,
+0.35
+],
+[
+"e3",
+"Because Mom was smiling. And everyone's breath was fogging.",
+"Because | Mom was | SMILING | And EVERYONE'S breath | was FOGGING",
+"af_bella",
+1.06,
+0.3
+],
+[
+"e4",
+"Except hers.",
+"EXCEPT HERS",
+"af_bella",
+0.92,
+0.7
+],
+[
+"f1",
+"The driver didn't say a word. The doors stayed open.",
+"The DRIVER | didn't say a WORD | The doors STAYED OPEN",
+"af_bella",
+1.08,
+0.3
+],
+[
+"f2",
+"She didn't move. She just kept smiling.",
+"She didn't MOVE | She just kept SMILING",
+"af_bella",
+1.0,
+0.45
+],
+[
+"g1",
+"Finn. Mommy's cold.",
+"FINN. | MOMMY'S COLD",
+"bf_emma",
+0.86,
+0.6
+],
+[
+"g2",
+"Finn pulled. I held on with both hands.",
+"Finn PULLED | I held on | with BOTH HANDS",
+"af_bella",
+1.06,
+0.3
+],
+[
+"g3",
+"Then the doors slammed shut.",
+"Then the doors | SLAMMED SHUT",
+"af_bella",
+1.04,
+0.6
+],
+[
+"g4",
+"When I looked out the window, the bench was empty.",
+"When I looked out the WINDOW | the bench was EMPTY",
+"af_bella",
+1.04,
+0.3
+],
+[
+"g5",
+"I never checked the back seat.",
+"I never CHECKED | the BACK SEAT",
+"af_bella",
+1.0,
+0.6
+],
+[
+"h1",
+"Two stops later, Mom was at our real stop.",
+"Two stops LATER | MOM was at | our REAL stop",
+"af_bella",
+1.08,
+0.2
+],
+[
+"h2",
+"Her breath was fogging.",
+"Her BREATH | was FOGGING",
+"af_bella",
+1.02,
+0.2
+],
+[
+"h3",
+"I've never been so happy to see someone breathe.",
+"I've NEVER been so HAPPY | to see someone BREATHE",
+"af_bella",
+1.04,
+0.4
+],
+[
+"i1",
+"Who's that in the back seat?",
+"Who's that | in the BACK SEAT?",
+"bf_emma",
+1.0,
+0.5
+],
+[
+"i2",
+"In the back window, someone was grinning at Finn.",
+"In the BACK WINDOW | someone was GRINNING | at Finn",
+"af_bella",
+1.06,
+0.35
+],
+[
+"i3",
+"With Mom's face.",
+"With MOM'S FACE",
+"af_bella",
+0.9,
+0.8
+],
+[
+"j1",
+"It didn't get Finn at its stop.",
+"It didn't get Finn | at ITS stop",
+"af_bella",
+1.0,
+0.4
+],
+[
+"j2",
+"So now it knows ours.",
+"So now | it KNOWS OURS",
+"af_bella",
+0.92,
+1.0
+]
+]
+}

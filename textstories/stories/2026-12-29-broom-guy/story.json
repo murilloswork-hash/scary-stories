@@ -1,0 +1,487 @@
+{
+ "title": "Broom Guy",
+ "song": "Location - Khalid",
+ "bpm": 80,
+ "voice": "af_heart",
+ "speed": 0.95,
+ "tail": 0,
+ "theme": {
+  "me": "#3f66e0",
+  "them": "#4b3a66",
+  "bg1": "#120e2b",
+  "bg2": "#51305f",
+  "screen": "#130f26",
+  "frame": "#a98ad6",
+  "glow": "rgba(190,140,255,.33)",
+  "hi": "#c9f75a"
+ },
+ "cast": {
+  "You": {
+   "sk": "#b98558",
+   "ear": "#a47348",
+   "hair": "#15121c",
+   "hi": "#40374f",
+   "style": "curls",
+   "top": "#efe6d2",
+   "dk": "#3f8791",
+   "fit": "stripes",
+   "glasses": "#20202c",
+   "hw": 0.97
+  },
+  "Nia": {
+   "sk": "#7d4f35",
+   "ear": "#6b412a",
+   "hair": "#2c1420",
+   "hi": "#7a3a55",
+   "style": "buns",
+   "top": "#f0705c",
+   "dk": "#b84a3c",
+   "fit": "overall",
+   "in": "#ffe9cf",
+   "lashes": 1,
+   "studs": "#c9f75a",
+   "size": 0.97
+  }
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "caption": "You hate your|upstairs neighbor.",
+   "say": "You hate your upstairs neighbor.",
+   "beats": 4
+  },
+  {
+   "scene": "never",
+   "caption": "Never seen them.|Just the footsteps.",
+   "say": "Never seen them. Just the footsteps.",
+   "beats": 4
+  },
+  {
+   "scene": "nia",
+   "caption": "But every night,|there's Nia.",
+   "say": "But every night, there's Nia.",
+   "beats": 4
+  },
+  {
+   "scene": "met",
+   "caption": "You met in a|comment section.",
+   "say": "You met in a comment section.",
+   "beats": 4
+  },
+  {
+   "scene": "chat",
+   "caption": "Three months of|texting till 2 a.m.",
+   "say": "Three months of texting till two A M.",
+   "beats": 6
+  },
+  {
+   "scene": "bang",
+   "caption": "Some nights,|you lose it.",
+   "say": "Some nights, you lose it.",
+   "beats": 4
+  },
+  {
+   "scene": "quiet",
+   "caption": "Some nights,|she goes quiet.",
+   "say": "Some nights, she goes quiet.",
+   "beats": 4
+  },
+  {
+   "scene": "same",
+   "caption": "Same city. You never|asked to meet.",
+   "say": "Same city. You never asked to meet.",
+   "beats": 4
+  },
+  {
+   "scene": "move",
+   "caption": "Then tonight:|\"i'm moving|tomorrow.\"",
+   "say": "Then tonight. I'm moving tomorrow.",
+   "beats": 4,
+   "speed": 0.95
+  },
+  {
+   "scene": "far",
+   "caption": "Eleven hours away.|For good.",
+   "say": "Eleven hours away. For good.",
+   "beats": 4
+  },
+  {
+   "scene": "almost",
+   "caption": "You almost say,|\"good luck.\"",
+   "say": "You almost say, good luck.",
+   "beats": 4
+  },
+  {
+   "scene": "ask",
+   "caption": "Instead you ask,|\"where are you|right now?\"",
+   "say": "Instead you ask, where are you right now?",
+   "beats": 6
+  },
+  {
+   "scene": "run",
+   "caption": "You don't even|let it load.",
+   "say": "You don't even let it load.",
+   "beats": 4
+  },
+  {
+   "scene": "rain",
+   "caption": "You're already|out in the rain.",
+   "say": "You're already out in the rain.",
+   "beats": 4
+  },
+  {
+   "scene": "pin",
+   "caption": "Then her pin drops.",
+   "say": "Then her pin drops.",
+   "beats": 4
+  },
+  {
+   "scene": "look",
+   "caption": "Right above|your bed.",
+   "say": "Right above your bed.",
+   "beats": 4,
+   "hold": 1,
+   "lead": 1.5
+  },
+  {
+   "scene": "listen",
+   "caption": "You run back up.|You text, \"listen.\"",
+   "say": "You run back up. You text, listen.",
+   "beats": 4
+  },
+  {
+   "scene": "end",
+   "caption": "\"Wait. You're|broom guy?\"",
+   "say": "Wait. You're broom guy?",
+   "beats": 8,
+   "hold": 1,
+   "lead": 1.9,
+   "voice": "af_bella",
+   "until": 0.01
+  }
+ ],
+ "sfx": [
+  [
+   "hook",
+   0.02,
+   "knock"
+  ],
+  [
+   "hook",
+   0.4,
+   "knock"
+  ],
+  [
+   "hook",
+   0.77,
+   "knock"
+  ],
+  [
+   "hook",
+   1.52,
+   "knock"
+  ],
+  [
+   "hook",
+   2.27,
+   "knock"
+  ],
+  [
+   "never",
+   0.1,
+   "thud"
+  ],
+  [
+   "never",
+   0.475,
+   "thud"
+  ],
+  [
+   "never",
+   0.85,
+   "thud"
+  ],
+  [
+   "never",
+   1.225,
+   "thud"
+  ],
+  [
+   "never",
+   1.6,
+   "thud"
+  ],
+  [
+   "never",
+   1.975,
+   "thud"
+  ],
+  [
+   "never",
+   2.35,
+   "thud"
+  ],
+  [
+   "nia",
+   0.1,
+   "chime"
+  ],
+  [
+   "met",
+   0.15,
+   "pop"
+  ],
+  [
+   "met",
+   1.3,
+   "pop2"
+  ],
+  [
+   "chat",
+   0.1,
+   "pop"
+  ],
+  [
+   "chat",
+   1.0,
+   "pop2"
+  ],
+  [
+   "chat",
+   2.2,
+   "pop"
+  ],
+  [
+   "chat",
+   3.0,
+   "pop2"
+  ],
+  [
+   "bang",
+   0.0,
+   "knock"
+  ],
+  [
+   "bang",
+   0.375,
+   "knock"
+  ],
+  [
+   "bang",
+   0.75,
+   "knock"
+  ],
+  [
+   "bang",
+   1.5,
+   "knock"
+  ],
+  [
+   "bang",
+   1.875,
+   "knock"
+  ],
+  [
+   "bang",
+   2.25,
+   "knock"
+  ],
+  [
+   "quiet",
+   0.1,
+   "pop2"
+  ],
+  [
+   "quiet",
+   1.5,
+   "pop"
+  ],
+  [
+   "same",
+   0.4,
+   "pop"
+  ],
+  [
+   "same",
+   0.8,
+   "pop"
+  ],
+  [
+   "same",
+   1.2,
+   "pop"
+  ],
+  [
+   "same",
+   1.6,
+   "pop"
+  ],
+  [
+   "far",
+   0.2,
+   "drag",
+   1.0
+  ],
+  [
+   "far",
+   1.6,
+   "drag",
+   1.1
+  ],
+  [
+   "almost",
+   0.2,
+   "typing",
+   1.3
+  ],
+  [
+   "ask",
+   0.4,
+   "pop"
+  ],
+  [
+   "ask",
+   1.9,
+   "pop2"
+  ],
+  [
+   "ask",
+   2.7,
+   "pop"
+  ],
+  [
+   "ask",
+   3.5,
+   "pop2"
+  ],
+  [
+   "run",
+   0,
+   "whoosh"
+  ],
+  [
+   "rain",
+   0,
+   "rain",
+   3.0
+  ],
+  [
+   "rain",
+   0,
+   "whoosh"
+  ],
+  [
+   "move",
+   1.2,
+   "boom"
+  ],
+  [
+   "move",
+   1.2,
+   "buzz"
+  ],
+  [
+   "move",
+   2.3,
+   "pop2"
+  ],
+  [
+   "pin",
+   0,
+   "rain",
+   3.0
+  ],
+  [
+   "pin",
+   0.3,
+   "heartbeat",
+   1.0
+  ],
+  [
+   "pin",
+   1.5,
+   "boom"
+  ],
+  [
+   "look",
+   0,
+   "rain",
+   1.2
+  ],
+  [
+   "look",
+   0.3,
+   "whoosh"
+  ],
+  [
+   "listen",
+   0,
+   "whoosh"
+  ],
+  [
+   "listen",
+   1.75,
+   "pop"
+  ],
+  [
+   "end",
+   0.375,
+   "knock"
+  ],
+  [
+   "end",
+   0.75,
+   "knock"
+  ],
+  [
+   "end",
+   1.125,
+   "knock"
+  ],
+  [
+   "end",
+   1.85,
+   "pop2"
+  ],
+  [
+   "end",
+   3.75,
+   "thud"
+  ],
+  [
+   "end",
+   4.125,
+   "thud"
+  ],
+  [
+   "end",
+   4.5,
+   "thud"
+  ],
+  [
+   "end",
+   3.75,
+   "knock"
+  ],
+  [
+   "end",
+   4.125,
+   "knock"
+  ],
+  [
+   "end",
+   4.5,
+   "boom"
+  ],
+  [
+   "end",
+   5.2,
+   "chime"
+  ],
+  [
+   "end",
+   4.93,
+   "pop2"
+  ]
+ ]
+}

@@ -48,6 +48,8 @@ def prep(d,b):
         z+=.95
     elif kd=='riser': q=T(dur);add(o,at,fl(rg.normal(size=len(q)),500,'high')*(q/dur)**3*np.clip((dur-q)*40,0,1),.16)
     elif kd=='thud': q=T(.25);add(o,at,np.sin(2*np.pi*np.cumsum(60+120*np.exp(-q*40))/S)*np.exp(-q*22),.6)
+    elif kd=='knock': q=T(.22);add(o,at,(np.sin(2*np.pi*np.cumsum(150+160*np.exp(-q*60))/S)*np.exp(-q*30)+.5*fl(rg.normal(size=len(q)),900,'low')*np.exp(-q*70)),.6)
+    elif kd=='drag': q=T(dur);add(o,at,fl(fl(rg.normal(size=len(q)),110,'high'),520,'low')*(.55+.45*np.sin(2*np.pi*7*q)*np.sin(2*np.pi*1.7*q))*np.clip(q*8,0,1)*np.clip((dur-q)*8,0,1),.5)
     elif kd=='ring':
       for z in(0,1.4): q=T(.85);add(o,at+z,(np.sin(2*np.pi*440*q)+np.sin(2*np.pi*480*q))*np.clip(q*60,0,1)*np.clip((.85-q)*60,0,1),.05)
     elif kd=='rain': q=T(dur);add(o,at,fl(fl(rg.normal(size=len(q)),700,'high'),6000,'low')*np.clip(q*4,0,1)*np.clip((dur-q)*4,0,1),.035)

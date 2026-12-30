@@ -39,7 +39,7 @@ function kid(t,m,P=KID,cx=430){const cy=900+Math.sin(t*2)*5,sh=m=='fear'?Math.si
  x.save();x.translate(cx,cy);x.rotate(m=='laugh'?Math.sin(t*9)*.035:Math.sin(t*1.4)*.015);if(P.hw||P.hh)x.scale(P.hw||1,P.hh||1);
  el(-172,20,34,42,P.ear,INK);el(172,20,34,42,P.ear,INK);
  rr(-172,-170,344,340,150,P.sk,INK,11);
- x.save();x.beginPath();x.roundRect(-166,-164,332,328,146);x.clip();let g=x.createRadialGradient(60,240,20,60,240,330);g.addColorStop(0,P.hands?'rgba(150,215,255,0)':'rgba(150,215,255,.32)');g.addColorStop(1,'rgba(150,215,255,0)');x.fillStyle=g;x.fillRect(-200,-200,400,400);x.restore();
+ x.save();x.beginPath();x.roundRect(-166,-164,332,328,146);x.clip();let g=x.createRadialGradient(60,240,20,60,240,330);g.addColorStop(0,P.hands||P.noglow?'rgba(150,215,255,0)':'rgba(150,215,255,.32)');g.addColorStop(1,'rgba(150,215,255,0)');x.fillStyle=g;x.fillRect(-200,-200,400,400);x.restore();
  if(P.style=='long'){x.beginPath();x.moveTo(-186,30);x.bezierCurveTo(-215,-250,215,-250,186,30);x.bezierCurveTo(170,-60,90,-96,30,-104);x.bezierCurveTo(-30,-60,-150,-60,-186,30);x.closePath();x.fillStyle=P.hair;x.fill();x.strokeStyle=INK;x.lineWidth=10;x.stroke();x.beginPath();x.arc(-60,-120,60,3.5,4.9);x.strokeStyle=P.hi;x.lineWidth=9;x.stroke()}else if(P.style=='fade'){x.beginPath();x.moveTo(-172,-40);x.lineTo(-168,-110);x.quadraticCurveTo(-150,-226,0,-228);x.quadraticCurveTo(150,-226,168,-110);x.lineTo(172,-40);x.lineTo(146,-84);x.lineTo(-146,-84);x.closePath();x.fillStyle=P.hair;x.fill();x.strokeStyle=INK;x.lineWidth=11;x.stroke();for(let i=0;i<4;i++){x.beginPath();x.arc(-84+i*56,-176+(i%3?-10:0),20,3.4,5.8);x.strokeStyle=P.hi;x.lineWidth=7;x.stroke()}}
  else if(P.style=='swoop'){x.beginPath();x.moveTo(-180,-10);x.bezierCurveTo(-200,-190,-110,-262,40,-248);x.bezierCurveTo(170,-240,214,-150,178,-20);x.bezierCurveTo(160,-80,130,-104,96,-108);x.bezierCurveTo(20,-60,-70,-66,-120,-110);x.bezierCurveTo(-150,-90,-164,-60,-180,-10);x.closePath();x.fillStyle=P.hair;x.fill();x.strokeStyle=INK;x.lineWidth=11;x.stroke();x.beginPath();x.moveTo(-90,-196);x.quadraticCurveTo(10,-230,110,-170);x.strokeStyle=P.hi;x.lineWidth=9;x.stroke()}
  else if(P.style=='bob'){x.beginPath();x.moveTo(-190,40);x.bezierCurveTo(-214,-240,214,-240,190,40);x.lineTo(160,-54);x.lineTo(-160,-54);x.closePath();x.fillStyle=P.hair;x.fill();x.strokeStyle=INK;x.lineWidth=10;x.stroke();for(let i=0;i<5;i++){x.beginPath();x.moveTo(-104+i*52,-68);x.lineTo(-98+i*49,-120);x.strokeStyle=P.hi;x.lineWidth=7;x.stroke()}}
@@ -75,6 +75,8 @@ function kid(t,m,P=KID,cx=430){const cy=900+Math.sin(t*2)*5,sh=m=='fear'?Math.si
  else if(!P.seat){rr(cx-600,1330,1200,1300,70,'#4aa39c',INK,12);for(const q of[-1,1])rr(cx+q*400-90,1150,180,900,80,'#3f8f8a',INK,12)}
  // phone + arms
  if(P.hands=='wheel'){x.restore();return}
+ // hands:'free' = arms that reach: L and R are [x,y] hand positions, held() draws what they hold (behind the hands)
+ if(P.hands=='free'){if(P.held)P.held();for(const[q,h]of[[1,P.R],[-1,P.L]]){if(!h)continue;const X=cx+q*150;lim([[X,1140],[(X+h[0])/2+q*70,(1140+h[1])/2+70],h],64,P.top);el(h[0],h[1],32,32,P.sk,INK)}x.restore();return}
  if(P.hands=='none'){lim([[cx-150,1140],[cx-215,1260],[cx-150,1345]],64,P.top);lim([[cx+150,1140],[cx+215,1260],[cx+150,1345]],64,P.top);el(cx-140,1345,32,32,P.sk,INK);el(cx+140,1345,32,32,P.sk,INK);x.restore();return}
  if(P.hands=='mug'){lim([[cx-150,1140],[cx-215,1260],[cx-150,1345]],64,P.top);el(cx-140,1345,32,32,P.sk,INK);lim([[cx+150,1140],[cx+240,1290],[cx+110,1190]],64,P.top);rr(cx+22,1090,110,120,20,'#fff6e0',INK,9);el(cx+112,1190,32,32,P.sk,INK);for(let i=0;i<2;i++){x.beginPath();for(let q=0;q<8;q++)x.lineTo(cx+56+i*42+Math.sin(q*.9+t*3+i)*9,1070-q*11);x.strokeStyle='rgba(255,255,255,.55)';x.lineWidth=8;x.stroke()}x.restore();return}
  x.save();x.shadowColor='#8fd6ff';x.shadowBlur=80;rr(cx-58,1120,116,190,20,'#10142a',INK,8);x.restore();
@@ -103,6 +105,8 @@ function office(t,u){const n=u%1,mix=(a,b)=>{const p=q=>[1,3,5].map(i=>parseInt(
  for(let i=0;i<=Math.floor(u*1.99);i++)rr(50+i*90,1262,80,88,14,'#fff6e0',INK,8)}
 // story colors: "theme" in story.json changes any of these
 const TH=new Proxy({me:'#e07a4f',them:'#4a4270',bg1:'#12162f',bg2:'#3a3563',screen:'#0f1226',frame:'#6a719c',glow:'rgba(120,150,255,.35)',hi:'#ffcf5c'},{get:(d,k)=>(window.THEME&&THEME[k])||d[k]});
+// full-body person standing at X with feet on G. o.up = [left,right] foot lift in px (kid scale)
+function folk(t,m,P,X,G,s,o={}){const up=o.up||[0,0];x.save();x.translate(X,G);x.scale(s,s);x.translate(-540,-1668);[-1,1].forEach((q,i)=>{const X=540+q*66,l=up[i];lim([[X,1420],[X+q*l*.5,1530-l*.4],[X,1632-l]],76,P.legs||'#2b2f4c');rr(X-44+q*8,1618-l,88,44,20,P.shoe||'#f2ead8',INK,9)});kid(t,m,{...P,seat:'x'},540);x.restore()}
 // profile picture that always matches the character
 function avatar(cx,cy,rad,P,bg='#28335f',m='smile'){x.save();x.beginPath();x.arc(cx,cy,rad,0,7);x.fillStyle=bg;x.fill();x.clip();const k=rad/250;x.translate(cx,cy+22*k);x.scale(k,k);x.translate(-540,-900);kid(.6,m,{...P,seat:'x',hands:'none',size:0},540);x.restore()}
 function shell(t,e,name,time,f){let g=x.createLinearGradient(0,0,0,1920);g.addColorStop(0,TH.bg1);g.addColorStop(1,TH.bg2);x.fillStyle=g;x.fillRect(0,0,1080,1920);
@@ -183,5 +187,7 @@ window.draw=t=>{x.setTransform(1,0,0,1,0,0);x.globalAlpha=1;const l=L.find(l=>t<
  const t0=l[0],u=(t-t0)/(l[1]-t0);{const e=t-t0,z=1+.07*(1-ez(e/.22))+(window.BPM?.007*Math.exp(-((t*BPM/60)%1)*5):0),sh=(window.SHAKE&&SHAKE[l[3]]!=null&&e>=SHAKE[l[3]]&&e<SHAKE[l[3]]+.5)?Math.sin(e*95)*9:0;x.save();x.translate(540+sh,840);x.scale(z,z);x.translate(-540,-840);SC[l[3]](t,u,t0);x.restore()}
  const g=x.createRadialGradient(540,860,420,540,900,1250);g.addColorStop(0,'rgba(0,0,0,0)');g.addColorStop(1,window.VIG||'rgba(3,4,18,.6)');x.fillStyle=g;x.fillRect(0,0,1080,1920);cap(t);
  // account name
+ // window.NOTAG={scene:[from,to]} hides it for a moment, so it never slides over a face in a pan
+ const nt=window.NOTAG&&NOTAG[l[3]];if(nt&&t-t0>nt[0]&&t-t0<nt[1])return;
  x.font='800 34px Inter';const nw=x.measureText('unsent.stories').width+52;x.save();x.globalAlpha=.92;rr(540-nw/2,158,nw,60,30,'#ffcf5c',INK,6);txt('unsent.stories',540,190,34,'#1a1430','center',800);x.restore()};
 window.capWidths=()=>L.flatMap(l=>l[2].split('|').map(p=>{x.font='800 72px Montserrat';return[p,Math.round(x.measureText(p).width+76)]}));

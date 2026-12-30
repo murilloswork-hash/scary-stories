@@ -30,6 +30,7 @@
 | 2026-12-29 | Forty Minutes (for "Come and See Me", 85 BPM) | situationship | petty, tired, freeing | You cook and ask them over once; "that's kinda far"; you turn around, and your best friend shows up in five minutes |
 | 2026-12-29 | Forty Minutes, The Other Guy (same song) | girlfriend | betrayal, then loyal friend | You bring her a plate; his car is in your spot and the dog knows him too |
 | 2026-12-29 | One Word (for "Redemption", 120 BPM) | girlfriend | regret, too late | You type an apology every night and delete it; she saw you typing the whole time; your one word lands a minute after her number is gone |
+| 2026-12-29 | Broom Guy (for "Location", Khalid, 80 BPM, my pick) | crush you only text | funny, sweet, hopeful | You bang a broom at your upstairs neighbor while texting Nia; she is moving tomorrow, you ask for her pin, and it lands on yours: she is the neighbor. You text "listen" and knock; she stomps back and says come up |
 
 ## Improvements
 | Date | What changed | Why |
@@ -42,13 +43,16 @@
 | 2026-12-29 | Character maker: 11 hair styles, 7 outfits, hats, glasses, beards and more; new phone colors per video; a check that blocks repeat characters | User asked for different characters and more change |
 | 2026-12-29 | Rules for dramatic endings, and boom, heartbeat and riser sounds | User asked for better, more dramatic endings |
 | 2026-12-29 | Close-up keyboard with thumbs that really type and delete letter by letter, singing mouth, captions that wait for the voice on a twist and clear for a silent last shot; new places: theater, night bus, laundromat, train | Stronger moving first second, and the story is about typing and never sending. Reviewer rated the ending 7, then 8 after a rebuild |
+| 2026-12-29 | The building with its front wall off, so two apartments play out at once; full-body people (`folk`), arms that hold and swing things (`hands:'free'`), knock and drag sounds, `window.NOTAG` to hide the name tag in a pan | Hands were always on a phone, and the twist needed both rooms in one picture. Reviewer rated the ending 7, then 8 after a rebuild; "come up" was added after that and not re-rated |
 
 ## Ideas not done yet
 - Test a different opening line for the same story
 - Use the new `talk` mouth in a real conversation scene
 - Reviewer: both people wear one outfit across months; try a change of clothes in flashbacks
-- Hands that gesture instead of always holding the phone
+- Reviewer: the last 4 seconds of Broom Guy stay on one wide shot; try cutting to a face on the final turn
+- Check that the other person knows enough for their reaction to make sense (Nia's first version didn't)
 - Slide and zoom transitions between scenes
 - New places: bus, school hallway, bedroom, front door, restaurant
 - A stronger moving opening shot in the first second
 - More body types, hair and outfits
+- Building cutaway and the broom are used up now, do not reuse them as a twist

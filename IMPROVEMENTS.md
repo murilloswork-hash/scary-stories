@@ -24,6 +24,10 @@ Every run reads this before making a video and adds an entry after posting (see 
 - A recurring character lit red or by a streetlight looks like a different person (The Stop That Isn't There). Keep a neutral key light on faces.
 - Covering a mouth to stay silent (Never Finish the Song, Cover the Last One, queued It Knows Your Name) and "it's you, the viewer" endings (Never Finish the Song, Cover the Last One): don't use either in the next few videos.
 
+- A carried pet or child needs a visible forearm underneath, with legs tucked clear of the carrier's feet (see `carry` and `fore` in The Elevator Says It's Full).
+- An on-screen meter or headline (y 236-382) covering the monster's eyes. Aim the camera so the face sits below y 400.
+- Things inside a cupboard showing through its closed doors. Keep them well behind the door plane, and make doors swing outward.
+
 ## Open ideas to try
 - Put a character in more of the shots in the middle of the video. Four empty-set shots in a row felt slow (Lifeguard, 31–35 s).
 - Add a bit more animation: walking cycles, the head turning slowly toward the camera, hands reaching.
@@ -34,6 +38,13 @@ Every run reads this before making a video and adds an entry after posting (see 
 - Keep the hook moving from frame 1 with the threat's face clearly visible (done in Never Finish the Song, Cover the Last One and The Stop That Isn't There).
 
 ## Log
+- 2026-12-29 The Elevator Says It's Full (TikTok only, night, 68 s):
+  - **Numbers before this one:** average watch time was best for Cover the Last One (19.3 s) and Don't Answer Twice (18.4 s); The Stop That Isn't There had 14.6 s in its first hours. So the tracker here carries the twist itself: a load screen climbs 9, 30, 45, 60, 72, 84, 95, FULL, and then reads 0%.
+  - **New this time:** the twist is told by a number; the viewer sees the threat before the character does; a dog whose gaze is the clue; elevator music that slows down and sinks as the load climbs; three new sets (elevator, burgundy corridor, teal bedroom) and a four-armed climber; a neutral key light on faces throughout; a comment prompt on the end card ("DID YOU LOOK UP?").
+  - **Reviewers found (two rounds):** the hook screen showed a different floor from the story; props poking through closed closet doors; Zoe sinking through the floor under the bed; the dog's paws passing through her shoes and nothing holding him up; the creature was a faceless box in the twist shot; a hand not touching the lock; the dog's ear on Zoe's mouth; no reason why she didn't get out on seven; getting out didn't save her. All fixed before posting.
+  - **Left as minor:** 5-12 s is still the most likely place to swipe; 48-53 s is the second; the creature's hands look a little like waving on the corridor ceiling.
+  - **Next time:** keep the threat on screen somewhere in 5-12 s (a shadow, an eye, a wrong detail in the cheerful shot). Don't use "it followed them home" endings (The Stop That Isn't There, this one) or "did you look?" prompts for a few videos.
+  - **Build note:** start long renders with `setsid nohup ... < /dev/null & disown`, and never `sleep` in the same call: a timed-out call kills the render. When a segment render changes a set piece, check the frame on each side of every splice. `ffmpeg ... select='between(n,A,B)',tile` shows them all at once.
 - 2026-12-29 The Stop That Isn't There (TikTok only, evening, 74 s):
   - **Numbers before this one:** average watch time was best for Cover the Last One (20.6 s), then Don't Answer Twice (18.4 s). Both have something the viewer tracks, so this one has a route tracker (12 stops, a red "FINN" stop that appears) and a clue the viewer can check in every shot (breath clouds).
   - **New this time:** a whole bus inside and out (school-bus nose, folding doors, glowing two-line LED stop sign); breath clouds as the clue (everyone's breath fogs except the copy's); a hook that starts wide through the door and rushes into the grin; falling snow; a clue planted before the payoff (the copy is faintly visible in the dark back seat at 51 s, before the reveal at 65 s); a different ending (the threat follows them home and the real relative is fine); cold blue and amber colours.

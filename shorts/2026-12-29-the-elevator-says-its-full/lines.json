@@ -4,7 +4,7 @@
 [
 "a1",
 "If the elevator says it's full, and it's just you, get out.",
-"If the ELEVATOR | says it's FULL | and it's JUST YOU | GET OUT",
+"If the ELEVATOR | says it's FULL | and it's | JUST YOU | GET OUT",
 "af_heart",
 1.02,
 0.3
@@ -19,16 +19,16 @@
 ],
 [
 "b1",
-"I live on the ninth floor. Every night, I walk my dog, Biscuit.",
-"I live on | the NINTH floor | Every NIGHT | I walk my DOG | BISCUIT",
+"Every night, I take my dog, Biscuit, down from the ninth floor.",
+"Every NIGHT | I take my DOG | BISCUIT | down from | the NINTH floor",
 "af_heart",
 1.12,
 0.25
 ],
 [
 "b2",
-"The screen shows how full it is. Me and Biscuit? Nine percent. Every time.",
-"The SCREEN shows | HOW FULL it is | Me and Biscuit? | NINE percent | EVERY time",
+"The screen shows how full it is. Me and Biscuit? Nine percent.",
+"The SCREEN shows | how FULL | it IS | Me and Biscuit? | NINE percent",
 "af_heart",
 1.12,
 0.35
@@ -83,7 +83,7 @@
 ],
 [
 "e1",
-"The doors opened on seven. Mrs. Bell was there with her laundry.",
+"The doors opened on seven. Missus Bell was there with her laundry.",
 "The doors opened | on SEVEN | MRS. BELL | was there with | her LAUNDRY",
 "af_heart",
 1.12,
@@ -107,11 +107,11 @@
 ],
 [
 "e4",
-"The doors closed before she could say a word.",
-"The doors CLOSED | before she could | say a WORD",
+"I should've gotten out right there. But the doors closed.",
+"I SHOULD'VE | gotten OUT | right THERE | But the DOORS | CLOSED",
 "af_heart",
 1.08,
-0.4
+0.85
 ],
 [
 "f1",
@@ -183,6 +183,14 @@
 "It wasn't in | the ELEVATOR | anymore | It GOT OUT | when WE did",
 "af_heart",
 1.03,
+0.45
+],
+[
+"h5",
+"Nobody tells you that part.",
+"NOBODY | tells YOU | THAT part",
+"af_heart",
+1.0,
 0.45
 ],
 [

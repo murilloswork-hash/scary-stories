@@ -1,6 +1,6 @@
 from sfx import *
 a=lambda k:A[k]['t']; e=lambda k:A[k]['t']+A[k]['d']
-HOOK2=a('a1')+1.72;T30=a('c1')+1.05;EYES=e('c3')-.02;T45=a('d2')+.05;T60=a('d3')+.05;DROP=a('e3')+.45;SHUT=a('e4')+1.0;ARM1=a('f2')+.55;ARM2=a('f2')+1.45;T90=a('g1')+.05;T95=a('g1')+.72;FULL=a('g2')-.05;ZERO=a('h3')+1.25;OUT=a('h4')+1.75;REV=e('i2')-.1;FIN=e('i2')+1.15
+HOOK2=a('a1')+1.72;T30=a('c1')+1.05;EYES=e('c3')-.02;T45=a('d2')+.05;T60=a('d3')-.1;DROP=a('e3')+.45;SHUT=e('e4')-.3;ARM1=a('f2')+.55;ARM2=a('f2')+1.45;T90=a('g1')-.12;T95=a('g1')+.72;FULL=a('g2')-.05;ZERO=a('h3')+1.25;OUT=a('h4')+1.75;REV=e('i2')-.1;FIN=e('i2')+1.15
 def ding(x,g=1,f=1318):put(x,tone(f,1.3,3.5)+.4*tone(f*2.01,1.3,6),.3*g);put(x+.28,tone(f*.794,1.5,3),.26*g)
 def tick(x,f=880,g=1):put(x,tone(f,.16,22)+.5*tone(f*1.5,.16,28),.35*g)
 def creak(x,d=.7,g=1):
@@ -42,7 +42,7 @@ for i in range(4):put(T60+.2+i*.09,crack(),.12)
 # seven
 ding(a('e1')+.02,1);slide(a('e1')+.2,.7,.8);put(a('e2')+1.2,riser(.7),.35);put(a('e2')+1.7,tone(98,1.2,3),.45)
 hb(a('e2')+1.2,DROP,.45);put(DROP-.02,hit(),.55);put(DROP+.55,clunk(),1.0);put(DROP+.62,ns(.4,12,150,1500),.7);put(DROP+.1,screech(.8),.4)
-slide(a('e4')+.05,.9,1.0);put(SHUT,clunk(),1.1);put(SHUT,hit(),.6);put(SHUT+.5,ns(.12,30,120,900),.6)
+slide(SHUT-.95,.95,1.0);put(SHUT,clunk(),1.1);put(SHUT,hit(),.6);put(SHUT+.5,ns(.12,30,120,900),.6)
 # climbing in
 creak(a('f1')+.2,1.0,.7);creak(a('f1')+1.1,.8,.6)
 for x in(ARM1,ARM2):put(x,clunk(),1.1);put(x,hit(),.95);rumble(x,.8,.7);put(x+.05,crack(),.3)
@@ -59,9 +59,9 @@ put(a('h1')+.8,ns(.5,5,300,1800,.1),.3);put(a('h2')+1.35,ns(.6,4,500,2600,.15),.
 for x in np.arange(ZERO-.35,ZERO,.06):put(x,ns(.05,60,2000,7000),.25)
 put(ZERO,hit(),1.35);tick(ZERO,440,1.2);put(ZERO+.05,tone(46,1.8,1.6),.7);put(ZERO+.05,screech(.8),.35)
 hb(a('h4')+.6,a('i1')-.05,.45);put(OUT-.5,riser(.5),.35)
-for i in range(4):put(OUT+.05+i*.33,clunk(),.55)
+for i in range(9):put(OUT+.05+i*.33,clunk(),.55)
 for x in np.arange(OUT+.1,a('i1')-.05,.11):put(x,crack(),.16)
-put(OUT,screech(.9),.3)
+put(OUT,screech(.9),.3);put(a('h5')-.05,hit(),1.0)
 # home
 put(a('i1')+.87,clunk(),.9);slide(a('i1')+1.8,.4,.5);put(a('i1')+3.15,ns(.3,8,150,1200),.4)
 creak(a('i2')+.2,.9,.55);put(REV-.7,riser(.7),.6);put(REV,hit(),1.4);put(REV,screech(1.4),.75);creak(REV+.4,1.0,.6)

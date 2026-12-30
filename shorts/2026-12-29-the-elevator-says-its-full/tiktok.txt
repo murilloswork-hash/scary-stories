@@ -1,8 +1,8 @@
 TITLE: The Elevator Says It's Full
 ZOE: If the elevator says it's full, and it's just you, get out.
 ZOE: And don't look up.
-ZOE: I live on the ninth floor. Every night, I walk my dog, Biscuit.
-ZOE: The screen shows how full it is. Me and Biscuit? Nine percent. Every time.
+ZOE: Every night, I take my dog, Biscuit, down from the ninth floor.
+ZOE: The screen shows how full it is. Me and Biscuit? Nine percent.
 ZOE: But last night, it said thirty.
 ZOE: And nobody else was in there.
 ZOE: Then Biscuit looked up.
@@ -12,7 +12,7 @@ ZOE: Sixty.
 ZOE: The doors opened on seven. Mrs. Bell was there with her laundry.
 ZOE: She looked at me. Then she looked over my head.
 ZOE: And she dropped the basket.
-ZOE: The doors closed before she could say a word.
+ZOE: I should've gotten out right there. But the doors closed.
 ZOE: Then I saw the shadow on the floor.
 ZOE: It was climbing in. One arm at a time.
 ZOE: Ninety. Ninety-five.
@@ -22,5 +22,6 @@ ZOE: Halfway down the hall, I looked back.
 ZOE: The elevator was empty. We made it.
 ZOE: Then I saw the screen. Zero percent.
 ZOE: It wasn't in the elevator anymore. It got out when we did.
+ZOE: Nobody tells you that part.
 ZOE: I took the stairs home. I locked the door. I checked the closet, and under the bed.
 ZOE: But Biscuit is still looking up.

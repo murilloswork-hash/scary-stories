@@ -31,6 +31,7 @@
 | 2026-12-29 | Forty Minutes, The Other Guy (same song) | girlfriend | betrayal, then loyal friend | You bring her a plate; his car is in your spot and the dog knows him too |
 | 2026-12-29 | One Word (for "Redemption", 120 BPM) | girlfriend | regret, too late | You type an apology every night and delete it; she saw you typing the whole time; your one word lands a minute after her number is gone |
 | 2026-12-29 | Broom Guy (for "Location", Khalid, 80 BPM, my pick) | crush you only text | funny, sweet, hopeful | You bang a broom at your upstairs neighbor while texting Nia; she is moving tomorrow, you ask for her pin, and it lands on yours: she is the neighbor. You text "listen" and knock; she stomps back and says come up |
+| 2026-12-30 | No Reason (for "Hotline Bling", 135 BPM, my pick) | ex who used to call every night | jealous, then too late | You move to London and stop picking up; she goes travelling and you want to know who takes her pictures. Nobody, it's a timer. Page one of her passport is London, the night you said "busy", and your doorbell clip shows her typing "im outside", deleting it, and sending "no reason" |
 
 ## Improvements
 | Date | What changed | Why |
@@ -44,6 +45,7 @@
 | 2026-12-29 | Rules for dramatic endings, and boom, heartbeat and riser sounds | User asked for better, more dramatic endings |
 | 2026-12-29 | Close-up keyboard with thumbs that really type and delete letter by letter, singing mouth, captions that wait for the voice on a twist and clear for a silent last shot; new places: theater, night bus, laundromat, train | Stronger moving first second, and the story is about typing and never sending. Reviewer rated the ending 7, then 8 after a rebuild |
 | 2026-12-29 | The building with its front wall off, so two apartments play out at once; full-body people (`folk`), arms that hold and swing things (`hands:'free'`), knock and drag sounds, `window.NOTAG` to hide the name tag in a pan | Hands were always on a phone, and the twist needed both rooms in one picture. Reviewer rated the ending 7, then 8 after a rebuild; "come up" was added after that and not re-rated |
+| 2026-12-30 | She wears a different outfit in every place, in full-screen story posts with moving backgrounds (scooter ride, neon street, tram, desert, beach); winter clothes for "you" months later; the ending is one unbroken doorbell-camera shot that pushes in on her face; passport that flips pages | Reviewer had asked for clothes that change over months and an ending that gets close to a face. Reviewer rated the ending 8; after that the typed-and-deleted text, a longer silence and a turn before she walks off were added on their advice, not re-rated. Drawings to reuse (story, bag, thumb, buzzer) are in the No Reason scenes.js |
 
 ## Ideas not done yet
 - Test a different opening line for the same story
@@ -56,3 +58,7 @@
 - A stronger moving opening shot in the first second
 - More body types, hair and outfits
 - Building cutaway and the broom are used up now, do not reuse them as a twist
+- Doorbell-camera reveal, passport stamps, and the "same words, new meaning" last line are used up now
+- Reviewer: we never see "you" react at the end of No Reason; try a last look at their face next time
+- The last few stories all end sad: make one of the next two funny or satisfying, and use family or a friend instead of an ex
+- Check time zones and one-date-per-place whenever a story travels

@@ -1,0 +1,424 @@
+{
+ "title": "No Reason",
+ "song": "Hotline Bling - Drake",
+ "bpm": 135,
+ "voice": "af_heart",
+ "speed": 0.95,
+ "tail": 0,
+ "theme": {
+  "me": "#0f857d",
+  "them": "#3f4263",
+  "bg1": "#101a3a",
+  "bg2": "#b8553f",
+  "screen": "#101528",
+  "frame": "#f0b48a",
+  "glow": "rgba(255,170,120,.35)",
+  "hi": "#7fe3ff"
+ },
+ "cast": {
+  "You": {
+   "sk": "#5d3a28",
+   "ear": "#4d2f20",
+   "hair": "#1a1216",
+   "hi": "#453540",
+   "style": "afro",
+   "top": "#e0a92e",
+   "dk": "#a87716",
+   "fit": "hoodie",
+   "hh": 0.97,
+   "size": 1.0
+  },
+  "Jade": {
+   "sk": "#d59a6c",
+   "ear": "#c08558",
+   "hair": "#3a1c1a",
+   "hi": "#8a4035",
+   "style": "braids",
+   "top": "#a98be0",
+   "dk": "#7a5cb5",
+   "fit": "jacket",
+   "in": "#fff3da",
+   "lashes": 1,
+   "studs": "#7fe3ff",
+   "size": 0.97
+  }
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "caption": "Don't ask|who she's with.",
+   "say": "Don't ask who she's with.",
+   "beats": 6
+  },
+  {
+   "scene": "left",
+   "caption": "You're the one|who left.",
+   "say": "You're the one who left.",
+   "beats": 4
+  },
+  {
+   "scene": "london",
+   "caption": "New job in London.|She still called|every night.",
+   "say": "New job in London. She still called every night.",
+   "beats": 8
+  },
+  {
+   "scene": "ring",
+   "caption": "And you|let it ring.",
+   "say": "And you let it ring.",
+   "beats": 4
+  },
+  {
+   "scene": "home",
+   "caption": "\"You home tonight?\"",
+   "say": "You home tonight?",
+   "beats": 4
+  },
+  {
+   "scene": "busy",
+   "caption": "\"Busy. Why?\"|\"No reason.\"",
+   "say": "Busy. Why? No reason.",
+   "beats": 6
+  },
+  {
+   "scene": "stopped",
+   "caption": "Then the calls|just stopped.",
+   "say": "Then the calls just stopped.",
+   "beats": 6
+  },
+  {
+   "scene": "notice",
+   "caption": "You didn't|even notice.",
+   "say": "You didn't even notice.",
+   "beats": 4
+  },
+  {
+   "scene": "post",
+   "caption": "Until she|posted this.",
+   "say": "Until she posted this.",
+   "beats": 6
+  },
+  {
+   "scene": "city",
+   "caption": "A new place|every month.",
+   "say": "A new place every month.",
+   "beats": 6
+  },
+  {
+   "scene": "pics",
+   "caption": "And somebody's|taking the pictures.",
+   "say": "And somebody's taking the pictures.",
+   "beats": 6
+  },
+  {
+   "scene": "zoom",
+   "caption": "So you zoom in on|her sunglasses.",
+   "say": "So you zoom in on her sunglasses.",
+   "beats": 6
+  },
+  {
+   "scene": "call",
+   "caption": "You call.|She lets it ring.",
+   "say": "You call. She lets it ring.",
+   "beats": 6
+  },
+  {
+   "scene": "ask",
+   "caption": "So you ask anyway.",
+   "say": "So you ask anyway.",
+   "beats": 6
+  },
+  {
+   "scene": "timer",
+   "caption": "\"Just me.|And a timer.\"",
+   "say": "Just me. And a timer.",
+   "beats": 6,
+   "voice": "af_bella"
+  },
+  {
+   "scene": "flying",
+   "caption": "\"You hate flying.|Why'd you even|get a passport?\"",
+   "say": "You hate flying. Why'd you even get a passport?",
+   "beats": 8
+  },
+  {
+   "scene": "sends",
+   "caption": "She sends|one video.",
+   "say": "She sends one video.",
+   "beats": 4
+  },
+  {
+   "scene": "page",
+   "caption": "Page one.|London.",
+   "say": "Page one. London.",
+   "beats": 8,
+   "hold": 1,
+   "lead": 2.0
+  },
+  {
+   "scene": "date",
+   "caption": "March fourteenth.|You said you|were busy.",
+   "say": "March fourteenth. You said you were busy.",
+   "beats": 8
+  },
+  {
+   "scene": "door",
+   "caption": "So you check|your doorbell.",
+   "say": "So you check your doorbell.",
+   "beats": 4
+  },
+  {
+   "scene": "end",
+   "caption": "\"No reason.\"",
+   "say": "No reason.",
+   "beats": 18,
+   "voice": "af_bella",
+   "speed": 0.85,
+   "hold": 1,
+   "lead": 5.25,
+   "until": 6.15
+  }
+ ],
+ "sfx": [
+  [
+   "hook",
+   0,
+   "whoosh"
+  ],
+  [
+   "left",
+   0,
+   "whoosh"
+  ],
+  [
+   "london",
+   0.9,
+   "ring"
+  ],
+  [
+   "stopped",
+   0.1,
+   "beep",
+   4
+  ],
+  [
+   "notice",
+   0.1,
+   "typing",
+   1.4
+  ],
+  [
+   "post",
+   0,
+   "boom"
+  ],
+  [
+   "post",
+   0,
+   "whoosh"
+  ],
+  [
+   "city",
+   0,
+   "whoosh"
+  ],
+  [
+   "city",
+   0.8888888888888888,
+   "whoosh"
+  ],
+  [
+   "city",
+   1.7777777777777777,
+   "whoosh"
+  ],
+  [
+   "zoom",
+   0.1,
+   "whoosh"
+  ],
+  [
+   "zoom",
+   1.3,
+   "pop"
+  ],
+  [
+   "call",
+   0.1,
+   "buzz"
+  ],
+  [
+   "call",
+   1.0,
+   "buzz"
+  ],
+  [
+   "call",
+   1.9,
+   "buzz"
+  ],
+  [
+   "ask",
+   0.2,
+   "typing",
+   0.8
+  ],
+  [
+   "ask",
+   1.1,
+   "pop"
+  ],
+  [
+   "timer",
+   0.2,
+   "beep",
+   3
+  ],
+  [
+   "timer",
+   1.7777777777777777,
+   "thud"
+  ],
+  [
+   "flying",
+   0.1,
+   "pop"
+  ],
+  [
+   "flying",
+   1.2,
+   "pop"
+  ],
+  [
+   "page",
+   0.3,
+   "whoosh"
+  ],
+  [
+   "page",
+   0.75,
+   "whoosh"
+  ],
+  [
+   "page",
+   1.2,
+   "whoosh"
+  ],
+  [
+   "page",
+   1.7777777777777777,
+   "boom"
+  ],
+  [
+   "date",
+   0,
+   "whoosh"
+  ],
+  [
+   "ring",
+   0.1,
+   "buzz"
+  ],
+  [
+   "ring",
+   1.0,
+   "buzz"
+  ],
+  [
+   "hook",
+   1.55,
+   "pop"
+  ],
+  [
+   "home",
+   0.05,
+   "pop2"
+  ],
+  [
+   "home",
+   0.8,
+   "chime"
+  ],
+  [
+   "busy",
+   0,
+   "whoosh"
+  ],
+  [
+   "busy",
+   0.2,
+   "pop"
+  ],
+  [
+   "busy",
+   1.25,
+   "pop2"
+  ],
+  [
+   "sends",
+   0.1,
+   "pop2"
+  ],
+  [
+   "sends",
+   0.5,
+   "heartbeat",
+   1.0
+  ],
+  [
+   "door",
+   0.95,
+   "pop"
+  ],
+  [
+   "end",
+   0,
+   "rain",
+   7.8
+  ],
+  [
+   "end",
+   0.1,
+   "drag",
+   0.8
+  ],
+  [
+   "end",
+   2.9,
+   "buzz"
+  ],
+  [
+   "end",
+   2.9,
+   "pop"
+  ],
+  [
+   "end",
+   3.75,
+   "typing",
+   0.8
+  ],
+  [
+   "end",
+   4.65,
+   "typing",
+   0.35
+  ],
+  [
+   "end",
+   5.2,
+   "pop2"
+  ],
+  [
+   "end",
+   6.4,
+   "drag",
+   1.2
+  ],
+  [
+   "end",
+   7.55,
+   "thud"
+  ]
+ ]
+}

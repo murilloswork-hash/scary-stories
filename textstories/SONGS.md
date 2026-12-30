@@ -21,6 +21,7 @@ If nothing is "next up", choose a popular R&B or melodic rap song that isn't in 
 | 10 | D.T.B. (Interlude), A Boogie wit da Hoodie (Artist, 2016) | making (2026-12-29, batch the user asked for in chat) | Planned Sat Jan 2, 12:37 PM run. See below |
 | 11 | Wasting Time, Brent Faiyaz ft. Drake (2021) | making (2026-12-29, batch the user asked for in chat) | Planned Sat Jan 2, 5:37 PM run. Not researched yet: look up the meaning and BPM first |
 | 12 | Location, Khalid (American Teen, 2016) | done (2026-12-29) | Broom Guy. My pick: nothing was "next up". 80 BPM |
+| 13 | Hotline Bling, Drake (Views, 2015 single) | making (2026-12-30, 12:37 PM run) | My pick: nothing was "next up" |
 
 ## Notes
 

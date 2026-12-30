@@ -1,0 +1,20 @@
+from sfx import *
+fl1=.38;fl2=A['a3']['t']+.55;slam=A['b1']['t']+.42;mem=A['c1']['t']+.8;nt=A['c3']['t']+A['c3']['d']-.25;card=A['c4']['t']+.85;void=A['c4']['t']+1.32;grab=A['d1']['t']+.55;on=A['e1']['t']+1.05;fin=A['e3']['t']+A['e3']['d']+.35
+def bell(f=196):return (tone(f,3.2,1.1)+tone(f*2.01,3.2,1.6)*.5+tone(f*2.76,3.2,2.4)*.3)*.6
+bed=drone([0,.4,mem,mem+.1,nt,nt+.1,A['e1']['t'],A['e1']['t']+.2,T-2,T],[.8,1.2,1.3,.25,.4,1.4,1.4,.6,1.1,0])
+put(.02,bell(),.7);put(fl1,hit(),.9);put(fl1,crack(),.6);put(fl1+.02,screech(.6),.25)
+put(A['a2']['t'],bell(262),.25)
+put(fl2-.04,crack(),.5);put(fl2,hit(),.8);put(fl2+.02,screech(.9),.3)
+put(slam-.2,riser(.2),.3);put(slam,clunk(),1.2);put(slam,hit(),1.0);put(slam+.12,clunk(),.5)
+hb(A['b2']['t'],mem-.1,.62)
+for i,f in enumerate((523,659,784,1046)):put(mem+i*.12,tone(f,1.6,1.8),.07)
+for x in np.arange(A['c3']['t']+.2,nt,.18):put(x,buzz(),.12+.25*(x-A['c3']['t']))
+put(nt,hit(),.6)
+put(card,tone(1320,.3,10),.12);put(void,buzz(),.6);put(void,hit(),.7)
+for x in np.arange(void+.2,A['d1']['t'],.27):put(x,ns(.12,40,600,5000),.3)
+hb(void+.3,A['e1']['t']-.2,.5)
+put(grab,hit(.7),.6);put(grab,ns(.15,30,300,2000),.5)
+for x in(on-.6,on-.35,on-.1,on):put(x,buzz(),.25)
+put(on,tone(880,.25,12)+tone(1320,.25,12),.12)
+put(A['e3']['t']-.6,riser(1.1),.35);put(fin,hit(),.9);put(fin,bell(147),.45)
+finish(bed)

@@ -1,0 +1,17 @@
+{"tail":2.6,"lines":[
+["a1","Every night at nine, our town counts its people.","Every NIGHT | at NINE | our town | COUNTS | its PEOPLE","am_fenrir",1.08,0.2],
+["a2","The sign always says twelve.","The sign | ALWAYS says | TWELVE","am_fenrir",1.05,0.15],
+["a3","Tonight, it said thirteen.","TONIGHT | it said | THIRTEEN","am_fenrir",0.95,0.45],
+["b1","The gates locked.","The gates | LOCKED","am_fenrir",1.0,0.2],
+["b2","One of us wasn't real. And didn't know it.","ONE of us | WASN'T REAL | And DIDN'T | KNOW it","am_fenrir",1.05,0.3],
+["b3","Everyone had to share a memory.","EVERYONE | had to share | a MEMORY","am_fenrir",1.1,0.25],
+["c1","I said, me and Benji built a treehouse.","I said | me and BENJI | built a | TREEHOUSE","am_fenrir",1.08,0.3],
+["c2","Benji went quiet.","Benji went | QUIET","am_fenrir",1.0,0.25],
+["c3","Our town has no trees.","Our town | has NO TREES","am_fenrir",0.95,0.4],
+["c4","I tried to remember yesterday. There wasn't one.","I tried to | REMEMBER | YESTERDAY | There WASN'T one","am_fenrir",1.05,0.45],
+["d1","Then Benji grabbed my hand.","Then Benji | GRABBED | my HAND","am_fenrir",1.05,0.2],
+["d2","He's right. I was there.","“He's RIGHT | I was THERE”","am_puck",1.0,0.45],
+["e1","The next night, the sign said twelve.","The NEXT night | the sign | said TWELVE","am_fenrir",1.08,0.25],
+["e2","I was still here. So was Benji.","I was | STILL HERE | So was BENJI","am_fenrir",1.05,0.4],
+["e3","So who's missing?","So WHO'S | MISSING?","am_fenrir",0.92,0.2]
+]}

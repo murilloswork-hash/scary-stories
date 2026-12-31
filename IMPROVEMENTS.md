@@ -30,6 +30,9 @@ Every run reads this before making a video and adds an entry after posting (see 
 - An on-screen meter or headline (y 236-382) covering the monster's eyes. Aim the camera so the face sits below y 400.
 - Things inside a cupboard showing through its closed doors. Keep them well behind the door plane, and make doors swing outward.
 
+- Two characters' inner arms sharing the same space (they merge into one lump). Stand them at least 4.2 units apart at full size, or keep the inner arms straight down.
+- Furniture or a key prop that disappears between two shots of the same room. Keep the table and prop where they were and move the camera.
+
 ## Open ideas to try
 - Put a character in more of the shots in the middle of the video. Four empty-set shots in a row felt slow (Lifeguard, 31–35 s).
 - Add a bit more animation: walking cycles, the head turning slowly toward the camera, hands reaching.
@@ -40,6 +43,14 @@ Every run reads this before making a video and adds an entry after posting (see 
 - Keep the hook moving from frame 1 with the threat's face clearly visible (done in Never Finish the Song, Cover the Last One and The Stop That Isn't There).
 
 ## Log
+- 2026-12-30 Never Shake a Snow Globe With Your House Inside (TikTok only, night, 64.5 s):
+  - **Numbers before this one:** One Too Many still has the best average watch time on TikTok (24.7 s, 13% watched to the end), and its plot runs on a number. So this one has a **SHAKES** counter that also says who did it (BY: PIA, BY: ???, BY: IT).
+  - **New this time:** the same house built once and used at two sizes (`mkWorld`: full-size yard and inside the globe); a room that really shakes (swinging lamp, sliding sofa, flying plates); summer turning to snow; a giant with a shelf of other globes; a man who looks like the threat but isn't; an ending that loops into the first frame; the speaking man's mouth moves; no copy of a loved one, no window ending, no "it's you" ending.
+  - **Reviewer found (two rounds):** tangled arms; the table and globe vanishing between shots; the tiny man too close to the house at "the end of our yard"; messy hands-up poses at the key "we weren't touching it" moment; the counter over the giant's eyes; "it likes the ones that move" had no payoff (now a plate falls just before the lift); the hook gave away the shelf; Pia darker through the window. All fixed before posting.
+  - **Found by the run itself:** plate crashes and glass taps drowned out two lines (0.5 dB over the effects). Turned down to 5-7 dB.
+  - **Left as minor:** 9.4-10.6 s (calendar) is the slowest second; the snow freeze at 50-51 s is fully still for about a second; the man isn't in the window at 49-51 s.
+  - **Next time:** measure voice against effects for every line before rendering (compare vo.wav with raw.wav at 300-4000 Hz and keep each line above 5 dB). Check faces and arms in every two-person shot before the full render. Avoid giants and shaking houses for a while: Goodnight Hill is due 2026-12-31.
+  - **Build note:** in sound.py, sounds added together with `+` must have the same length; use separate `put` calls. For a sound-only fix, rebuild mix.wav and swap it in with `ffmpeg -c:v copy`. The camera's far plane is 100 by default: set `cam.far` for big scenes.
 - 2026-12-30 Nobody Touches a Toy That Comes Back (TikTok only, evening, 73 s):
   - **Numbers before this one:** on TikTok, One Too Many had the best average watch time so far (24.8 s, 13% watched to the end); The Elevator Says It's Full had the lowest full-watch rate (1.7%). One Too Many had a number on screen that carried the plot, so this one has a game-style **LAST TOUCHED: MARA / NICO / MARA** tag that tracks the rule and tells the twist.
   - **New this time:** a whole house front (lap siding, porch, lit upstairs windows you can see into, driveway, street, houses across the road), three bedrooms, a wheelie bin that rolls by itself with eyes peeking out under the lid and a long jointed arm; Mr. Hops (a blocky plush rabbit with a stitched grin and a loose button eye that comes back sewn on with a red X); Mara (braids), Nico (little brother), Mom (sleep bonnet), two neighbours; a new kind of clue (Mom's voice outside while the real Mom snores down the hall); an original music-box tune that slows and goes out of tune at the end; violet night and pink-grey dawn colours; the threat on screen in 5-12 s (the rabbit's head turns to the camera).

@@ -14,7 +14,7 @@ If nothing is "next up", choose a popular R&B or melodic rap song that isn't in 
 | 3 | Fucking Fans, Drake (Certified Lover Boy, 2021) | done (2026-12-29) | She Said Sorry. BPM sources disagree, not beat-matched |
 | 4 | And This Is Just the Intro, Tory Lanez | done (2026-12-29) | One Empty Seat (replaced One Viewer: user said it made no sense). 69 BPM (138) |
 | 5 | Since Way Back, Drake ft. PARTYNEXTDOOR | done (2026-12-29) | Two Milkshakes. BPM sources disagree, not beat-matched |
-| 6 | Right My Wrongs, Bryson Tiller | next up | Planned Wed Dec 30, 5:37 PM run.  |
+| 6 | Right My Wrongs, Bryson Tiller | making (2026-12-30, 5:37 PM run) | Planned Wed Dec 30, 5:37 PM run.  |
 | 7 | Exchange, Bryson Tiller | next up | Planned Thu Dec 31, 12:37 PM run.  |
 | 8 | Recognize, PARTYNEXTDOOR ft. Drake | next up | Planned Thu Dec 31, 5:37 PM run.  |
 | 9 | Y.D.L.R., Tory Lanez | next up | Planned Fri Jan 1, 12:37 PM run.  |

@@ -1,0 +1,291 @@
+{
+ "title": "All of It",
+ "song": "Exchange - Bryson Tiller",
+ "bpm": 80.5,
+ "voice": "af_heart",
+ "voices": {
+  "You": "am_fenrir",
+  "Reese": "af_nicole"
+ },
+ "speed": 0.86,
+ "tail": 0,
+ "caption_out": 0.55,
+ "theme": {
+  "me": "#2c7fa8",
+  "them": "#3d3f5a",
+  "bg1": "#0b1626",
+  "bg2": "#2a5578",
+  "screen": "#0e1624",
+  "frame": "#8fd0e8",
+  "glow": "rgba(120,200,240,.35)",
+  "hi": "#ffd24a"
+ },
+ "cast": {
+  "You": {
+   "sk": "#a9724c",
+   "ear": "#935f3d",
+   "hair": "#241a2c",
+   "hi": "#54415f",
+   "style": "fade",
+   "top": "#b4552d",
+   "dk": "#833a1c",
+   "fit": "jacket",
+   "in": "#e9e2d2",
+   "beard": 1,
+   "size": 1.02
+  },
+  "Reese": {
+   "sk": "#8a5436",
+   "ear": "#774529",
+   "hair": "#1b1420",
+   "hi": "#5a3a58",
+   "style": "pony",
+   "top": "#7b2f6b",
+   "dk": "#571d4a",
+   "fit": "jacket",
+   "in": "#f0dfc4",
+   "lashes": 1,
+   "studs": "#ffd76a",
+   "hw": 0.97
+  }
+ },
+ "lines": [
+  {
+   "scene": "gave",
+   "caption": "She gave you|her whole heart.",
+   "say": "She gave you her whole heart.",
+   "beats": 4
+  },
+  {
+   "scene": "crumb",
+   "caption": "You gave her this.",
+   "say": "You gave her... this.",
+   "beats": 4,
+   "lead": 0.3,
+   "hold": 1
+  },
+  {
+   "scene": "night",
+   "caption": "2 AM.|You miss her again.",
+   "say": "Two A M. You miss her again.",
+   "beats": 6,
+   "lead": 0.7,
+   "hold": 1
+  },
+  {
+   "scene": "pray",
+   "caption": "You never pray.|Tonight you do.",
+   "say": "You never pray. Tonight, you do.",
+   "beats": 6,
+   "lead": 0.8,
+   "hold": 1
+  },
+  {
+   "scene": "late",
+   "caption": "You two used to|talk till sunrise.",
+   "say": "You two used to talk till sunrise.",
+   "beats": 8,
+   "lead": 0.9,
+   "hold": 1
+  },
+  {
+   "scene": "cups",
+   "caption": "But you always|kept her guessing.",
+   "say": "But you always kept her guessing.",
+   "beats": 8,
+   "lead": 0.35
+  },
+  {
+   "scene": "ended",
+   "caption": "You ended it.|Eight months. Nothing.",
+   "say": "You ended it. Eight months. Nothing.",
+   "beats": 8,
+   "lead": 0.9,
+   "hold": 1
+  },
+  {
+   "scene": "there",
+   "caption": "There she is.|Happier without you.",
+   "say": "There she is. Happier without you.",
+   "beats": 8,
+   "lead": 0.8,
+   "hold": 1
+  },
+  {
+   "scene": "hey",
+   "caption": "\"Hey.\"",
+   "say": "Hey.",
+   "beats": 5,
+   "lead": 2.65,
+   "hold": 1,
+   "who": "You",
+   "speed": 0.8
+  },
+  {
+   "scene": "hey2",
+   "caption": "\"Hey.\"",
+   "say": "Hey.",
+   "beats": 4,
+   "lead": 1.6,
+   "hold": 1,
+   "who": "Reese",
+   "speed": 0.75
+  },
+  {
+   "scene": "all",
+   "caption": "\"This is all of it.\"",
+   "say": "This is all of it.",
+   "beats": 7,
+   "who": "You",
+   "lead": 2.5,
+   "hold": 1,
+   "speed": 0.78
+  },
+  {
+   "scene": "end",
+   "caption": "She kept it.",
+   "say": "She kept it.",
+   "beats": 12,
+   "lead": 4.5,
+   "hold": 1,
+   "speed": 0.8
+  }
+ ],
+ "sfx": [
+  [
+   "gave",
+   0,
+   "boom",
+   1,
+   0.45
+  ],
+  [
+   "gave",
+   0.75,
+   "heartbeat",
+   2.1,
+   0.6
+  ],
+  [
+   "crumb",
+   0.95,
+   "pop2"
+  ],
+  [
+   "night",
+   0,
+   "whoosh"
+  ],
+  [
+   "night",
+   1.49,
+   "thud",
+   1,
+   0.3
+  ],
+  [
+   "pray",
+   0,
+   "chime",
+   1,
+   0.5
+  ],
+  [
+   "late",
+   0,
+   "whoosh",
+   1,
+   0.7
+  ],
+  [
+   "cups",
+   0.2,
+   "drag",
+   1.2,
+   0.35
+  ],
+  [
+   "cups",
+   1.49,
+   "thud",
+   1,
+   0.6
+  ],
+  [
+   "cups",
+   2.24,
+   "thud",
+   1,
+   0.7
+  ],
+  [
+   "cups",
+   2.98,
+   "thud",
+   1,
+   0.9
+  ],
+  [
+   "cups",
+   3.73,
+   "boom",
+   1,
+   0.6
+  ],
+  [
+   "ended",
+   0.3,
+   "pop"
+  ],
+  [
+   "ended",
+   1.49,
+   "pop2"
+  ],
+  [
+   "there",
+   0,
+   "whoosh"
+  ],
+  [
+   "hey",
+   1.0,
+   "thud",
+   1,
+   0.35
+  ],
+  [
+   "all",
+   1.49,
+   "boom",
+   1,
+   0.5
+  ],
+  [
+   "all",
+   2.24,
+   "heartbeat",
+   2.8,
+   0.4
+  ],
+  [
+   "end",
+   0,
+   "heartbeat",
+   3.4,
+   0.45
+  ],
+  [
+   "end",
+   3.73,
+   "boom"
+  ],
+  [
+   "end",
+   6.71,
+   "heartbeat",
+   2,
+   0.6
+  ]
+ ]
+}

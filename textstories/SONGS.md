@@ -15,7 +15,7 @@ If nothing is "next up", choose a popular R&B or melodic rap song that isn't in 
 | 4 | And This Is Just the Intro, Tory Lanez | done (2026-12-29) | One Empty Seat (replaced One Viewer: user said it made no sense). 69 BPM (138) |
 | 5 | Since Way Back, Drake ft. PARTYNEXTDOOR | done (2026-12-29) | Two Milkshakes. BPM sources disagree, not beat-matched |
 | 6 | Right My Wrongs, Bryson Tiller | done (2026-12-30) | Same Stars (user's remake, 2026-12-31), first version Tell Me Later. 133 BPM (three sources, one says 132), used as 66.5 |
-| 7 | Exchange, Bryson Tiller | making (2026-12-31, 12:37 PM) | Planned Thu Dec 31, 12:37 PM run.  |
+| 7 | Exchange, Bryson Tiller | done (2026-12-31) | All of It. 160 to 162 BPM (three sources), used as 80.5 |
 | 8 | Recognize, PARTYNEXTDOOR ft. Drake | next up | Planned Thu Dec 31, 5:37 PM run.  |
 | 9 | Y.D.L.R., Tory Lanez | next up | Planned Fri Jan 1, 12:37 PM run.  |
 | 10 | D.T.B. (Interlude), A Boogie wit da Hoodie (Artist, 2016) | next up | Planned Fri Jan 1, 5:37 PM run. See below |

@@ -1,7 +1,7 @@
 # Song queue for unsent.stories
 
 The user picks the songs. Each run takes the first row that says "next up", in order, and never skips or swaps one.
-At the start of a run, change its status to "making (date, time)" and push, so two runs can't take the same song. When the video is sent, change it to "done (date)" with the story's title. If a run fails, set it back to "next up".
+At the start of a run, change its status to "making (date, time)" and push, so two runs can't take the same song. When the video is sent, change it to "done (date)" with the story's title. If a run fails, set it back to "next up". If a song has said "making" for more than 4 hours and has no finished story, it's stuck: treat it as "next up" and take it before anything else. Never reserve more than one song at a time.
 If nothing is "next up", choose a popular R&B or melodic rap song that isn't in this table (any status), add it as "my pick", and ask the user for more songs in the final message.
 
 **No repeats (user's rule, 2026-12-29).** Every song in this table counts as used or taken, whatever its status. If the user suggests a song that is already here, tell them, say which video used it or which day it's planned for, and ask for a different one. Check for other spellings, features and remixes of the same song too. A part 2 on the same song is fine only if the user asks for it.
@@ -14,12 +14,12 @@ If nothing is "next up", choose a popular R&B or melodic rap song that isn't in 
 | 3 | Fucking Fans, Drake (Certified Lover Boy, 2021) | done (2026-12-29) | She Said Sorry. BPM sources disagree, not beat-matched |
 | 4 | And This Is Just the Intro, Tory Lanez | done (2026-12-29) | One Empty Seat (replaced One Viewer: user said it made no sense). 69 BPM (138) |
 | 5 | Since Way Back, Drake ft. PARTYNEXTDOOR | done (2026-12-29) | Two Milkshakes. BPM sources disagree, not beat-matched |
-| 6 | Right My Wrongs, Bryson Tiller | making (2026-12-29, batch the user asked for in chat) | Planned Thu Dec 31, 12:37 PM run |
-| 7 | Exchange, Bryson Tiller | making (2026-12-29, batch the user asked for in chat) | Planned Thu Dec 31, 5:37 PM run |
-| 8 | Recognize, PARTYNEXTDOOR ft. Drake | making (2026-12-29, batch the user asked for in chat) | Planned Fri Jan 1, 12:37 PM run |
-| 9 | Y.D.L.R., Tory Lanez | making (2026-12-29, batch the user asked for in chat) | Planned Fri Jan 1, 5:37 PM run |
-| 10 | D.T.B. (Interlude), A Boogie wit da Hoodie (Artist, 2016) | making (2026-12-29, batch the user asked for in chat) | Planned Sat Jan 2, 12:37 PM run. See below |
-| 11 | Wasting Time, Brent Faiyaz ft. Drake (2021) | making (2026-12-29, batch the user asked for in chat) | Planned Sat Jan 2, 5:37 PM run. Not researched yet: look up the meaning and BPM first |
+| 6 | Right My Wrongs, Bryson Tiller | next up | Planned Wed Dec 30, 5:37 PM run.  |
+| 7 | Exchange, Bryson Tiller | next up | Planned Thu Dec 31, 12:37 PM run.  |
+| 8 | Recognize, PARTYNEXTDOOR ft. Drake | next up | Planned Thu Dec 31, 5:37 PM run.  |
+| 9 | Y.D.L.R., Tory Lanez | next up | Planned Fri Jan 1, 12:37 PM run.  |
+| 10 | D.T.B. (Interlude), A Boogie wit da Hoodie (Artist, 2016) | next up | Planned Fri Jan 1, 5:37 PM run. See below |
+| 11 | Wasting Time, Brent Faiyaz ft. Drake (2021) | next up | Planned Sat Jan 2, 12:37 PM run. Not researched yet: look up the meaning and BPM first |
 | 12 | Location, Khalid (American Teen, 2016) | done (2026-12-29) | Broom Guy. My pick: nothing was "next up". 80 BPM |
 | 13 | Hotline Bling, Drake (Views, 2015 single) | done (2026-12-30) | No Reason. My pick: nothing was "next up". 135 BPM (three sources) |
 

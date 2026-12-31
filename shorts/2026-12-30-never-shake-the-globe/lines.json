@@ -1,0 +1,173 @@
+{
+ "tail": 3.9,
+ "lines": [
+  [
+   "a1",
+   "If you find a snow globe with your house inside, never shake it.",
+   "If you find | a SNOW GLOBE | with YOUR HOUSE | INSIDE | NEVER | SHAKE IT",
+   "am_puck",
+   0.83,
+   0.5
+  ],
+  [
+   "b1",
+   "My cousin Pia got one at a yard sale.",
+   "My cousin PIA | got one at | a YARD SALE",
+   "am_puck",
+   0.91,
+   0.28
+  ],
+  [
+   "b2",
+   "Our house. Our blue door. Even our crooked tree.",
+   "OUR HOUSE | Our BLUE DOOR | Even our | CROOKED TREE",
+   "am_puck",
+   0.83,
+   0.18
+  ],
+  [
+   "b3",
+   "It was the middle of July. She shook it anyway.",
+   "It was the | MIDDLE of JULY | She SHOOK IT | ANYWAY",
+   "am_puck",
+   0.89,
+   0.5
+  ],
+  [
+   "c1",
+   "Our whole house shook.",
+   "Our WHOLE HOUSE | SHOOK",
+   "am_puck",
+   0.85,
+   0.39
+  ],
+  [
+   "c2",
+   "And outside, it started to snow.",
+   "And OUTSIDE | it started | to SNOW",
+   "am_puck",
+   0.83,
+   0.5
+  ],
+  [
+   "d1",
+   "Then I saw him, inside the glass. A tiny man, at the end of our yard.",
+   "Then I SAW HIM | INSIDE | the GLASS | A TINY MAN | at the END | of our YARD",
+   "am_puck",
+   0.87,
+   0.39
+  ],
+  [
+   "d2",
+   "I looked out the window. He was there too.",
+   "I LOOKED | out the WINDOW | He was THERE | TOO",
+   "am_puck",
+   0.83,
+   0.5
+  ],
+  [
+   "e1",
+   "Pia said it was a trick. She shook it again.",
+   "PIA said | it was a TRICK | She SHOOK IT | AGAIN",
+   "am_puck",
+   0.89,
+   0.5
+  ],
+  [
+   "e2",
+   "Plates flew off the shelf. And the man started running. Straight at our door.",
+   "PLATES FLEW | off the SHELF | And the MAN | started RUNNING | STRAIGHT | at OUR DOOR",
+   "am_puck",
+   0.89,
+   0.39
+  ],
+  [
+   "f1",
+   "I took the globe, and put it down. Nobody touch it.",
+   "I TOOK | the GLOBE | and PUT IT DOWN | NOBODY | TOUCH IT",
+   "am_puck",
+   0.87,
+   0.44
+  ],
+  [
+   "f2",
+   "Then the house shook again.",
+   "Then the HOUSE | SHOOK | AGAIN",
+   "am_puck",
+   0.83,
+   0.44
+  ],
+  [
+   "f3",
+   "And we weren't touching it.",
+   "And WE | WEREN'T | TOUCHING IT",
+   "am_puck",
+   0.78,
+   1.21
+  ],
+  [
+   "m1",
+   "Stop shaking it! It shakes you back!",
+   "STOP | SHAKING IT! | It SHAKES | YOU BACK!",
+   "bm_george",
+   0.98,
+   0.44
+  ],
+  [
+   "g2",
+   "He wasn't chasing us. He was running from something. So I let him in.",
+   "He WASN'T | CHASING US | He was RUNNING | FROM SOMETHING | So I | LET HIM IN",
+   "am_puck",
+   0.87,
+   0.44
+  ],
+  [
+   "m2",
+   "Now stay still. It likes the ones that move.",
+   "Now STAY STILL | It LIKES | the ONES | THAT MOVE",
+   "bm_george",
+   0.9,
+   0.45
+  ],
+  [
+   "h1",
+   "Then the snow stopped, in the air.",
+   "Then the SNOW | STOPPED | in the AIR",
+   "am_puck",
+   0.83,
+   0.44
+  ],
+  [
+   "h2",
+   "And something tapped on the sky.",
+   "And SOMETHING | TAPPED | on the SKY",
+   "am_puck",
+   0.78,
+   0.99
+  ],
+  [
+   "h3",
+   "Like a finger on glass.",
+   "Like a FINGER | on GLASS",
+   "am_puck",
+   0.78,
+   0.55
+  ],
+  [
+   "i1",
+   "Pia whispered, maybe it'll get bored.",
+   "PIA whispered | maybe it'll | GET BORED",
+   "am_puck",
+   0.85,
+   1.0
+  ],
+  [
+   "i2",
+   "Then our house left the ground.",
+   "Then OUR HOUSE | LEFT | the GROUND",
+   "am_puck",
+   0.76,
+   0
+  ]
+ ]
+}

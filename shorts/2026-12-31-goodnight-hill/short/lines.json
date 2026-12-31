@@ -1,0 +1,15 @@
+{"tail":2.6,"lines":[
+["a1", "Every night, our town says goodnight to the hill.", "Every NIGHT | our TOWN | says GOODNIGHT | to the HILL", "am_fenrir", 1.05, 0.25],
+["a2", "All of us. Out loud. Nobody remembers why.", "ALL of us | OUT LOUD | NOBODY | remembers WHY", "am_fenrir", 1.08, 0.25],
+["b1", "Benji thought it was stupid.", "BENJI thought | it was STUPID", "am_fenrir", 1.05, 0.2],
+["b2", "So last night, everyone said goodnight.", "So LAST NIGHT | everyone said | GOODNIGHT", "am_fenrir", 1.08, 0.15],
+["b3", "And Benji yelled,", "And Benji | YELLED", "am_fenrir", 1.05, 0.05],
+["b4", "Good morning!", "“GOOD | MORNING!”", "am_puck", 1.0, 0.45],
+["c1", "The birds stopped.", "The BIRDS | STOPPED", "am_fenrir", 0.95, 0.35],
+["c2", "Then the ground went up. And down. Like breathing.", "Then the GROUND | went UP | And DOWN | Like BREATHING", "am_fenrir", 1.0, 0.35],
+["d1", "There are two round lakes on that hill. I've swum in them.", "There are | TWO round LAKES | on that HILL | I've SWUM in them", "am_fenrir", 1.08, 0.3],
+["d2", "Last night, I watched them blink.", "LAST NIGHT | I watched them | BLINK", "am_fenrir", 0.95, 0.5],
+["e1", "The whole town whispered, goodnight. Goodnight. Goodnight.", "The whole town | WHISPERED | GOODNIGHT | GOODNIGHT | GOODNIGHT", "am_fenrir", 0.96, 0.3],
+["e2", "And the hill whispered back.", "And the HILL | whispered | BACK", "am_fenrir", 0.95, 0.3],
+["e3", "I'm not tired anymore.", "I'M NOT | TIRED | ANYMORE", "MON", 1.0, 0.2]
+]}

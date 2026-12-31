@@ -10,15 +10,24 @@ def prep(d,b):
   from kokoro_onnx import Kokoro
   from scipy.signal import resample_poly,butter,sosfilt
   m=os.path.expanduser('~/tsmodels/');k=Kokoro(m+'kokoro-v1.0.int8.onnx',m+'voices-v1.0.bin')
-  st=json.load(open(d+'/story.json'));L=[];bpm=st.get('bpm');t=0 if bpm else .1;segs=[];pos={}
+  st=json.load(open(d+'/story.json'));L=[];bpm=st.get('bpm');t=0 if bpm else .1;segs=[];pos={};LIP=[]
   for i,l in enumerate(st['lines']):
     assert l['scene'] not in pos,'scene names must be unique: '+l['scene']
-    a,r=k.create(l['say'],voice=l.get('voice',st['voice']),speed=l.get('speed',st['speed']),lang='en-us')
-    a=resample_poly(a,S,r);on=np.where(abs(a)>.012)[0];a=a[max(0,on[0]-900):on[-1]+2500].copy();a[:300]*=np.linspace(0,1,300);a[-1500:]*=np.linspace(1,0,1500)
+    # "parts": [{"who","text","voice","speed","pause"}] = several people talking in one scene; "who" on a line or part drives that person's mouth
+    ps=l.get('parts') or [{'who':l.get('who'),'text':l['say']}];bits=[];marks=[];z=0
+    for j,q in enumerate(ps):
+      a,r=k.create(q['text'],voice=q.get('voice',l.get('voice',(st.get('voices') or {}).get(q.get('who'),st['voice']))),speed=q.get('speed',l.get('speed',st['speed'])),lang='en-us')
+      a=resample_poly(a,S,r);on=np.where(abs(a)>.012)[0];a=a[max(0,on[0]-900):on[-1]+2500].copy();a[:300]*=np.linspace(0,1,300);a[-1500:]*=np.linspace(1,0,1500);a*=.11/max(1e-6,np.sqrt((a[abs(a)>.01]**2).mean()))
+      if j: g=np.zeros(int(q.get('pause',.15)*S));bits.append(g);z+=len(g)
+      if q.get('who'): marks.append((q['who'],z/S,a))
+      bits.append(a);z+=len(a)
+    a=np.concatenate(bits)
     n=len(a)/S;lead=l.get('lead',.25 if i==0 else .12);D=max(l.get('min',0),n+lead+l.get('gap',.3))
     if bpm:
       D=l['beats']*60/bpm
       if n+lead+.08>D: raise SystemExit(f"line '{l['scene']}' needs {(n+lead+.08)*bpm/60:.1f} beats, has {l['beats']}")
+    for w,o0,y in marks:
+      e=np.array([np.sqrt((y[int(f*S/FPS):int((f+1)*S/FPS)+1]**2).mean()) for f in range(int(len(y)/S*FPS))]);LIP.append([w,round(t+lead+o0,3),[round(float(q),2) for q in np.clip(e/np.percentile(e,92),0,1)]])
     pos[l['scene']]=t;L.append([round(t,3),round(t+D,3),l['caption'],l['scene'],round(t+lead,3),round(t+lead+n,3)]+[int(bool(l.get('hold'))),l.get('until',0)]);segs.append((t+lead,a));t+=D
   F=int((t+st.get('tail',.4))*FPS);N=int(F/FPS*S);v=np.zeros(N);o=np.zeros(N);rg=np.random.default_rng(5)
   T=lambda q:np.arange(int(q*S))/S;fl=lambda y,f,kd:sosfilt(butter(2,f,kd,fs=S,output='sos'),y)
@@ -56,7 +65,7 @@ def prep(d,b):
     else: raise SystemExit('unknown sound '+kd)
   for nm,y in(('s',v*.72/abs(v).max()+o*.5),('fx',o*.5)):
     w=wave.open(f'{b}/{nm}.wav','wb');w.setparams((1,2,S,0,'NONE',''));w.writeframes((np.clip(y,-1,1)*32767).astype('<i2').tobytes())
-  open(b+'/tl.js','w').write('const L='+json.dumps(L)+';'+(f'window.BPM={bpm};' if bpm else '')+'window.FRAMES='+str(F)+';')
+  open(b+'/tl.js','w').write('const L='+json.dumps(L)+';'+(f'window.BPM={bpm};' if bpm else '')+'window.LIP='+json.dumps(LIP)+';window.FRAMES='+str(F)+';')
   for l in L: print(f"{l[0]:6.2f}-{l[1]:6.2f}  {l[3]:8} {l[2]}")
   print('length',round(F/FPS,1));return L,F
 def page(p,b):

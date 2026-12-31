@@ -1,0 +1,473 @@
+{
+ "title": "Tell Me Later",
+ "song": "Right My Wrongs - Bryson Tiller",
+ "bpm": 66.5,
+ "voice": "af_heart",
+ "voices": {
+  "Maya": "af_bella",
+  "Theo": "am_michael",
+  "Bo": "am_puck"
+ },
+ "speed": 0.95,
+ "tail": 0,
+ "theme": {
+  "me": "#7a50d2",
+  "them": "#454c70",
+  "bg1": "#150f2c",
+  "bg2": "#a34f6c",
+  "screen": "#15122b",
+  "frame": "#ffb27a",
+  "glow": "rgba(255,160,110,.35)",
+  "hi": "#ffc04d"
+ },
+ "cast": {
+  "Theo": {
+   "sk": "#7a4a2e",
+   "ear": "#683d25",
+   "hair": "#2b1712",
+   "hi": "#5c3a2a",
+   "style": "locs",
+   "top": "#f3efe6",
+   "dk": "#c9c0ae",
+   "fit": "tee",
+   "band": "#d0562f",
+   "beard": 1,
+   "size": 1.0
+  },
+  "Maya": {
+   "sk": "#cf9168",
+   "ear": "#b97d56",
+   "hair": "#241522",
+   "hi": "#6b3f5c",
+   "style": "long",
+   "top": "#d9a05b",
+   "dk": "#a8763a",
+   "fit": "jacket",
+   "in": "#2a8f86",
+   "lashes": 1,
+   "studs": "#ffe9b0"
+  },
+  "Bo": {
+   "sk": "#f0c4a0",
+   "ear": "#dcae88",
+   "hair": "#c4c8d6",
+   "hi": "#eceef6",
+   "style": "swoop",
+   "top": "#3c5a78",
+   "dk": "#29415a",
+   "fit": "overall",
+   "in": "#f7f2e6",
+   "glasses": "#d9364f",
+   "size": 1.04
+  }
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "caption": "Stop telling her|\"later.\"",
+   "say": "Stop telling her later.",
+   "beats": 2,
+   "lead": 0.2
+  },
+  {
+   "scene": "wife",
+   "caption": "Every night,|your wife asks to talk.",
+   "say": "Every night, your wife asks to talk.",
+   "beats": 4,
+   "lead": 0.2
+  },
+  {
+   "scene": "rest",
+   "caption": "You're opening|a restaurant.|So it's always later.",
+   "say": "You're opening a restaurant. So it's always later.",
+   "beats": 4
+  },
+  {
+   "scene": "cake",
+   "caption": "One night,|she bakes a cake.",
+   "say": "One night, she bakes a cake.",
+   "beats": 2,
+   "lead": 0.06
+  },
+  {
+   "scene": "guess",
+   "caption": "\"Guess what!\"|\"Tell me later.\"",
+   "say": "x",
+   "beats": 4,
+   "lead": 0.35,
+   "parts": [
+    {
+     "who": "Maya",
+     "text": "Guess what!",
+     "speed": 0.95
+    },
+    {
+     "who": "Theo",
+     "text": "Tell me later.",
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "scene": "slice",
+   "caption": "You eat a slice|standing up.|You never ask why.",
+   "say": "You eat a slice standing up. You never ask why.",
+   "beats": 4
+  },
+  {
+   "scene": "open",
+   "caption": "Tonight,|you finally open.|Every table's full.",
+   "say": "Tonight, you finally open. Every table's full.",
+   "beats": 4,
+   "lead": 0.3
+  },
+  {
+   "scene": "calls",
+   "caption": "She calls. Twice.",
+   "say": "She calls. Twice.",
+   "beats": 2
+  },
+  {
+   "scene": "tonight",
+   "caption": "\"It has to be tonight.\"|\"Not now.\"",
+   "say": "x",
+   "beats": 4,
+   "lead": 0.2,
+   "parts": [
+    {
+     "who": "Maya",
+     "text": "It has to be tonight.",
+     "speed": 0.9
+    },
+    {
+     "who": "Theo",
+     "text": "Not now.",
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "scene": "lemons",
+   "caption": "\"Chef!|We're out of lemons!\"",
+   "say": "Chef! We're out of lemons!",
+   "who": "Bo",
+   "speed": 1.08,
+   "beats": 2,
+   "lead": 0.06
+  },
+  {
+   "scene": "list",
+   "caption": "So you open|the grocery list|you share with her.",
+   "say": "So you open the grocery list you share with her.",
+   "beats": 3
+  },
+  {
+   "scene": "under",
+   "caption": "Under the lemons,|there's another list.|\"Things to|tell him later.\"",
+   "say": "x",
+   "beats": 6,
+   "parts": [
+    {
+     "text": "Under the lemons, there's another list."
+    },
+    {
+     "text": "Things to tell him later.",
+     "voice": "af_bella",
+     "speed": 0.85,
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "scene": "leave",
+   "caption": "You don't read it all.|You go hear it.",
+   "say": "You don't read it all. You go hear it.",
+   "beats": 4,
+   "lead": 0.3
+  },
+  {
+   "scene": "suitcase",
+   "caption": "There's a suitcase|by the door.",
+   "say": "There's a suitcase by the door.",
+   "beats": 4,
+   "lead": 1.0,
+   "hold": 1
+  },
+  {
+   "scene": "one",
+   "caption": "\"Start with|number one.\"",
+   "say": "Start with number one.",
+   "who": "Theo",
+   "speed": 0.92,
+   "beats": 2,
+   "lead": 0.12
+  },
+  {
+   "scene": "job",
+   "caption": "\"I got the job.\"",
+   "say": "I got the job.",
+   "who": "Maya",
+   "speed": 0.85,
+   "beats": 4,
+   "lead": 0.35,
+   "hold": 1,
+   "until": 1.8
+  },
+  {
+   "scene": "chicago",
+   "caption": "\"It starts Monday.|In Chicago.\"",
+   "say": "It starts Monday. In Chicago.",
+   "who": "Maya",
+   "speed": 0.88,
+   "beats": 4,
+   "lead": 0.5,
+   "hold": 1
+  },
+  {
+   "scene": "two",
+   "caption": "\"I bought|two tickets.\"",
+   "say": "I bought two tickets.",
+   "who": "Maya",
+   "speed": 0.88,
+   "beats": 4,
+   "lead": 0.98,
+   "hold": 1,
+   "until": 2.3
+  },
+  {
+   "scene": "last",
+   "caption": "\"Tell me|everything.\"",
+   "say": "Tell me everything.",
+   "who": "Theo",
+   "speed": 0.92,
+   "beats": 3,
+   "lead": 0.5,
+   "hold": 1,
+   "until": 2.05
+  }
+ ],
+ "sfx": [
+  [
+   "hook",
+   0,
+   "whoosh"
+  ],
+  [
+   "hook",
+   0.05,
+   "buzz"
+  ],
+  [
+   "wife",
+   0.15,
+   "pop2"
+  ],
+  [
+   "wife",
+   0.6,
+   "pop"
+  ],
+  [
+   "wife",
+   1.05,
+   "pop2"
+  ],
+  [
+   "wife",
+   1.5,
+   "pop"
+  ],
+  [
+   "wife",
+   1.95,
+   "pop2"
+  ],
+  [
+   "wife",
+   2.4,
+   "pop"
+  ],
+  [
+   "rest",
+   0,
+   "whoosh"
+  ],
+  [
+   "rest",
+   1.0,
+   "drag",
+   0.7
+  ],
+  [
+   "cake",
+   0,
+   "whoosh"
+  ],
+  [
+   "cake",
+   0.9,
+   "pop"
+  ],
+  [
+   "guess",
+   0.05,
+   "thud"
+  ],
+  [
+   "slice",
+   0,
+   "drag",
+   0.4
+  ],
+  [
+   "slice",
+   1.8,
+   "pop"
+  ],
+  [
+   "open",
+   0,
+   "riser",
+   0.4
+  ],
+  [
+   "open",
+   0.45,
+   "boom"
+  ],
+  [
+   "open",
+   0.5,
+   "chime"
+  ],
+  [
+   "calls",
+   0.05,
+   "buzz"
+  ],
+  [
+   "calls",
+   0.96,
+   "buzz"
+  ],
+  [
+   "tonight",
+   0,
+   "whoosh"
+  ],
+  [
+   "tonight",
+   2.9,
+   "beep",
+   2
+  ],
+  [
+   "lemons",
+   0,
+   "thud"
+  ],
+  [
+   "list",
+   0.15,
+   "pop"
+  ],
+  [
+   "under",
+   0.1,
+   "whoosh"
+  ],
+  [
+   "under",
+   1.9,
+   "riser",
+   0.8
+  ],
+  [
+   "under",
+   2.72,
+   "boom"
+  ],
+  [
+   "leave",
+   0,
+   "whoosh"
+  ],
+  [
+   "leave",
+   1.8,
+   "whoosh"
+  ],
+  [
+   "suitcase",
+   0.1,
+   "drag",
+   0.7
+  ],
+  [
+   "suitcase",
+   0.9,
+   "heartbeat",
+   2.4
+  ],
+  [
+   "job",
+   1.8,
+   "boom"
+  ],
+  [
+   "job",
+   1.8,
+   "thud"
+  ],
+  [
+   "hook",
+   0.98,
+   "pop"
+  ],
+  [
+   "hook",
+   0.5,
+   "buzz"
+  ],
+  [
+   "two",
+   0,
+   "whoosh"
+  ],
+  [
+   "two",
+   0.28,
+   "thud"
+  ],
+  [
+   "two",
+   1.24,
+   "whoosh"
+  ],
+  [
+   "two",
+   1.5,
+   "boom"
+  ],
+  [
+   "two",
+   2.2,
+   "buzz"
+  ],
+  [
+   "two",
+   2.88,
+   "thud"
+  ],
+  [
+   "chicago",
+   1.8,
+   "thud"
+  ],
+  [
+   "list",
+   0.95,
+   "whoosh"
+  ]
+ ]
+}

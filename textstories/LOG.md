@@ -32,6 +32,7 @@
 | 2026-12-29 | One Word (for "Redemption", 120 BPM) | girlfriend | regret, too late | You type an apology every night and delete it; she saw you typing the whole time; your one word lands a minute after her number is gone |
 | 2026-12-29 | Broom Guy (for "Location", Khalid, 80 BPM, my pick) | crush you only text | funny, sweet, hopeful | You bang a broom at your upstairs neighbor while texting Nia; she is moving tomorrow, you ask for her pin, and it lands on yours: she is the neighbor. You text "listen" and knock; she stomps back and says come up |
 | 2026-12-30 | No Reason (for "Hotline Bling", 135 BPM, my pick) | ex who used to call every night | jealous, then too late | You move to London and stop picking up; she goes travelling and you want to know who takes her pictures. Nobody, it's a timer. Page one of her passport is London, the night you said "busy", and your doorbell clip shows her typing "im outside", deleting it, and sending "no reason" |
+| 2026-12-30 | Tell Me Later (for "Right My Wrongs", 66.5 BPM) | wife | too busy, then sorry, hopeful | You keep saying "later" while you open a restaurant; opening night, under the shared grocery list, she has a list of things to tell you. You bike home to a suitcase. Number one is "I got the job" (it was on the cake you never read), in Chicago, and she bought two tickets. You put the ringing phone face down: "Tell me everything" |
 
 ## Improvements
 | Date | What changed | Why |
@@ -46,10 +47,10 @@
 | 2026-12-29 | Close-up keyboard with thumbs that really type and delete letter by letter, singing mouth, captions that wait for the voice on a twist and clear for a silent last shot; new places: theater, night bus, laundromat, train | Stronger moving first second, and the story is about typing and never sending. Reviewer rated the ending 7, then 8 after a rebuild |
 | 2026-12-29 | The building with its front wall off, so two apartments play out at once; full-body people (`folk`), arms that hold and swing things (`hands:'free'`), knock and drag sounds, `window.NOTAG` to hide the name tag in a pan | Hands were always on a phone, and the twist needed both rooms in one picture. Reviewer rated the ending 7, then 8 after a rebuild; "come up" was added after that and not re-rated |
 | 2026-12-30 | She wears a different outfit in every place, in full-screen story posts with moving backgrounds (scooter ride, neon street, tram, desert, beach); winter clothes for "you" months later; the ending is one unbroken doorbell-camera shot that pushes in on her face; passport that flips pages | Reviewer had asked for clothes that change over months and an ending that gets close to a face. Reviewer rated the ending 8; after that the typed-and-deleted text, a longer silence and a turn before she walks off were added on their advice, not re-rated. Drawings to reuse (story, bag, thumb, buzzer) are in the No Reason scenes.js |
+| 2026-12-30 | The characters talk: each has their own voice, and their mouths follow the real audio (`who`, `parts`, `voices` in story.json, `lip(NOW,name)` in scenes.js); eyes can look at each other (`look`); the ending goes back to both faces | Log idea (a real conversation) and the last review (never see "you" react). Reviewer scores for the ending: 7, 7, 7.5, then 8 after rebuilds; hook 7. Watching at 10 frames a second caught a mouth out of sync, now fixed |
 
 ## Ideas not done yet
 - Test a different opening line for the same story
-- Use the new `talk` mouth in a real conversation scene
 - Reviewer: both people wear one outfit across months; try a change of clothes in flashbacks
 - Reviewer: the last 4 seconds of Broom Guy stay on one wide shot; try cutting to a face on the final turn
 - Check that the other person knows enough for their reaction to make sense (Nia's first version didn't)
@@ -59,6 +60,9 @@
 - More body types, hair and outfits
 - Building cutaway and the broom are used up now, do not reuse them as a twist
 - Doorbell-camera reveal, passport stamps, and the "same words, new meaning" last line are used up now
-- Reviewer: we never see "you" react at the end of No Reason; try a last look at their face next time
 - The last few stories all end sad: make one of the next two funny or satisfying, and use family or a friend instead of an ex
 - Check time zones and one-date-per-place whenever a story travels
+- Used up now: the list hidden under the grocery list, the words on the cake, the boarding passes, the suitcase by the door, the bike ride, the restaurant kitchen
+- Tell Me Later ended hopeful, so the next two can hurt or be petty; it was a couple again, so use family or a friend next if the song allows
+- Reviewer: hooks that give advice ("Stop...") score 7; try a hook that says what is about to be lost
+- Reviewer: the last picture is a standard side-by-side pose; build a hug or a lean, and faces that change slowly instead of in one frame

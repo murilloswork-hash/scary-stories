@@ -20,6 +20,7 @@
 - 2026-12-29: The account is "unsent.stories" (TikTok username unsent.stories5, connected in vidIQ). The name shows in a small tag at the top of every video.
 - 2026-12-29: "One Viewer" didn't make sense. Read the song's lyrics and base the story on what happens in them.
 - 2026-12-29: Every video has to be 60 seconds long, because a song on TikTok is 60 seconds.
+- 2026-12-31: "I need these more expressing the song" (after Tell Me Later, which had a busy plot: a restaurant, a cake, a list, plane tickets). The song leads now: fewer words, more feeling. Rules are in PROCEDURE.md under "Express the song". Applies to every video.
 
 ## Stories
 | Date | Title | Who | Mood | Turn |
@@ -33,6 +34,7 @@
 | 2026-12-29 | Broom Guy (for "Location", Khalid, 80 BPM, my pick) | crush you only text | funny, sweet, hopeful | You bang a broom at your upstairs neighbor while texting Nia; she is moving tomorrow, you ask for her pin, and it lands on yours: she is the neighbor. You text "listen" and knock; she stomps back and says come up |
 | 2026-12-30 | No Reason (for "Hotline Bling", 135 BPM, my pick) | ex who used to call every night | jealous, then too late | You move to London and stop picking up; she goes travelling and you want to know who takes her pictures. Nobody, it's a timer. Page one of her passport is London, the night you said "busy", and your doorbell clip shows her typing "im outside", deleting it, and sending "no reason" |
 | 2026-12-30 | Tell Me Later (for "Right My Wrongs", 66.5 BPM) | wife | too busy, then sorry, hopeful | You keep saying "later" while you open a restaurant; opening night, under the shared grocery list, she has a list of things to tell you. You bike home to a suitcase. Number one is "I got the job" (it was on the cake you never read), in Chicago, and she bought two tickets. You put the ringing phone face down: "Tell me everything" |
+| 2026-12-31 | Same Stars (for "Right My Wrongs" again, 66.5 BPM; the user's remake, use this one instead of Tell Me Later) | wife | guilty, drained, unresolved | She calls, he turns the phone over. "Not tonight." The same "running late" text twice. One bed tears in half. He calls her, says sorry, says he's listening. She doesn't hang up. Same sky, still apart |
 
 ## Improvements
 | Date | What changed | Why |
@@ -48,6 +50,7 @@
 | 2026-12-29 | The building with its front wall off, so two apartments play out at once; full-body people (`folk`), arms that hold and swing things (`hands:'free'`), knock and drag sounds, `window.NOTAG` to hide the name tag in a pan | Hands were always on a phone, and the twist needed both rooms in one picture. Reviewer rated the ending 7, then 8 after a rebuild; "come up" was added after that and not re-rated |
 | 2026-12-30 | She wears a different outfit in every place, in full-screen story posts with moving backgrounds (scooter ride, neon street, tram, desert, beach); winter clothes for "you" months later; the ending is one unbroken doorbell-camera shot that pushes in on her face; passport that flips pages | Reviewer had asked for clothes that change over months and an ending that gets close to a face. Reviewer rated the ending 8; after that the typed-and-deleted text, a longer silence and a turn before she walks off were added on their advice, not re-rated. Drawings to reuse (story, bag, thumb, buzzer) are in the No Reason scenes.js |
 | 2026-12-30 | The characters talk: each has their own voice, and their mouths follow the real audio (`who`, `parts`, `voices` in story.json, `lip(NOW,name)` in scenes.js); eyes can look at each other (`look`); the ending goes back to both faces | Log idea (a real conversation) and the last review (never see "you" react). Reviewer scores for the ending: 7, 7, 7.5, then 8 after rebuilds; hook 7. Watching at 10 frames a second caught a mouth out of sync, now fixed |
+| 2026-12-31 | Song first: 11 short lines instead of 19, captions that leave after the voice, stars, lights and phone glow that pulse on the beat, tired eyes and a head that sinks (`tired`, `droop`, `tear`), feelings drawn as pictures (a bed tearing in half, a photo that won't go back together) | User asked for videos that express the song more. Reviewer: expresses the song 6, then 7, then 8; ending 6, 6, 7, then a last look was added on their advice and not re-rated; hook 7.5 |
 
 ## Ideas not done yet
 - Test a different opening line for the same story
@@ -66,3 +69,4 @@
 - Tell Me Later ended hopeful, so the next two can hurt or be petty; it was a couple again, so use family or a friend next if the song allows
 - Reviewer: hooks that give advice ("Stop...") score 7; try a hook that says what is about to be lost
 - Reviewer: the last picture is a standard side-by-side pose; build a hug or a lean, and faces that change slowly instead of in one frame
+- Used up now: the bed tearing in half, the photo that won't fit, the wall between two callers fading into one sky, the phone turned over

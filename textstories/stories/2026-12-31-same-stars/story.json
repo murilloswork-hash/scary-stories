@@ -1,0 +1,262 @@
+{
+ "title": "Same Stars",
+ "song": "Right My Wrongs - Bryson Tiller",
+ "same_cast_as": "2026-12-30-tell-me-later",
+ "bpm": 66.5,
+ "voice": "af_heart",
+ "voices": {
+  "Maya": "af_bella",
+  "Theo": "am_michael",
+  "Bo": "am_puck"
+ },
+ "speed": 0.86,
+ "tail": 0,
+ "theme": {
+  "me": "#7a50d2",
+  "them": "#454c70",
+  "bg1": "#150f2c",
+  "bg2": "#a34f6c",
+  "screen": "#15122b",
+  "frame": "#ffb27a",
+  "glow": "rgba(255,160,110,.35)",
+  "hi": "#ffb27a"
+ },
+ "cast": {
+  "Theo": {
+   "sk": "#7a4a2e",
+   "ear": "#683d25",
+   "hair": "#2b1712",
+   "hi": "#5c3a2a",
+   "style": "locs",
+   "top": "#f3efe6",
+   "dk": "#c9c0ae",
+   "fit": "tee",
+   "band": "#d0562f",
+   "beard": 1,
+   "size": 1.0
+  },
+  "Maya": {
+   "sk": "#cf9168",
+   "ear": "#b97d56",
+   "hair": "#241522",
+   "hi": "#6b3f5c",
+   "style": "long",
+   "top": "#d9a05b",
+   "dk": "#a8763a",
+   "fit": "jacket",
+   "in": "#2a8f86",
+   "lashes": 1,
+   "studs": "#ffe9b0"
+  }
+ },
+ "lines": [
+  {
+   "scene": "call",
+   "caption": "She's calling again.",
+   "say": "She's calling again.",
+   "beats": 4,
+   "lead": 0.25
+  },
+  {
+   "scene": "know",
+   "caption": "You already know|what it's about.",
+   "say": "You already know what it's about.",
+   "beats": 4,
+   "lead": 0.35
+  },
+  {
+   "scene": "talk",
+   "caption": "\"Can we talk?\"|\"Not tonight.\"",
+   "say": "x",
+   "beats": 6,
+   "lead": 0.7,
+   "parts": [
+    {
+     "who": "Maya",
+     "text": "Can we talk?",
+     "speed": 0.85
+    },
+    {
+     "who": "Theo",
+     "text": "Not tonight.",
+     "pause": 0.75,
+     "speed": 0.85
+    }
+   ]
+  },
+  {
+   "scene": "once",
+   "caption": "The first time,|she forgave you.",
+   "say": "The first time, she forgave you.",
+   "beats": 6,
+   "lead": 0.7
+  },
+  {
+   "scene": "twice",
+   "caption": "Then you did it again.",
+   "say": "Then you did it again.",
+   "beats": 6,
+   "lead": 0.9,
+   "hold": 1
+  },
+  {
+   "scene": "bed",
+   "caption": "Same bed.|Miles apart.",
+   "say": "Same bed. Miles apart.",
+   "beats": 8,
+   "lead": 1.5,
+   "hold": 1
+  },
+  {
+   "scene": "floor",
+   "caption": "And you're running|on empty too.",
+   "say": "And you're running on empty too.",
+   "beats": 6,
+   "lead": 0.9,
+   "hold": 1
+  },
+  {
+   "scene": "fix",
+   "caption": "You don't know|how to fix it.",
+   "say": "You don't know how to fix it.",
+   "beats": 4,
+   "lead": 0.5
+  },
+  {
+   "scene": "told",
+   "caption": "\"Just be here.\"",
+   "say": "Just be here.",
+   "beats": 4,
+   "who": "Maya",
+   "speed": 0.8,
+   "lead": 0.8,
+   "hold": 1
+  },
+  {
+   "scene": "sorry",
+   "caption": "\"I'm sorry.|I'm listening.\"",
+   "say": "x",
+   "beats": 8,
+   "lead": 3.15,
+   "hold": 1,
+   "parts": [
+    {
+     "who": "Theo",
+     "text": "I'm sorry.",
+     "speed": 0.78
+    },
+    {
+     "who": "Theo",
+     "text": "I'm listening.",
+     "pause": 0.8,
+     "speed": 0.8
+    }
+   ]
+  },
+  {
+   "scene": "end",
+   "caption": "She doesn't hang up.",
+   "say": "She doesn't hang up.",
+   "beats": 10,
+   "lead": 2.0,
+   "hold": 1
+  }
+ ],
+ "sfx": [
+  [
+   "call",
+   0,
+   "buzz"
+  ],
+  [
+   "call",
+   0.9,
+   "buzz"
+  ],
+  [
+   "call",
+   1.8,
+   "buzz"
+  ],
+  [
+   "call",
+   2.5,
+   "thud"
+  ],
+  [
+   "talk",
+   0,
+   "whoosh"
+  ],
+  [
+   "talk",
+   4.0,
+   "beep",
+   2
+  ],
+  [
+   "once",
+   0.5,
+   "pop"
+  ],
+  [
+   "twice",
+   0.5,
+   "pop"
+  ],
+  [
+   "twice",
+   3.6,
+   "thud"
+  ],
+  [
+   "bed",
+   2.7,
+   "drag",
+   2.6,
+   0.6
+  ],
+  [
+   "floor",
+   0,
+   "heartbeat",
+   5.2,
+   0.6
+  ],
+  [
+   "floor",
+   3.6,
+   "pop"
+  ],
+  [
+   "fix",
+   1.0,
+   "pop"
+  ],
+  [
+   "fix",
+   1.95,
+   "thud"
+  ],
+  [
+   "sorry",
+   1.45,
+   "pop"
+  ],
+  [
+   "sorry",
+   1.85,
+   "ring",
+   1,
+   0.8
+  ],
+  [
+   "end",
+   0,
+   "heartbeat",
+   8.8,
+   0.32
+  ]
+ ],
+ "caption_out": 0.55
+}

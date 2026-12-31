@@ -28,6 +28,7 @@ def prep(d,b):
       if n+lead+.08>D: raise SystemExit(f"line '{l['scene']}' needs {(n+lead+.08)*bpm/60:.1f} beats, has {l['beats']}")
     for w,o0,y in marks:
       e=np.array([np.sqrt((y[int(f*S/FPS):int((f+1)*S/FPS)+1]**2).mean()) for f in range(int(len(y)/S*FPS))]);LIP.append([w,round(t+lead+o0,3),[round(float(q),2) for q in np.clip(e/np.percentile(e,92),0,1)]])
+    if st.get('caption_out') and not l.get('until'): l['until']=round(lead+n+st['caption_out'],2) # caption leaves this long after the voice, so the picture and song are alone
     pos[l['scene']]=t;L.append([round(t,3),round(t+D,3),l['caption'],l['scene'],round(t+lead,3),round(t+lead+n,3)]+[int(bool(l.get('hold'))),l.get('until',0)]);segs.append((t+lead,a));t+=D
   F=int((t+st.get('tail',.4))*FPS);N=int(F/FPS*S);v=np.zeros(N);o=np.zeros(N);rg=np.random.default_rng(5)
   T=lambda q:np.arange(int(q*S))/S;fl=lambda y,f,kd:sosfilt(butter(2,f,kd,fs=S,output='sos'),y)
@@ -37,7 +38,8 @@ def prep(d,b):
   click=lambda:fl(rg.normal(size=1300),1500,'high')*np.exp(-np.arange(1300)/200)
   for at,a in segs: add(v,at,a,1)
   for e in st.get('sfx',[]):
-    at=pos[e[0]]+e[1];kd=e[2];dur=e[3] if len(e)>3 else 1
+    at=pos[e[0]]+e[1];kd=e[2];dur=e[3] if len(e)>3 else 1;gn=e[4] if len(e)>4 else 1 # [scene, second, kind, length, volume]
+    o0=o;o=np.zeros(N) if gn!=1 else o
     if kd=='pop': add(o,at,pop(520),.28)
     elif kd=='pop2': add(o,at,pop(760),.28)
     elif kd=='typing':
@@ -54,7 +56,7 @@ def prep(d,b):
       z=at
       while z<at+dur:
         for h,g in((0,.7),(.22,.45)): q=T(.2);add(o,z+h,np.sin(2*np.pi*np.cumsum(46+50*np.exp(-q*30))/S)*np.exp(-q*15),g)
-        z+=.95
+        z+=60/bpm if bpm else .95
     elif kd=='riser': q=T(dur);add(o,at,fl(rg.normal(size=len(q)),500,'high')*(q/dur)**3*np.clip((dur-q)*40,0,1),.16)
     elif kd=='thud': q=T(.25);add(o,at,np.sin(2*np.pi*np.cumsum(60+120*np.exp(-q*40))/S)*np.exp(-q*22),.6)
     elif kd=='knock': q=T(.22);add(o,at,(np.sin(2*np.pi*np.cumsum(150+160*np.exp(-q*60))/S)*np.exp(-q*30)+.5*fl(rg.normal(size=len(q)),900,'low')*np.exp(-q*70)),.6)
@@ -63,6 +65,7 @@ def prep(d,b):
       for z in(0,1.4): q=T(.85);add(o,at+z,(np.sin(2*np.pi*440*q)+np.sin(2*np.pi*480*q))*np.clip(q*60,0,1)*np.clip((.85-q)*60,0,1),.05)
     elif kd=='rain': q=T(dur);add(o,at,fl(fl(rg.normal(size=len(q)),700,'high'),6000,'low')*np.clip(q*4,0,1)*np.clip((dur-q)*4,0,1),.035)
     else: raise SystemExit('unknown sound '+kd)
+    if gn!=1: o0+=o*gn;o=o0
   for nm,y in(('s',v*.72/abs(v).max()+o*.5),('fx',o*.5)):
     w=wave.open(f'{b}/{nm}.wav','wb');w.setparams((1,2,S,0,'NONE',''));w.writeframes((np.clip(y,-1,1)*32767).astype('<i2').tobytes())
   open(b+'/tl.js','w').write('const L='+json.dumps(L)+';'+(f'window.BPM={bpm};' if bpm else '')+'window.LIP='+json.dumps(LIP)+';window.FRAMES='+str(F)+';')
@@ -104,6 +107,7 @@ def cast_check(d):
     for o in names[i+1:]:
       if cast[n].get('style')==cast[o].get('style'): bad.append(f'{n} and {o} have the same hair style')
   old=[json.load(open(f)) for f in sorted(glob.glob(os.path.dirname(d)+'/*/story.json')) if os.path.dirname(f)!=d]
+  old=[q for q in old if q.get('same_cast_as')!=os.path.basename(d)]
   if not me.get('same_cast_as'):
     for st in old:
       for o,q in (st.get('cast') or {}).items():

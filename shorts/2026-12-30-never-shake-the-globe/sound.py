@@ -29,10 +29,10 @@ glass(a('b1')+.1,.8,2600);d=A['b2']['d'];[whoosh(a('b2')+d*q-.12,.25,.35) for q 
 whoosh(Q1-.2,.35,.7);quake(Q1+.2,2.5,1.0);put(Q1+.2,hit(),1.1);[glass(Q1+i*.16,.5,2200+i*150) for i in range(4)]
 put(a('c2')+.3,tone(1568,1.4,2.5)+.5*tone(2093,1.4,3),.12);put(a('c2')+.7,tone(1318,1.4,2.5),.1)
 put(a('d1')+2.0,hit(),.7);put(a('d1')+3.0,riser(.6),.3);put(a('d2')+1.15,hit(),1.1);put(a('d2')+1.15,screech(.9),.28)
-whoosh(Q2-.2,.35,.7);quake(Q2+.1,3.2,1.1);put(Q2+.1,hit(),1.1);[glass(Q2+i*.16,.5,2200+i*150) for i in range(5)]
-[crash(a('e2')+x,g) for x,g in((.25,.8),(.5,1),(.72,.7),(1.0,.9),(1.25,.6))]
+whoosh(Q2-.2,.35,.7);quake(Q2+.1,2.2,.9);put(Q2+.1,hit(),1.1);[glass(Q2+i*.16,.5,2200+i*150) for i in range(5)]
+[crash(a('e2')+x,g) for x,g in((.25,.3),(.5,.38),(.72,.28),(1.0,.34),(1.25,.25))]
 put(a('e2')+1.35,hit(),.9)
-for i,x in enumerate(np.arange(a('e2')+1.4,a('f1')-.1,.21)):step(x,.8+.05*i)
+for i,x in enumerate(np.arange(a('e2')+1.4,a('f1')-.1,.21)):step(x,.45+.03*i)
 hb(a('e2')+1.4,a('f1'),.4)
 put(a('f1')+1.1,clunk(),.6);glass(a('f1')+1.12,.6,1900)
 put(Q3,hit(),1.4);quake(Q3,2.4,1.35);put(Q3,screech(.9),.28);crash(Q3+.3,.4);hb(a('f3'),a('m1')-.9,.45)
@@ -42,8 +42,8 @@ put(a('g2')+A['g2']['d']*.36,riser(1.2),.35);put(a('g2')+A['g2']['d']*.72-.1,hit
 put(a('m2')+A['m2']['d']*.56,tone(60,.6,6),.6);hb(a('m2')+1.9,STOP-.3,.5)
 # everything stops, then the taps
 put(STOP-.02,ns(.05,60,300,3000),.3);put(STOP+.05,tone(3136,2.2,1.6),.05)
-for x,g in((TAP1,1.5),(TAP2,1.3),(TAP2+.42,1.5),(TAP3,1.5),(TAP3+.4,1.7)):sktap(x,g)
+for x,g in((TAP1,1.5),(TAP2,1.3),(TAP2+.42,1.1),(TAP3,.6),(TAP3+.4,.7)):sktap(x,g)
 PL=e('i1')+.42;hb(a('i1')+.1,PL-.1,.55);crash(PL,1.6);put(PL,hit(),.7)
-quake(LIFT,2.4,1.3);put(LIFT,crack(),.7);put(LIFT+.1,hit(),1.1);put(LIFT+1.0,crack(),.7);put(LIFT+1.1,riser(max(.3,OUT-LIFT-1.1)),.6)
+quake(LIFT,2.4,.95);put(LIFT,crack(),.7);put(LIFT+.1,hit(),1.1);put(LIFT+1.0,crack(),.7);put(LIFT+1.1,riser(max(.3,OUT-LIFT-1.1)),.6)
 put(OUT,hit(),1.5);put(OUT,screech(1.2),.4);put(OUT+.1,tone(41,2.4,1.2),.9);put(Q4-.5,riser(.5),.5);quake(Q4,2.0,1.5);put(Q4,hit(),1.3);[glass(Q4+i*.17,.6,2000+i*140) for i in range(7)];crash(Q4+.3,.5)
 finish(bed)

@@ -1,0 +1,189 @@
+{
+"tail": 3.2,
+"lines": [
+[
+"a1",
+"On our street, nobody touches a toy that comes back from the trash.",
+"On our STREET | NOBODY TOUCHES | a TOY | that comes BACK | from the TRASH",
+"af_bella",
+1.02,
+0.45
+],
+[
+"b1",
+"My little brother Nico finally let me toss Mister Hops.",
+"My little brother | NICO | finally let me | TOSS | MR. HOPS",
+"af_bella",
+1.1,
+0.2
+],
+[
+"b2",
+"The rabbit that watched him sleep.",
+"The RABBIT | that WATCHED him | SLEEP",
+"af_bella",
+1.0,
+0.25
+],
+[
+"b3",
+"I dropped him in the bin myself.",
+"I DROPPED him | in the BIN | MYSELF",
+"af_bella",
+1.06,
+0.4
+],
+[
+"c1",
+"At three a.m., I heard wheels on the driveway.",
+"At 3 A.M. | I heard WHEELS | on the DRIVEWAY",
+"af_bella",
+1.05,
+0.3
+],
+[
+"c2",
+"Our trash bin was rolling up to the house. By itself.",
+"Our TRASH BIN | was ROLLING | up to the HOUSE | BY ITSELF",
+"af_bella",
+1.06,
+0.45
+],
+[
+"d1",
+"In the morning, Mister Hops was on our porch.",
+"In the MORNING | MR. HOPS | was on | our PORCH",
+"af_bella",
+1.08,
+0.25
+],
+[
+"d2",
+"Clean. His loose eye, sewn back on.",
+"CLEAN | His LOOSE EYE | SEWN BACK ON",
+"af_bella",
+1.0,
+0.45
+],
+[
+"e1",
+"Everyone here knows. If it comes back, leave it.",
+"EVERYONE | here KNOWS | If it COMES BACK | LEAVE IT",
+"af_bella",
+1.08,
+0.25
+],
+[
+"e2",
+"Because it comes back for whoever touched it last.",
+"Because it comes back | for WHOEVER | TOUCHED IT | LAST",
+"af_bella",
+1.02,
+0.3
+],
+[
+"e3",
+"The first night, it just comes home. The next night, it comes for you.",
+"The FIRST NIGHT | it just | COMES HOME | The NEXT NIGHT | it comes | FOR YOU",
+"af_bella",
+1.04,
+0.45
+],
+[
+"f1",
+"Before I could stop him, Nico hugged it.",
+"Before I could | STOP HIM | NICO | HUGGED IT",
+"af_bella",
+1.05,
+0.55
+],
+[
+"g1",
+"That night, at three, the wheels came back.",
+"That NIGHT | at THREE | the WHEELS | came BACK",
+"af_bella",
+1.02,
+0.35
+],
+[
+"m1",
+"Nico, honey. Bring Mister Hops outside.",
+"NICO HONEY | BRING MR. HOPS | OUTSIDE",
+"af_heart",
+0.86,
+0.4
+],
+[
+"g2",
+"Nico was at his window, holding it.",
+"NICO | was at his WINDOW | HOLDING IT",
+"af_bella",
+1.04,
+0.3
+],
+[
+"g3",
+"That was Mom's voice. But Mom was snoring, down the hall.",
+"That was MOM'S VOICE | But MOM | was SNORING | down the HALL",
+"af_bella",
+1.06,
+0.4
+],
+[
+"h1",
+"The bin was under his window. Its lid was open. Something long was reaching up.",
+"The BIN | was under | his WINDOW | Its LID | was OPEN | Something LONG | was REACHING UP",
+"af_bella",
+1.08,
+0.35
+],
+[
+"h2",
+"So I grabbed Mister Hops. I touched it last. And I threw him into the bin.",
+"So I GRABBED | MR. HOPS | I TOUCHED IT | LAST | And I THREW him | into | the BIN",
+"af_bella",
+1.06,
+0.35
+],
+[
+"h3",
+"The lid slammed. The bin turned. Toward my window.",
+"The LID | SLAMMED | The BIN | TURNED | Toward | MY WINDOW",
+"af_bella",
+1.0,
+0.35
+],
+[
+"h4",
+"Then it rolled back down to the street.",
+"Then it ROLLED | back down | to the STREET",
+"af_bella",
+1.06,
+0.45
+],
+[
+"i1",
+"Nico's fine. He doesn't remember.",
+"NICO'S FINE | He doesn't | REMEMBER",
+"af_bella",
+1.06,
+0.35
+],
+[
+"i2",
+"But this morning, Mister Hops was back on the porch.",
+"But this MORNING | MR. HOPS | was BACK | on the PORCH",
+"af_bella",
+1.0,
+0.5
+],
+[
+"i3",
+"Facing my window.",
+"FACING | MY WINDOW",
+"af_bella",
+0.9,
+0
+]
+]
+}

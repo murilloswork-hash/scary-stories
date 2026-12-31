@@ -43,6 +43,28 @@ Every run reads this before making a video and adds an entry after posting (see 
 - Keep the hook moving from frame 1 with the threat's face clearly visible (done in Never Finish the Song, Cover the Last One and The Stop That Isn't There).
 
 ## Log
+- 2026-12-31 NEVER Forget To Say Goodnight To The HILL (Daily Short + TikTok, Kai & Benji, user-approved script, 29.1 s / 65 s):
+  - **Numbers before this one:** the three Kai & Benji Shorts lead YouTube (1,450, 1,288 and 1,250 views, about 1.2-1.4% likes). Older non-Roblox Shorts have 97-816. So this one keeps Kai and Benji.
+  - **New this time:** a giant hill that is a head, built as one sphere with lakes for eyes. It has grass eyelids that blink, slit pupils that show up only at the blink, a mouth line that opens and a lift at the end. A village whose houses heave and the hill swells as the ground "breathes". Kai's house has a real window and a kitchen inside (the cup slides, Grandma turns the light off). Birds on a power line freeze and then fly away. A dog runs into its doghouse. A summer polaroid shows the lake he swam in. New colours: a peach-violet dusk turning into teal moonlight. New looks: Grandma and six villagers.
+  - **Reviewer found (round 1):**
+    - A hook that showed the eyes in frame 1, which spoiled the blink twist and went against visuals.md.
+    - The room still lit on "turned off the lights".
+    - Birds on the wire read as blue blobs in front of the eye close-ups.
+    - About 10 s of empty-hill shots in the TikTok and 7 s in the Short.
+    - A pole and cut-off villagers in the row shots, and Kai's head too close.
+    - Unclear who the narrator was ("my grandma" over a villager).
+    - The 8:00 PM badge coming back later, and a 3.8 s end card.
+    - All of these were fixed before posting. Round 2 found nothing blocking. The opening was then made to move more, and the row shot was reframed.
+  - **Left as minor:** the Short's 13-17 s and the TikTok's 42-44 s are still the softest stretches (lakes and photo). The flash on the lift reads a bit like a fade. The approved title says "forget", although Benji was rude on purpose.
+  - **Next time:**
+    - Never put the twist in the hook. Hook with the threat without revealing what it is.
+    - Hide or remove small props near the camera in wide shots, since they turn into blobs.
+    - When the story changes the light, change the whole frame and every later shot.
+    - Put a character in any stretch over 4 s.
+  - **Build note:**
+    - Don't overwrite mix.wav while `make.sh full` is still encoding. A truncated mix.wav with `-shortest` cut the video to 37 s.
+    - Wait for "done:" in the log before touching the build folder.
+    - The frame splices (`render.py seg` plus one ffmpeg trim/concat pass with mix.wav) worked well for four separate fixes.
 - 2026-12-30 Never Shake a Snow Globe With Your House Inside (TikTok only, night, 64.5 s):
   - **Numbers before this one:** One Too Many still has the best average watch time on TikTok (24.7 s, 13% watched to the end), and its plot runs on a number. So this one has a **SHAKES** counter that also says who did it (BY: PIA, BY: ???, BY: IT).
   - **New this time:** the same house built once and used at two sizes (`mkWorld`: full-size yard and inside the globe); a room that really shakes (swinging lamp, sliding sofa, flying plates); summer turning to snow; a giant with a shelf of other globes; a man who looks like the threat but isn't; an ending that loops into the first frame; the speaking man's mouth moves; no copy of a loved one, no window ending, no "it's you" ending.

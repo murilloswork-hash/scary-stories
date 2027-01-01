@@ -1,0 +1,399 @@
+{
+ "title": "Sign Out",
+ "song": "Recognize - PARTYNEXTDOOR ft. Drake",
+ "bpm": 59.75,
+ "voice": "af_heart",
+ "voices": {
+  "Noa": "af_kore"
+ },
+ "speed": 0.86,
+ "tail": 0,
+ "caption_out": 0.55,
+ "theme": {
+  "me": "#2f5fd0",
+  "them": "#b23a68",
+  "bg1": "#07201c",
+  "bg2": "#1f6652",
+  "screen": "#0b1a19",
+  "frame": "#d9b25a",
+  "glow": "rgba(230,190,100,.35)",
+  "hi": "#ff9dc0"
+ },
+ "cast": {
+  "You": {
+   "sk": "#96603f",
+   "ear": "#804e31",
+   "hair": "#0f0d16",
+   "hi": "#3d3a58",
+   "style": "curls",
+   "top": "#2f55c8",
+   "dk": "#1e3a92",
+   "fit": "turtle",
+   "chain": 1,
+   "freckles": 1,
+   "size": 1.0
+  },
+  "Noa": {
+   "sk": "#d39a72",
+   "ear": "#bd835c",
+   "hair": "#2a1640",
+   "hi": "#7d54b4",
+   "style": "bob",
+   "top": "#f08aa8",
+   "dk": "#c45f80",
+   "fit": "jacket",
+   "in": "#fff3ea",
+   "lashes": 1,
+   "studs": "#ffe08a",
+   "size": 0.96,
+   "hw": 0.96
+  },
+  "Abel": {
+   "sk": "#5f3b2a",
+   "ear": "#4e2f20",
+   "hair": "#d9dde8",
+   "hi": "#ffffff",
+   "style": "bald",
+   "top": "#7c2336",
+   "dk": "#561525",
+   "fit": "jacket",
+   "in": "#f5efe2",
+   "beard": 1,
+   "glasses": "#e0b95a",
+   "round": 1,
+   "hh": 1.04
+  }
+ },
+ "lines": [
+  {
+   "scene": "sign",
+   "caption": "Don't read|the other names.",
+   "say": "Don't read the other names.",
+   "beats": 4
+  },
+  {
+   "scene": "both",
+   "caption": "She has her guys.",
+   "say": "She has her guys.",
+   "beats": 2.5,
+   "lead": 0.35
+  },
+  {
+   "scene": "both2",
+   "caption": "You have your girls.",
+   "say": "You have your girls.",
+   "beats": 2.5,
+   "lead": 0.3
+  },
+  {
+   "scene": "care",
+   "caption": "You said|you don't care.",
+   "say": "You said you don't care.",
+   "beats": 5,
+   "lead": 0.7,
+   "hold": 1
+  },
+  {
+   "scene": "door",
+   "caption": "Then she opens|the door.",
+   "say": "Then she opens the door.",
+   "beats": 5,
+   "lead": 0.3,
+   "hold": 1
+  },
+  {
+   "scene": "out",
+   "caption": "Gone by five.|That's the deal.",
+   "say": "Gone by five. That's the deal.",
+   "beats": 4,
+   "lead": 0.4,
+   "hold": 1
+  },
+  {
+   "scene": "away",
+   "caption": "Three weeks away.|You keep wondering.",
+   "say": "Three weeks away. You keep wondering.",
+   "beats": 4.5,
+   "lead": 0.5,
+   "hold": 1
+  },
+  {
+   "scene": "ask",
+   "caption": "So you ask.",
+   "say": "So, you ask.",
+   "beats": 5,
+   "lead": 0.4,
+   "hold": 1
+  },
+  {
+   "scene": "tires",
+   "caption": "Back at 2 AM.|First, her snow tires.",
+   "say": "Back at two A M. First, her snow tires.",
+   "beats": 6,
+   "lead": 0.5,
+   "hold": 1,
+   "until": 3.7
+  },
+  {
+   "scene": "book",
+   "caption": "Every night,|she signed you in.",
+   "say": "Every night, she signed you in.",
+   "beats": 9,
+   "lead": 3.55,
+   "hold": 1,
+   "speed": 0.8
+  },
+  {
+   "scene": "late",
+   "caption": "\"You're late.\"",
+   "say": "You're late.",
+   "beats": 5,
+   "lead": 2.1,
+   "hold": 1,
+   "who": "Noa",
+   "speed": 0.8
+  },
+  {
+   "scene": "end",
+   "caption": "You never signed out.",
+   "say": "You never signed out.",
+   "beats": 6.5,
+   "lead": 2.3,
+   "hold": 1,
+   "speed": 0.78,
+   "until": 4.15
+  }
+ ],
+ "sfx": [
+  [
+   "sign",
+   0,
+   "boom",
+   1,
+   0.4
+  ],
+  [
+   "both",
+   0.5,
+   "pop"
+  ],
+  [
+   "both",
+   1.0,
+   "pop2"
+  ],
+  [
+   "both",
+   1.5,
+   "pop"
+  ],
+  [
+   "both2",
+   0.5,
+   "pop2"
+  ],
+  [
+   "both2",
+   1.0,
+   "pop"
+  ],
+  [
+   "both2",
+   1.5,
+   "pop2"
+  ],
+  [
+   "care",
+   0,
+   "heartbeat",
+   4,
+   0.4
+  ],
+  [
+   "care",
+   4.5,
+   "chime",
+   1,
+   0.45
+  ],
+  [
+   "door",
+   0.35,
+   "riser",
+   1.1,
+   0.7
+  ],
+  [
+   "door",
+   1.5,
+   "boom"
+  ],
+  [
+   "door",
+   1.6,
+   "whoosh"
+  ],
+  [
+   "out",
+   2.4,
+   "whoosh",
+   1,
+   0.5
+  ],
+  [
+   "away",
+   0.1,
+   "whoosh"
+  ],
+  [
+   "away",
+   2.6,
+   "heartbeat",
+   2,
+   0.35
+  ],
+  [
+   "tires",
+   1.0,
+   "thud",
+   1,
+   0.5
+  ],
+  [
+   "tires",
+   2.0,
+   "thud",
+   1,
+   0.6
+  ],
+  [
+   "tires",
+   3.0,
+   "thud",
+   1,
+   0.7
+  ],
+  [
+   "tires",
+   3.75,
+   "whoosh",
+   1,
+   0.4
+  ],
+  [
+   "late",
+   0.3,
+   "chime",
+   1,
+   0.8
+  ],
+  [
+   "late",
+   0.6,
+   "drag",
+   0.8,
+   0.25
+  ],
+  [
+   "sign",
+   1.9,
+   "whoosh",
+   1,
+   0.5
+  ],
+  [
+   "ask",
+   0.9,
+   "pop"
+  ],
+  [
+   "ask",
+   1.5,
+   "typing",
+   0.8,
+   0.5
+  ],
+  [
+   "ask",
+   2.4,
+   "chime",
+   1,
+   0.6
+  ],
+  [
+   "book",
+   1.2,
+   "drag",
+   0.5,
+   0.3
+  ],
+  [
+   "book",
+   1.75,
+   "whoosh"
+  ],
+  [
+   "book",
+   2.35,
+   "whoosh",
+   1,
+   0.8
+  ],
+  [
+   "book",
+   3.0,
+   "boom",
+   1,
+   0.9
+  ],
+  [
+   "book",
+   3.2,
+   "heartbeat",
+   3.4,
+   0.5
+  ],
+  [
+   "book",
+   7.8,
+   "typing",
+   0.8,
+   0.4
+  ],
+  [
+   "end",
+   1.05,
+   "drag",
+   0.7,
+   0.25
+  ],
+  [
+   "end",
+   1.75,
+   "chime",
+   1,
+   0.5
+  ],
+  [
+   "end",
+   2.2,
+   "boom",
+   1,
+   0.5
+  ],
+  [
+   "end",
+   3.6,
+   "typing",
+   0.9,
+   0.45
+  ],
+  [
+   "end",
+   4.6,
+   "boom",
+   1,
+   0.6
+  ]
+ ]
+}

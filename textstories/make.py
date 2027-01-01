@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""make.py STORYDIR prep|stills|full
+"""make.py STORYDIR prep|stills|full|at SECONDS
 prep   = voice each line, set timing, mix sound      stills = prep + contact sheet to look at
 full   = stills + full render + automatic checks -> <slug>.mp4 (voice + effects) and <slug>-captions-only.mp4 (effects only); no music in either"""
 import sys,os,json,shutil,subprocess,base64,wave,concurrent.futures as cf
@@ -123,6 +123,14 @@ def main():
   L,F=prep(d,b)
   open(b+'/tl.js','a').write('const CAST='+json.dumps(st.get('cast') or {})+';'+('window.THEME='+json.dumps(st['theme'])+';' if st.get('theme') else ''))
   if cmd=='prep':return
+  if cmd=='at': # make.py STORYDIR at 1.5,3,7.25 = just those seconds, side by side in at.jpg
+    from playwright.sync_api import sync_playwright
+    run(f'rm -f {b}/at_*.jpg')
+    with sync_playwright() as p:
+      br,pg=page(p,b)
+      for i,q in enumerate(sys.argv[3].split(',')): open(f'{b}/at_{i:03}.jpg','wb').write(G(pg,float(q)))
+      br.close()
+    return run(f'cd {b} && montage at_*.jpg -tile {sys.argv[4] if len(sys.argv)>4 else 5}x -geometry 400x+4+4 at.jpg')
   stills(b,L)
   if cmd!='full':return
   h=F//2

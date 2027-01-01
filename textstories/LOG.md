@@ -36,6 +36,7 @@
 | 2026-12-30 | Tell Me Later (for "Right My Wrongs", 66.5 BPM) | wife | too busy, then sorry, hopeful | You keep saying "later" while you open a restaurant; opening night, under the shared grocery list, she has a list of things to tell you. You bike home to a suitcase. Number one is "I got the job" (it was on the cake you never read), in Chicago, and she bought two tickets. You put the ringing phone face down: "Tell me everything" |
 | 2026-12-31 | Same Stars (for "Right My Wrongs" again, 66.5 BPM; the user's remake, use this one instead of Tell Me Later) | wife | guilty, drained, unresolved | She calls, he turns the phone over. "Not tonight." The same "running late" text twice. One bed tears in half. He calls her, says sorry, says he's listening. She doesn't hang up. Same sky, still apart |
 | 2026-12-31 | All of It (for "Exchange", Bryson Tiller, 80.5 BPM) | ex | longing, regret, unresolved | She gives him her whole heart; he gives her a chip of his and hides the rest behind his back. 2 AM, he prays, he ended it, eight months of nothing. He sees her happy in the snow and holds out all of it, one piece missing. She pulls the piece out from under her shirt: she kept it. She holds it a breath from the gap, then draws back |
+| 2026-12-31 | Sign Out (for "Recognize", PARTYNEXTDOOR ft. Drake, 59.75 BPM, the song is 119 to 119.5) | someone you see with no labels | jealous but denying it, then wanted, satisfying | You sign her building's visitor book under other guys' names and always sign out by five. Three weeks abroad, you ask who's been over: "read the book". You put snow tires on her car at 2 AM, then open it: she wrote your name in every night, nobody else's. You sign in at 2:31, and in the morning she writes "stay" in your OUT box |
 
 ## Improvements
 | Date | What changed | Why |
@@ -53,13 +54,13 @@
 | 2026-12-30 | The characters talk: each has their own voice, and their mouths follow the real audio (`who`, `parts`, `voices` in story.json, `lip(NOW,name)` in scenes.js); eyes can look at each other (`look`); the ending goes back to both faces | Log idea (a real conversation) and the last review (never see "you" react). Reviewer scores for the ending: 7, 7, 7.5, then 8 after rebuilds; hook 7. Watching at 10 frames a second caught a mouth out of sync, now fixed |
 | 2026-12-31 | Song first: 11 short lines instead of 19, captions that leave after the voice, stars, lights and phone glow that pulse on the beat, tired eyes and a head that sinks (`tired`, `droop`, `tear`), feelings drawn as pictures (a bed tearing in half, a photo that won't go back together) | User asked for videos that express the song more. Reviewer: expresses the song 6, then 7, then 8; ending 6, 6, 7, then a last look was added on their advice and not re-rated; hook 7.5 |
 | 2026-12-31 | Faces change slowly from one feeling to another (`feel(e,[[0,'happy'],[2,'hurt']])` in engine.js, 14 feelings, `nb:1` stops blinks on big moments); people have hips and legs in chest-up shots instead of a straight pillar; close-up hands with real cuffs; one object (the chipped heart) carries the whole plot | Last review said faces snapped in one frame. Reviewer scores, first build then rebuild: expresses the song 8 then 9, ending 7.5 then 8.5, hook 7.5 then 8, clear with sound off 8 then 9. A bigger chip in the first shot, cup shadows, headphone band and phone position were fixed after that and not re-rated |
+| 2026-12-31 | The camera travels between scenes instead of cutting (`window.MOVE={scene:'up'|'down'|'left'|'right'|'in'}` in scenes.js), and handwriting that writes itself (`ink()` in engine.js, one color and hand per person), so a visitor book carries the whole plot; `make.py DIR at 1.5,3,7` renders just those seconds | Log ideas (slide and zoom transitions, render single seconds). Reviewer scores, first build then rebuild: expresses the song 8 then 8.5, ending 6.5 then 8, hook 7.5 both times, clear with sound off 8 then 9. A tighter last shot on "stay", the trousers in the phone shot and a shorter hotel scene were changed after that and not re-rated |
 
 ## Ideas not done yet
 - Test a different opening line for the same story
 - Reviewer: both people wear one outfit across months; try a change of clothes in flashbacks
 - Reviewer: the last 4 seconds of Broom Guy stay on one wide shot; try cutting to a face on the final turn
 - Check that the other person knows enough for their reaction to make sense (Nia's first version didn't)
-- Slide and zoom transitions between scenes
 - New places: bus, school hallway, bedroom, front door, restaurant
 - A stronger moving opening shot in the first second
 - More body types, hair and outfits
@@ -75,4 +76,7 @@
 - Reviewer: two people talking in one wide shot is weak and needs `who` on both of them; cut to a single of each, with a small action before the line (the headphones coming off scored best)
 - Used up now: the chipped heart and the missing piece, the cup game, the view from behind him, praying at the window, months scrolling in a text thread, headphones and snow, the Ferris wheel
 - The last three endings are all unresolved couples: make the next one funny, petty or satisfying if the song allows, and use someone other than a partner or ex
-- Small shell helpers worth adding to make.py: render a list of single seconds without the full build
+- Used up now: the visitor book, names written in different inks, cardboard people, names blown away at a door, the tail of a signature pulled by a plane, the tire change, the elevator, the tear-off calendar flashback, a word written in an empty box
+- Flashbacks need their own color, different clothes and a date on screen, or they read as the present (first build of Sign Out got this wrong)
+- Reviewer: the seconds right after the hook still sag (about 0:02.6 to 0:04); give the second shot a line or a bigger action
+- People inside a doorway or elevator need full bodies (`folk`), not waist-up

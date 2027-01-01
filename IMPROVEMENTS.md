@@ -43,6 +43,44 @@ Every run reads this before making a video and adds an entry after posting (see 
 - Keep the hook moving from frame 1 with the threat's face clearly visible (done in Never Finish the Song, Cover the Last One and The Stop That Isn't There).
 
 ## Log
+- 2026-12-31 Never End Hide and Seek While Someone's Still Hiding (TikTok only, evening, 75 s):
+  - **Numbers before this one:** on TikTok, One Too Many (24.2 s average, 12.6% to the end) and Snow Globe (18.4 s, 14.3% to the end, the best full-watch rate) lead. Both have a number the viewer tracks, and Snow Globe's ending loops into its first frame. Toy Comes Back was lowest (10.6 s). So this one has a **SEEKER / HIDING** game tracker and an ending that returns to the hook image (the grin in the cracked clock door).
+  - **New this time:**
+    - A clue the viewer can catch by ear: the monster counts to ten and skips a number, and the fake Grandpa voice skips the same one.
+    - Each spoken number is its own line, so captions, glitches and cuts land exactly on the word.
+    - New sets: a farmhouse front room with a grandfather clock (the glass door opens, the pendulum stops and starts by itself, the face glows), the pantry seen from inside (jar shelves, light slit and feet shadows under the door), the farm in a storm with rain and lightning.
+    - New looks: Tess, Ollie (dino pyjamas), Grandpa (glasses, mustache, suspenders, dust after the night), the Hider.
+    - New colours: amber lamplight, storm blue with lightning, gold sunrise.
+    - No mouth-covering, no "it's you" ending, no "relative is wrong next morning" ending.
+  - **Reviewer found (round 1):**
+    - The cellar wasn't shown, and the "covered in dust" Grandpa looked clean.
+    - Grandpa leaving the kids alone and "it's hiding again" had no reason. Fixed with two lines: "I'll lead it away" and "at sunrise, it has to hide again".
+    - Skipping *seven* echoed Never Finish the Song (seven notes). Changed to skipping four.
+    - The monster was shown on the fake count before the "it skipped" line. It is now revealed on that line.
+    - Other fixes: a blown-out slit shot, close-ups with captions on mouths, Grandpa's face going dark at lights-out, a from-behind run shot where his white hair read as the monster, the pendulum clipping through the monster's head, and a late tracker switch.
+    - All fixed before posting.
+  - **Found by the run itself:**
+    - The camera started inside Ollie's head (a grey frame) in the pantry doorway shot.
+    - Helper fingers read as stripes across the face and were removed.
+    - The monster's head poked through the clock's side wall.
+    - Stings on the key words ("EIGHT", later "SIX") pushed the voice under 5 dB.
+    - 4.5 s of the clock with no character. Ollie now walks to it.
+  - **Left as minor (round 2):**
+    - The cellar hatch barely reads.
+    - The dust patches look like flat grey rectangles.
+    - Sunrise dust motes look a bit like indoor snow.
+    - Low-motion holds at 38-41 s, 53 s and 58-59 s.
+    - A slow last 4 s.
+  - **Next time:**
+    - Check every shot's first frame for a camera inside a character. Small characters, like Ollie at scale .72, are easy to miss.
+    - Build dirt or dust as small translucent specks, not boxes.
+    - Make floor openings obvious: a lit edge, a ladder and the lid in view.
+    - Give the last 4 s a movement (a head turn or a grin widening).
+    - Compare this video's watch time with One Too Many to see whether the counting clue helps.
+  - **Build note:**
+    - The engine already defines `F` (font), `fill`, `dark`, `slit` and `slH`. Don't reuse those names for scenes or helpers.
+    - Single-word lines are about 0.65-0.9 s each in the MON voice.
+    - To check voice against effects, patch `sfx.finish` to save `F*.42+bed*duck` and the voice, then compare them at 300-4000 Hz for each line.
 - 2026-12-31 NEVER Forget To Say Goodnight To The HILL (Daily Short + TikTok, Kai & Benji, user-approved script, 29.1 s / 65 s):
   - **Numbers before this one:** the three Kai & Benji Shorts lead YouTube (1,450, 1,288 and 1,250 views, about 1.2-1.4% likes). Older non-Roblox Shorts have 97-816. So this one keeps Kai and Benji.
   - **New this time:** a giant hill that is a head, built as one sphere with lakes for eyes. It has grass eyelids that blink, slit pupils that show up only at the blink, a mouth line that opens and a lift at the end. A village whose houses heave and the hill swells as the ground "breathes". Kai's house has a real window and a kitchen inside (the cup slides, Grandma turns the light off). Birds on a power line freeze and then fly away. A dog runs into its doghouse. A summer polaroid shows the lake he swam in. New colours: a peach-violet dusk turning into teal moonlight. New looks: Grandma and six villagers.

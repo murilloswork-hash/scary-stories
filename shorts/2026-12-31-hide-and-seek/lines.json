@@ -1,0 +1,261 @@
+{
+ "tail": 3.2,
+ "lines": [
+  [
+   "a1",
+   "Never end hide and seek while someone's still hiding.",
+   "NEVER END | HIDE AND SEEK | while SOMEONE'S | STILL HIDING",
+   "af_bella",
+   0.86,
+   0.3
+  ],
+  [
+   "a2",
+   "Because whoever's still hiding gets to seek.",
+   "Because WHOEVER'S | STILL HIDING | GETS TO SEEK",
+   "af_bella",
+   0.86,
+   0.45
+  ],
+  [
+   "b1",
+   "It was storming at Grandpa's farm. Grandpa was it.",
+   "It was STORMING | at GRANDPA'S FARM | GRANDPA | was IT",
+   "af_bella",
+   0.92,
+   0.25
+  ],
+  [
+   "b2",
+   "He found me fast. And my little brother Ollie, in the laundry basket.",
+   "He FOUND ME | FAST | And my | little brother OLLIE | in the | LAUNDRY BASKET",
+   "af_bella",
+   0.95,
+   0.35
+  ],
+  [
+   "c1",
+   "Then something knocked. From inside the grandfather clock.",
+   "Then SOMETHING | KNOCKED | From INSIDE | the GRANDFATHER | CLOCK",
+   "af_bella",
+   0.88,
+   1.15
+  ],
+  [
+   "g1",
+   "Let it hide. Nobody says the game is over.",
+   "LET IT HIDE | NOBODY SAYS | the GAME | is OVER",
+   "am_michael",
+   0.9,
+   0.35
+  ],
+  [
+   "c3",
+   "But Ollie is six. He yelled, game over! You win!",
+   "But OLLIE | is SIX | He YELLED | GAME OVER! | YOU WIN!",
+   "af_bella",
+   0.97,
+   0.3
+  ],
+  [
+   "d1",
+   "The lights went out. And the clock started counting.",
+   "The LIGHTS | WENT OUT | And the CLOCK | started COUNTING",
+   "af_bella",
+   0.9,
+   0.3
+  ],
+  [
+   "m1_1",
+   "One.",
+   "ONE",
+   "MON",
+   1.1,
+   0.06
+  ],
+  [
+   "m1_2",
+   "Two.",
+   "TWO",
+   "MON",
+   1.1,
+   0.06
+  ],
+  [
+   "m1_3",
+   "Three.",
+   "THREE",
+   "MON",
+   1.1,
+   0.06
+  ],
+  [
+   "m1_5",
+   "Five.",
+   "FIVE",
+   "MON",
+   1.1,
+   0.06
+  ],
+  [
+   "m1_6",
+   "Six.",
+   "SIX",
+   "MON",
+   1.1,
+   0.06
+  ],
+  [
+   "m1_7",
+   "Seven.",
+   "SEVEN",
+   "MON",
+   1.1,
+   0.06
+  ],
+  [
+   "m1_8",
+   "Eight.",
+   "EIGHT",
+   "MON",
+   1.1,
+   0.06
+  ],
+  [
+   "m1_9",
+   "Nine.",
+   "NINE",
+   "MON",
+   1.1,
+   0.06
+  ],
+  [
+   "m1_10",
+   "Ten.",
+   "TEN",
+   "MON",
+   1.1,
+   0.4
+  ],
+  [
+   "e1",
+   "Grandpa pushed us into the pantry.",
+   "Grandpa PUSHED US | into the PANTRY",
+   "af_bella",
+   0.95,
+   0.2
+  ],
+  [
+   "g2",
+   "Stay here. I'll lead it away. When it's safe, I'll count to ten.",
+   "STAY HERE | I'll LEAD IT | AWAY | When it's SAFE | I'll COUNT | to TEN",
+   "am_michael",
+   0.9,
+   0.35
+  ],
+  [
+   "f1",
+   "All night, something walked the house. It tried every door.",
+   "ALL NIGHT | something WALKED | the HOUSE | It TRIED | EVERY DOOR",
+   "af_bella",
+   0.9,
+   0.5
+  ],
+  [
+   "g3",
+   "It's safe now.",
+   "It's SAFE NOW",
+   "am_michael",
+   0.86,
+   0.3
+  ],
+  [
+   "g3_1",
+   "One.",
+   "ONE",
+   "am_michael",
+   1.0,
+   0.1
+  ],
+  [
+   "g3_2",
+   "Two.",
+   "TWO",
+   "am_michael",
+   1.0,
+   0.1
+  ],
+  [
+   "g3_3",
+   "Three.",
+   "THREE",
+   "am_michael",
+   1.0,
+   0.1
+  ],
+  [
+   "g3_5",
+   "Five.",
+   "FIVE",
+   "am_michael",
+   1.0,
+   0.5
+  ],
+  [
+   "h1",
+   "It skipped four. Just like the clock.",
+   "It SKIPPED | FOUR | Just like | the CLOCK",
+   "af_bella",
+   0.86,
+   0.3
+  ],
+  [
+   "h2",
+   "Ollie reached for the door. I pulled him back.",
+   "OLLIE | REACHED | for the DOOR | I PULLED | HIM BACK",
+   "af_bella",
+   0.92,
+   0.6
+  ],
+  [
+   "i1",
+   "At sunrise, the door opened. Grandpa, covered in dust.",
+   "At SUNRISE | the DOOR OPENED | GRANDPA | covered in DUST",
+   "af_bella",
+   0.92,
+   0.25
+  ],
+  [
+   "g4",
+   "Four, five, six, seven, eight, nine, ten.",
+   "FOUR | FIVE | SIX | SEVEN | EIGHT | NINE | TEN",
+   "am_michael",
+   0.95,
+   0.3
+  ],
+  [
+   "i2",
+   "He'd hidden in the cellar all night.",
+   "He'd HIDDEN | in the CELLAR | ALL NIGHT",
+   "af_bella",
+   0.92,
+   0.35
+  ],
+  [
+   "j1",
+   "He says at sunrise, it has to hide again. Somewhere in the house.",
+   "He says | at SUNRISE | it HAS TO | HIDE AGAIN | SOMEWHERE | in the HOUSE",
+   "af_bella",
+   0.88,
+   0.4
+  ],
+  [
+   "j2",
+   "And Ollie keeps asking to play again.",
+   "And OLLIE | keeps ASKING | to PLAY AGAIN",
+   "af_bella",
+   0.84,
+   0
+  ]
+ ]
+}

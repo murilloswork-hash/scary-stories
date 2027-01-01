@@ -1,0 +1,449 @@
+{
+ "title": "Spot the Difference",
+ "song": "Y.D.L.R. - Tory Lanez",
+ "bpm": 75,
+ "voice": "af_heart",
+ "voices": {
+  "Ines": "af_bella"
+ },
+ "speed": 0.86,
+ "tail": 0,
+ "caption_out": 0.55,
+ "theme": {
+  "me": "#3b62a8",
+  "them": "#4d5468",
+  "bg1": "#0a1020",
+  "bg2": "#2b3d5e",
+  "screen": "#0c1120",
+  "frame": "#8b9bb8",
+  "glow": "rgba(150,180,230,.3)",
+  "hi": "#ffe45c"
+ },
+ "cast": {
+  "You": {
+   "sk": "#7d4e34",
+   "ear": "#693f29",
+   "hair": "#17121c",
+   "hi": "#4a3f5c",
+   "style": "locs",
+   "top": "#8fa3b8",
+   "dk": "#64798f",
+   "fit": "hoodie",
+   "studs": "#e8eef8",
+   "size": 1.0
+  },
+  "Ines": {
+   "sk": "#e6b48c",
+   "ear": "#cf9b74",
+   "hair": "#5a2d1c",
+   "hi": "#94553a",
+   "style": "long",
+   "top": "#f4c430",
+   "dk": "#c4961c",
+   "fit": "jacket",
+   "in": "#fdf6e6",
+   "band": "#f4c430",
+   "lashes": 1,
+   "freckles": 1,
+   "size": 0.94,
+   "hw": 0.95
+  },
+  "Wes": {
+   "sk": "#eac39a",
+   "ear": "#d3a87e",
+   "hair": "#14131f",
+   "hi": "#43415c",
+   "style": "swoop",
+   "top": "#3e8f6d",
+   "dk": "#2b6a4f",
+   "fit": "jacket",
+   "in": "#efe7d6",
+   "glasses": "#2a2a3a",
+   "round": 1,
+   "size": 1.03,
+   "hh": 1.03
+  }
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "caption": "What's wrong|with this picture?",
+   "say": "What's wrong with this picture?",
+   "beats": 4
+  },
+  {
+   "scene": "pings",
+   "caption": "Everybody keeps|sending them.",
+   "say": "Everybody keeps sending them.",
+   "beats": 5,
+   "lead": 0.5
+  },
+  {
+   "scene": "new",
+   "caption": "Her.|And somebody new.",
+   "say": "Her. And somebody new.",
+   "beats": 4,
+   "lead": 0.3
+  },
+  {
+   "scene": "off",
+   "caption": "Something's off.|It has to be.",
+   "say": "Something's off. It has to be.",
+   "beats": 4,
+   "lead": 0.3
+  },
+  {
+   "scene": "wet",
+   "caption": "He's soaked.",
+   "say": "He's soaked.",
+   "beats": 5,
+   "lead": 0.7,
+   "hold": 1
+  },
+  {
+   "scene": "coat",
+   "caption": "It's freezing.|Where's his jacket?",
+   "say": "It's freezing. Where's his jacket?",
+   "beats": 5,
+   "lead": 0.35
+  },
+  {
+   "scene": "phone",
+   "caption": "No phone out.|Who does that?",
+   "say": "No phone out. Who does that?",
+   "beats": 5,
+   "lead": 0.4
+  },
+  {
+   "scene": "chest",
+   "caption": "It won't stay|in your chest.",
+   "say": "It won't stay in your chest.",
+   "beats": 6,
+   "lead": 0.9,
+   "hold": 1
+  },
+  {
+   "scene": "fights",
+   "caption": "You'd even take|the fights back.",
+   "say": "You'd even take the fights back.",
+   "beats": 5,
+   "lead": 0.45,
+   "hold": 1
+  },
+  {
+   "scene": "text",
+   "caption": "So you text her.",
+   "say": "So, you text her.",
+   "beats": 3.5,
+   "lead": 0.3
+  },
+  {
+   "scene": "reply",
+   "caption": "\"About what?\"",
+   "say": "About what?",
+   "who": "Ines",
+   "speed": 0.85,
+   "beats": 3.5,
+   "lead": 0.3,
+   "hold": 1,
+   "until": 1.5
+  },
+  {
+   "scene": "proof",
+   "caption": "You look for|a better one.",
+   "say": "You look for a better one.",
+   "beats": 11,
+   "lead": 0.2
+  },
+  {
+   "scene": "there",
+   "caption": "There it is.",
+   "say": "There it is.",
+   "beats": 5,
+   "lead": 2.15,
+   "hold": 1,
+   "speed": 0.78
+  },
+  {
+   "scene": "end",
+   "caption": "You circle him|anyway.",
+   "say": "You circle him anyway.",
+   "beats": 9,
+   "lead": 3.95,
+   "hold": 1,
+   "speed": 0.8
+  }
+ ],
+ "sfx": [
+  [
+   "hook",
+   0,
+   "boom",
+   1,
+   0.4
+  ],
+  [
+   "hook",
+   0.1,
+   "drag",
+   1.0,
+   0.25
+  ],
+  [
+   "pings",
+   0.1,
+   "buzz",
+   1,
+   0.6
+  ],
+  [
+   "pings",
+   0.8,
+   "pop"
+  ],
+  [
+   "pings",
+   1.5,
+   "pop2"
+  ],
+  [
+   "pings",
+   2.2,
+   "pop"
+  ],
+  [
+   "pings",
+   2.9,
+   "chime",
+   1,
+   0.5
+  ],
+  [
+   "new",
+   0,
+   "whoosh",
+   1,
+   0.5
+  ],
+  [
+   "off",
+   1.9,
+   "heartbeat",
+   1.2,
+   0.35
+  ],
+  [
+   "wet",
+   0.15,
+   "drag",
+   0.6,
+   0.25
+  ],
+  [
+   "wet",
+   0,
+   "rain",
+   4,
+   0.9
+  ],
+  [
+   "wet",
+   2.0,
+   "whoosh",
+   1,
+   0.6
+  ],
+  [
+   "coat",
+   1.7,
+   "drag",
+   0.6,
+   0.25
+  ],
+  [
+   "coat",
+   2.6,
+   "whoosh",
+   1,
+   0.6
+  ],
+  [
+   "phone",
+   0.3,
+   "drag",
+   0.6,
+   0.25
+  ],
+  [
+   "phone",
+   2.5,
+   "whoosh",
+   1,
+   0.6
+  ],
+  [
+   "phone",
+   2.6,
+   "riser",
+   1.4,
+   0.9
+  ],
+  [
+   "chest",
+   0,
+   "boom"
+  ],
+  [
+   "chest",
+   0.1,
+   "heartbeat",
+   4.4,
+   0.5
+  ],
+  [
+   "chest",
+   1.2,
+   "drag",
+   3.2,
+   0.3
+  ],
+  [
+   "fights",
+   0,
+   "whoosh",
+   1,
+   0.6
+  ],
+  [
+   "text",
+   0.7,
+   "typing",
+   0.7,
+   0.6
+  ],
+  [
+   "text",
+   1.5,
+   "pop"
+  ],
+  [
+   "reply",
+   0.15,
+   "pop2"
+  ],
+  [
+   "fights",
+   2.8,
+   "thud",
+   1,
+   0.5
+  ],
+  [
+   "proof",
+   0.1,
+   "typing",
+   1.3,
+   0.3
+  ],
+  [
+   "proof",
+   1.6,
+   "whoosh"
+  ],
+  [
+   "proof",
+   2.95,
+   "thud"
+  ],
+  [
+   "proof",
+   4.55,
+   "thud"
+  ],
+  [
+   "proof",
+   6.15,
+   "thud"
+  ],
+  [
+   "proof",
+   2.5,
+   "drag",
+   0.5,
+   0.2
+  ],
+  [
+   "proof",
+   4.1,
+   "drag",
+   0.5,
+   0.2
+  ],
+  [
+   "proof",
+   5.7,
+   "drag",
+   0.5,
+   0.2
+  ],
+  [
+   "there",
+   0.5,
+   "drag",
+   1.4,
+   0.25
+  ],
+  [
+   "there",
+   0.5,
+   "riser",
+   1.5,
+   0.8
+  ],
+  [
+   "there",
+   2.0,
+   "boom"
+  ],
+  [
+   "end",
+   0,
+   "heartbeat",
+   1.6,
+   0.5
+  ],
+  [
+   "end",
+   2.42,
+   "pop2"
+  ],
+  [
+   "end",
+   2.5,
+   "whoosh",
+   1,
+   0.7
+  ],
+  [
+   "end",
+   3.6,
+   "whoosh",
+   1,
+   0.8
+  ],
+  [
+   "end",
+   3.7,
+   "drag",
+   2.4,
+   0.4
+  ],
+  [
+   "end",
+   6.2,
+   "boom",
+   1,
+   0.9
+  ]
+ ]
+}

@@ -32,6 +32,9 @@ Every run reads this before making a video and adds an entry after posting (see 
 
 - Two characters' inner arms sharing the same space (they merge into one lump). Stand them at least 4.2 units apart at full size, or keep the inner arms straight down.
 - Furniture or a key prop that disappears between two shots of the same room. Keep the table and prop where they were and move the camera.
+- Blinking with the smiling `blink` face while a character is scared or crying. Make a blink for each mood (`hblink`, `wblink` in When the Clock Says 11:60).
+- Loose particles (confetti, dust) that land on a face, an eye or an awkward spot on a body in a held close-up. Clear them from the subject's area, and fade them near the lens.
+- Calling `stroke()` after drawing teeth inside a clip: it outlines the last tooth and leaves a stray mark. Draw the mouth path again first.
 
 ## Open ideas to try
 - Put a character in more of the shots in the middle of the video. Four empty-set shots in a row felt slow (Lifeguard, 31–35 s).
@@ -43,6 +46,24 @@ Every run reads this before making a video and adds an entry after posting (see 
 - Keep the hook moving from frame 1 with the threat's face clearly visible (done in Never Finish the Song, Cover the Last One and The Stop That Isn't There).
 
 ## Log
+- 2026-12-31 When the Clock Says 11:60, Don't Move (TikTok only, night, 73 s):
+  - **Numbers before this one:** One Too Many (24.2 s average, 12.6% to the end) and Snow Globe (18.4 s, 14.3%) still lead on TikTok; Goodnight Hill is at 16.6 s. Hide and Seek had 4.4 s after about 2 hours and only 58 views, too early to judge. So the number that carries the plot is the headline itself: a clock that goes past 11:59:59.
+  - **New this time:**
+    - A story for the day it is posted (New Year's Eve).
+    - A monster that isn't a pale face: a balloon head on a string, with a party horn that unrolls at the camera in the first second.
+    - A clue the viewer can see: the confetti and fireworks stay frozen during the fake "Happy New Year", and the clock still says 11:60.
+    - Real party music that stops dead at 11:60, a layered crowd chant made from eight voices, and balloon squeaks.
+    - New set: a city rooftop with a giant clock, string lights and fireworks. New looks: Ruby, Gus, Uncle Ray, six guests. Violet party colours against frozen teal.
+  - **Reviewer found (two rounds, nothing blocking):**
+    - Round 1: the clock overlay over the monster's eyes; the end card over Gus's face; a smiling blink on a crying face; a stray tooth outline on the monster's cheek; no reason why it didn't take them; a slow party setup at 7-9 s; an unclear cup.
+    - Round 2: a confetti piece in an awkward spot on Uncle Ray; the horn poking through a guest.
+    - All fixed before posting.
+  - **Left as minor:** captions touch Gus's mouth at 36.8, 38.2 and 46 s; Ray's raised arms look a little detached at 56-59 s; the horn meets Ruby's temple rather than her nose at 40.5 s; 29-31 s is the quietest stretch; the ending (everyone else is moving) is close to Don't Answer Twice.
+  - **Next time:** no little brother, no fake all-clear and no frozen time for a few videos (two stories in a row used a sibling and a fake "it's safe"). Aim for 62-66 s. Leave the top 400 px empty when placing a tall monster.
+  - **Build note:**
+    - Voices took about 3 minutes and a full render about 15 on this machine. Run `prep` in the background too.
+    - Crowd voices are cached in `crowd.npz` in the build folder.
+    - Segment fixes: p1 holds the first half of the frames, so subtract its length for frames in p2.
 - 2026-12-31 Never End Hide and Seek While Someone's Still Hiding (TikTok only, evening, 75 s):
   - **Numbers before this one:** on TikTok, One Too Many (24.2 s average, 12.6% to the end) and Snow Globe (18.4 s, 14.3% to the end, the best full-watch rate) lead. Both have a number the viewer tracks, and Snow Globe's ending loops into its first frame. Toy Comes Back was lowest (10.6 s). So this one has a **SEEKER / HIDING** game tracker and an ending that returns to the hook image (the grin in the cracked clock door).
   - **New this time:**

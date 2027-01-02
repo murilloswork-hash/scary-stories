@@ -46,6 +46,39 @@ Every run reads this before making a video and adds an entry after posting (see 
 - Keep the hook moving from frame 1 with the threat's face clearly visible (done in Never Finish the Song, Cover the Last One and The Stop That Isn't There).
 
 ## Log
+- 2027-01-01 Never Sit in the Extra Chair on New Year's Night (TikTok only, evening, 64 s):
+  - **Numbers before this one:** on TikTok, When the Clock Says 11:60 leads the recent videos (279 views, 20.3 s average, 20.8% watched to the end), with One Too Many (24.1 s) still the best average. Hide and Seek was lowest (8.4 s). 11:60 was made for its day and had a clue in the headline, so this one is made for New Year's night too, with a tracker that tells the twist.
+  - **New this time:**
+    - A seating-chart overlay whose names change with the story: GUEST becomes DAD, Dad's seat turns to ??? and then IT, and DAD comes back in the guest seat at the end.
+    - Place cards on the table that change too (Dad's goes blank, GUEST becomes DAD).
+    - A monster with a cracked china plate for a face (a flat `CircleGeometry` face on a disc), foreshadowed by the face plates in the china hutch.
+    - Candles that lean toward the threat, a real parent fading out (`op`), a walk-out into the snow, and dawn colours (the window and outside swap to a dawn texture).
+    - An original music box playing the traditional Auld Lang Syne, slowing and going flat at the end.
+    - The ending isn't a window, a follow-home, an "it's you" or a next-morning swap: the guest chair slides out by itself, and the camera pans to the thing, which grins.
+    - New set (dining room with a front door, a hutch and a chandelier); new looks: Lena (braids), Nana, Mom, Dad (zigzag sweater), the Guest.
+  - **Reviewer found (round 1, fixed before posting):**
+    - The chart went back to DAD after the thing took the seat.
+    - The camera sat inside Lena's chair in the chair-slide shot.
+    - "See you next year" contradicted "for the whole year". Now "See you at breakfast, kiddo."
+    - The rule never said the sitter becomes the guest. Line added: "And you become the guest."
+    - Dad's raised arm covered his mouth.
+    - The candle lean was too weak, Dad was missing from the wide shot, snow blew in before the door opened, and the ending was static.
+  - **Left as minor (round 2):**
+    - Ghost Dad barely shows in the dawn wide shot.
+    - The ghost's waving arm looks detached.
+    - Only one candle is in the "every candle" shot.
+    - No phone is seen for the photo.
+    - Slow stretches at 2.4-4.6 s, 8-10 s and 28-30 s.
+    - The hook shows the thing in a suit in the guest chair, not in Dad's sweater.
+    - "A relative replaced while Mom can't tell" is close to Lifeguard.
+  - **Next time:**
+    - Cameras for vertical close-ups: the frame is narrow, so stay about 8 units from a seated face at fov 44. Aim about 0.35 below the face, or the face drops into the captions. Check the first still of every shot for the camera sitting inside a seated character or their chair.
+    - A fading (transparent) character needs every part in `s.mats`, including extras like sweater bands. Keep a raised arm low or joined at the shoulder.
+    - When the narration says "every", show all of them.
+    - No "replaced relative" for a few videos.
+  - **Build note:**
+    - Engine names `hemi`, `key` and `rim` already exist. Rename scene lights (e.g. `hemiX`).
+    - Changing two lines meant new voices (about 2.5 minutes) and a full render (about 13 minutes). It was still quicker than splicing segments, because every later timing moved.
 - 2026-12-31 When the Clock Says 11:60, Don't Move (TikTok only, night, 73 s):
   - **Numbers before this one:** One Too Many (24.2 s average, 12.6% to the end) and Snow Globe (18.4 s, 14.3%) still lead on TikTok; Goodnight Hill is at 16.6 s. Hide and Seek had 4.4 s after about 2 hours and only 58 views, too early to judge. So the number that carries the plot is the headline itself: a clock that goes past 11:59:59.
   - **New this time:**

@@ -46,6 +46,18 @@ Every run reads this before making a video and adds an entry after posting (see 
 - Keep the hook moving from frame 1 with the threat's face clearly visible (done in Never Finish the Song, Cover the Last One and The Stop That Isn't There).
 
 ## Log
+- 2027-01-01 If the Little Man in the Crosswalk Light Runs, RUN (TikTok only, night, 69.7 s):
+  - **Numbers before this one:** One Too Many (24.1 s average) and When the Clock Says 11:60 (20.3 s, 20.8% watched to the end, 279 views) lead on TikTok. Extra Chair had 16.1 s after about 2 hours. Both leaders have a number that carries the plot, so this one is a crosswalk countdown with a little man who acts out the danger.
+  - **New this time:**
+    - A wet road that really mirrors the scene (three.js `Reflector` with a puddle and ripple shader, `wet` in shots.js), rain streaks, ripples and splashes.
+    - A working LED signal (`cell`, `drawMan`): the same drawing is on the 3D signal and on the tracker, so they can't disagree.
+    - A monster made of red LED dots with a floating head, who climbs out of the signal and is pulled back in.
+    - Clues: the red man is out of breath; the red box stays empty while he is out.
+    - A best friend instead of a sibling, no replaced relative, and an ending that moves until the last frame.
+  - **Reviewer found (round 1, all fixed before posting):** Remy waited for green right after we learn green is the dangerous time (Juno now begs him to leave it); the climb-out went by too fast; the black monster and the red man read as two creatures (he now glows red as he is pulled in); a featureless head for a quarter second at 3.5 s; he stood edge-on and looked like a pole in the last shot; red WAIT on a red body.
+  - **Left as minor (round 2):** the raised arm brushes his head at 59 s; his head looks like a puck when he looks up (56.5 s); the blackout is nearly still at 47-49 s; "every light in town" shows only two or three signals; softest stretches are 6.8-11 s and 24-31 s.
+  - **Next time:** put a face, not backs of heads, in the "where we are" shot. When the story explains a rule, check that the next thing a character does makes sense under it. Aim for 62-66 s. No crossing, countdown or power cut for a few videos.
+  - **Build note:** hide the buildings behind the camera (`facs`) so the camera can back up. Keep tall monsters leaning forward about .5 so the head stays under the tracker. Reflections cost little: a full render took under 13 minutes.
 - 2027-01-01 The Harrow Ledge Light (Friday episode, 5:51; not posted: Windsor's daily YouTube upload capacity was used up):
   - **Numbers before this one:** the last five full episodes had 0-7 views each while rule-first Shorts had 100-1,450. So the title and hook lead with the rule's payoff (the horn answering) instead of a place name.
   - **New this time:** a foghorn sound (`!horn` close, `!hornfar` the answer from far out in the fog) in sfx.py; a misunderstood rule ("the light" meant any light); the threat rising into the window as an animation; a lighthouse set with a beam, horn house, lamp room with a lens, keeper's kitchen; sea-green and lamp-amber colours.

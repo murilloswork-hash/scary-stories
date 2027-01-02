@@ -61,6 +61,13 @@ def prep(d,b):
     elif kd=='thud': q=T(.25);add(o,at,np.sin(2*np.pi*np.cumsum(60+120*np.exp(-q*40))/S)*np.exp(-q*22),.6)
     elif kd=='knock': q=T(.22);add(o,at,(np.sin(2*np.pi*np.cumsum(150+160*np.exp(-q*60))/S)*np.exp(-q*30)+.5*fl(rg.normal(size=len(q)),900,'low')*np.exp(-q*70)),.6)
     elif kd=='drag': q=T(dur);add(o,at,fl(fl(rg.normal(size=len(q)),110,'high'),520,'low')*(.55+.45*np.sin(2*np.pi*7*q)*np.sin(2*np.pi*1.7*q))*np.clip(q*8,0,1)*np.clip((dur-q)*8,0,1),.5)
+    elif kd=='scrub': # a brush going back and forth, two strokes a beat (length in seconds)
+      st2=(60/bpm if bpm else .7)/2;z=at;up=0
+      while z<at+dur-.05: q=T(st2*.8);add(o,z,fl(fl(rg.normal(size=len(q)),1500 if up else 1100,'high'),6500 if up else 4800,'low')*np.sin(np.pi*q/(st2*.8))**1.4,.17);z+=st2;up^=1
+    elif kd=='drip': q=T(.16);add(o,at,np.sin(2*np.pi*np.cumsum(900+1500*q/.16)/S)*np.exp(-q*26),.3)
+    elif kd=='tap': q=T(dur);add(o,at,fl(fl(rg.normal(size=len(q)),400,'high'),3200,'low')*(.8+.2*np.sin(2*np.pi*9*q))*np.clip(q*6,0,1)*np.clip((dur-q)*12,0,1),.09)
+    elif kd=='clink':
+      for f in (2100,3350,5200): q=T(.5);add(o,at,np.sin(2*np.pi*f*q)*np.exp(-q*14),.1)
     elif kd=='ring':
       for z in(0,1.4): q=T(.85);add(o,at+z,(np.sin(2*np.pi*440*q)+np.sin(2*np.pi*480*q))*np.clip(q*60,0,1)*np.clip((.85-q)*60,0,1),.05)
     elif kd=='rain': q=T(dur);add(o,at,fl(fl(rg.normal(size=len(q)),700,'high'),6000,'low')*np.clip(q*4,0,1)*np.clip((dur-q)*4,0,1),.035)

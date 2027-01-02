@@ -1,0 +1,23 @@
+{"tail":3.4,"lines":[
+["a1","On New Year's night, set one extra chair at dinner. And never sit in it.","On NEW YEAR'S | NIGHT | set ONE | EXTRA CHAIR | And NEVER | SIT IN IT","af_bella",0.95,0.3],
+["a2","Nana says the new year sends a guest to every house.","NANA SAYS | the NEW YEAR | SENDS a GUEST | to EVERY HOUSE","af_bella",1.02,0.2],
+["a3","It eats with you, and leaves before sunrise.","It EATS | WITH YOU | and LEAVES | before SUNRISE","af_bella",1.02,0.25],
+["a4","But if you're in its chair, it takes your seat for the whole year. And you become the guest.","But if YOU'RE | in ITS CHAIR | it TAKES | YOUR SEAT | for the | WHOLE YEAR | And YOU | BECOME | the GUEST","af_bella",1.02,0.35],
+["b0","Relax. It's just a chair.","RELAX | It's JUST | a CHAIR","am_michael",1.0,0.15],
+["b1","Dad sat in it, for a photo.","DAD SAT | IN IT | for a PHOTO","af_bella",1.0,0.5],
+["b2","Then, three knocks at the door. Nobody was there.","Then | THREE KNOCKS | at the DOOR | NOBODY | was THERE","af_bella",0.98,0.35],
+["c1","Every candle leaned toward Dad's empty chair.","EVERY CANDLE | LEANED | toward DAD'S | EMPTY CHAIR","af_bella",0.97,0.2],
+["c2","It slid out by itself. And his name card went blank.","It SLID OUT | BY ITSELF | And his | NAME CARD | went BLANK","af_bella",1.0,0.3],
+["c3","Don't look at it. Just eat.","DON'T | LOOK AT IT | JUST EAT","bf_emma",0.9,0.35],
+["d1","I looked.","I LOOKED","af_bella",0.9,0.45],
+["d2","It had a cracked plate for a face. And it was wearing Dad's sweater.","It had a | CRACKED PLATE | for a FACE | And it was | WEARING | DAD'S SWEATER","af_bella",0.97,0.3],
+["d3","Here you go, honey.","HERE YOU GO | HONEY","af_heart",1.0,0.2],
+["d4","Mom handed it the potatoes. Only Nana and I could see what it really was.","MOM HANDED IT | the POTATOES | ONLY NANA | AND I | could SEE | what it | REALLY WAS","af_bella",1.02,0.3],
+["e1","Dad waved at Mom. She looked right through him.","DAD WAVED | at MOM | She LOOKED | RIGHT | THROUGH HIM","af_bella",0.97,0.35],
+["f1","Before sunrise, the front door opened by itself.","BEFORE SUNRISE | the FRONT DOOR | OPENED | BY ITSELF","af_bella",0.97,0.2],
+["f2","Dad got up from the guest chair, and walked out into the snow.","DAD GOT UP | from the | GUEST CHAIR | and WALKED OUT | into the SNOW","af_bella",0.95,0.35],
+["f3","The thing in his seat smiled at me.","The THING | in HIS SEAT | SMILED | AT ME","af_bella",0.95,0.25],
+["g1","See you at breakfast, kiddo.","SEE YOU | at BREAKFAST | KIDDO","MON",0.9,0.4],
+["g2","Next year, we'll set an extra chair again.","NEXT YEAR | we'll SET | an EXTRA CHAIR | AGAIN","af_bella",0.95,0.2],
+["g3","And I know who's coming to dinner.","And I KNOW | WHO'S COMING | to DINNER","af_bella",0.88,0]
+]}

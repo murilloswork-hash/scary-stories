@@ -1,0 +1,39 @@
+TITLE: The Harrow Ledge Light
+SHOT hook
+!sting
+If the foghorn answers back, put out the light.
+SHOT tower
+That's the only rule at the Harrow Ledge lighthouse. I took the winter job out there. Three months, alone, a mile out at sea.
+SHOT horn
+The old keeper made me read the rule out loud before he left. He said, "Out past the reef, there's something that isn't a ship."
+SHOT horn2
+For five weeks, nothing happened. Then one night in December, in thick fog, I pulled the lever.
+!horn
+!beat 1.8
+SHOT sea
+!hornfar
+!beat 1.4
+And from far out in the fog, something answered.
+SHOT sea2
+Same note. Same length. From open sea, where there are no ships for forty miles.
+SHOT lampout
+I sounded it again. It answered again, closer. So I put out the light.
+!out
+!beat 0.4
+SHOT rocks
+For a long time, there was only fog, and water.
+!rise
+!sting
+Then something stood up out of the sea.
+SHOT rocks2
+It was tall, and thin, and it walked onto the rocks like a person. It searched, right where the beam had been.
+!turn
+Then it turned toward my kitchen window.
+SHOT kitchen
+Where I'd left a lantern burning.
+SHOT window
+!dark
+I ran down and blew it out. And in the dark, I heard it coming up the rocks.
+!lean
+!sting
+!beat 1.6

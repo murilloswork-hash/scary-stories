@@ -1,0 +1,249 @@
+{
+ "hook": {
+  "plates": [
+   "face"
+  ],
+  "move": {
+   "x": 18,
+   "dolly": 0.08,
+   "sway": 5
+  },
+  "push": 0.12,
+  "tension": true,
+  "lake_far": true,
+  "lift": 4,
+  "gain": 1.5,
+  "start_zoom": 0.04
+ },
+ "tower": {
+  "plates": [
+   "tower_a"
+  ],
+  "move": {
+   "x": -30,
+   "dolly": 0.1
+  },
+  "push": 0.1,
+  "fog": {
+   "dens": 0.4,
+   "col": [
+    42,
+    50,
+    56
+   ],
+   "speed": 12,
+   "near": 0.5
+  },
+  "outside": true,
+  "lake": true,
+  "tension": true,
+  "lift": 4,
+  "gain": 1.35
+ },
+ "horn": {
+  "plates": [
+   "horn"
+  ],
+  "move": {
+   "x": 24,
+   "dolly": 0.1,
+   "sway": 4
+  },
+  "push": 0.1,
+  "lake_far": true,
+  "tension": true,
+  "lift": 2,
+  "gain": 1.2
+ },
+ "horn2": {
+  "plates": [
+   "horn"
+  ],
+  "move": {
+   "x": -20,
+   "dolly": 0.12,
+   "sway": 4
+  },
+  "start_zoom": 0.25,
+  "lake_far": true,
+  "tension": true,
+  "lift": 2,
+  "gain": 1.2
+ },
+ "sea": {
+  "plates": [
+   "tower_a"
+  ],
+  "move": {
+   "x": 30,
+   "dolly": 0.1
+  },
+  "start_zoom": 0.35,
+  "offset": [
+   300,
+   300
+  ],
+  "push": 0.14,
+  "fog": {
+   "dens": 0.55,
+   "col": [
+    42,
+    50,
+    56
+   ],
+   "speed": 12,
+   "near": 0.5
+  },
+  "outside": true,
+  "lake": true,
+  "tension": true,
+  "lift": 4,
+  "gain": 1.35
+ },
+ "sea2": {
+  "plates": [
+   "rocks_a"
+  ],
+  "move": {
+   "x": -24,
+   "dolly": 0.1
+  },
+  "push": 0.12,
+  "fog": {
+   "dens": 0.4,
+   "col": [
+    42,
+    50,
+    56
+   ],
+   "speed": 12,
+   "near": 0.5
+  },
+  "outside": true,
+  "lake": true,
+  "tension": true,
+  "lift": 3,
+  "gain": 1.3
+ },
+ "lampout": {
+  "plates": [
+   "tower_a",
+   "tower_b"
+  ],
+  "mode": "crossfade",
+  "event": "out",
+  "xfade": 0.5,
+  "move": {
+   "x": -26,
+   "dolly": 0.1
+  },
+  "push": 0.1,
+  "fog": {
+   "dens": 0.4,
+   "col": [
+    42,
+    50,
+    56
+   ],
+   "speed": 12,
+   "near": 0.5
+  },
+  "outside": true,
+  "lake": true,
+  "tension": true,
+  "lift": 4,
+  "gain": 1.35
+ },
+ "rocks": {
+  "plates": [
+   "rocks_a",
+   "rocks_b"
+  ],
+  "mode": "crossfade",
+  "event": "rise",
+  "xfade": 1.2,
+  "move": {
+   "x": 24,
+   "dolly": 0.1
+  },
+  "push": 0.12,
+  "fog": {
+   "dens": 0.4,
+   "col": [
+    42,
+    50,
+    56
+   ],
+   "speed": 12,
+   "near": 0.5
+  },
+  "outside": true,
+  "lake": true,
+  "tension": true,
+  "lift": 3,
+  "gain": 1.3
+ },
+ "rocks2": {
+  "plates": [
+   "rocks_b",
+   "rocks_c"
+  ],
+  "mode": "crossfade",
+  "event": "turn",
+  "xfade": 1.0,
+  "move": {
+   "x": -20,
+   "dolly": 0.12
+  },
+  "start_zoom": 0.25,
+  "push": 0.14,
+  "fog": {
+   "dens": 0.4,
+   "col": [
+    42,
+    50,
+    56
+   ],
+   "speed": 12,
+   "near": 0.5
+  },
+  "outside": true,
+  "lake": true,
+  "tension": true,
+  "lift": 3,
+  "gain": 1.3
+ },
+ "kitchen": {
+  "plates": [
+   "kitchen"
+  ],
+  "move": {
+   "x": 20,
+   "dolly": 0.12,
+   "sway": 4
+  },
+  "push": 0.14,
+  "tick": true,
+  "tension": true,
+  "lift": 3,
+  "gain": 1.3
+ },
+ "window": {
+  "plates": [
+   "window"
+  ],
+  "move": {
+   "x": -14,
+   "dolly": 0.1,
+   "sway": 4
+  },
+  "push": 0.12,
+  "tension": true,
+  "lake_far": true,
+  "lift": 4,
+  "gain": 1.5,
+  "anim": "rise",
+  "anim_event": "lean",
+  "shake": 10
+ }
+}

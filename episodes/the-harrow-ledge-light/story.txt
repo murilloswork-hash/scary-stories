@@ -1,0 +1,114 @@
+TITLE: The Harrow Ledge Light
+SHOT ext
+There's one rule at the Harrow Ledge lighthouse. If the foghorn ever answers back, put out the light.
+SHOT ext1b
+I thought I understood that rule. I didn't.
+SHOT dock
+Last fall, I took the winter caretaker job out there. Three months alone on a rock, a mile off the coast.
+SHOT dockb
+Keep the lamp lit. Sound the horn on foggy nights.
+SHOT dock2
+The old keeper, Abel Dunn, ran me out in his boat. He'd kept that light for thirty-one years.
+SHOT logbook
+Before he left, he handed me the logbook, and made me read the inside of the cover out loud.
+SHOT card
+"If the horn answers, put out the light."
+SHOT dock3
+Abel said, "Out past the reef, there's something that isn't a ship. It follows a light back to whoever lit it."
+SHOT dock3b
+"If it answers, the light goes out, and you stay inside until morning. Ships can wait one night."
+SHOT dock3c
+I asked him what it was. He just said, "Put out the light, Maren."
+SHOT horn
+For five weeks, nothing happened. On fog nights, I sat in the horn house and pulled the lever every thirty seconds. One long, low note out into the grey. Then silence. Then the waves.
+SHOT lamp
+Then one night in December, the fog came in so thick, I couldn't see the water from the lamp room.
+SHOT horn2
+I pulled the lever.
+!horn
+!beat 3.0
+And from somewhere out in the fog, something answered.
+!hornfar
+!beat 3.2
+SHOT horn3
+Same note. Same length. But it came from out past the reef, where there's nothing but open sea.
+SHOT horn3b
+I radioed the Coast Guard. They said there were no ships within forty miles of Harrow Ledge.
+SHOT horn4
+I pulled the lever again.
+!horn
+!beat 2.2
+!hornfar
+!beat 3.0
+It answered again. Closer.
+SHOT lampout
+So I climbed to the lamp room, and I put out the light.
+!out
+!beat 0.8
+The lens stopped turning. The whole rock went dark.
+SHOT glass
+I stood at the glass and looked down at the rocks, where the beam used to sweep.
+SHOT rocks
+For a long time, there was only fog, and water.
+!rise
+!sting
+Then something stood up out of the sea.
+SHOT rocks2
+It was tall, and thin, and it walked up onto the rocks like a person. Water ran off it. It stood right where the beam used to land, and it turned its head slowly, back and forth. Searching.
+SHOT rocks3
+I didn't move. The light was out. It couldn't find me.
+!turn
+Then it stopped. And it turned toward the keeper's cottage.
+SHOT kitchen
+I had left the oil lantern burning on the kitchen table. One small, yellow light, in the window.
+SHOT kitchenb
+Abel never said the lighthouse light. He said, the light. Any light. And it would follow that one back to me.
+SHOT kitchen2
+I ran down all those stairs, across the rocks, into the kitchen, and I blew it out. There was no time to get back to the tower.
+!dark
+!beat 0.6
+I got under the table. And in the dark, I heard it coming up the rocks. Slow, wet steps.
+SHOT window
+!lean
+!sting
+Then something leaned against the kitchen window.
+Its face was right against the glass.
+SHOT windowc
+Pale and wet, with eyes like a fish. It stared into the dark, looking for the light that had been there a minute ago.
+SHOT window2
+I stayed under that table until dawn. It never moved from the window.
+SHOT prints
+When the sun came up, it was gone. There was a line of wet footprints from the sea to the kitchen window. And on the glass, a smear of salt and seaweed, at the height of a face.
+SHOT dock4
+The swell was too big for Abel to come out. I called him on the radio and told him everything.
+SHOT dock4b
+He didn't sound surprised. He just sounded tired.
+He said, "I told you. Put out the light." I said, "You never said every light."
+SHOT dock5
+He was quiet for a long time. Then he said, "It doesn't come for ships, Maren. It never did. It comes for whoever keeps the light. The horn is how it asks if anyone's home. And when it answers, it's telling the others where the keeper is."
+SHOT ext2
+The storm didn't let up all day. He promised he'd come for me at first light.
+SHOT kitchen3
+That night, the fog came in again. I didn't go near the horn house. I didn't light a single lamp. I sat in the dark kitchen, with my back to the wall, and I waited.
+SHOT hornb
+At three in the morning, the foghorn sounded.
+!horn
+!beat 2.8
+I hadn't touched it. I was in the kitchen. Nobody was in the horn house.
+SHOT ext3
+Then, above me, the lamp came on by itself.
+!relight
+!sting
+And out in the fog, something answered.
+!hornfar
+!beat 2.4
+SHOT ext3b
+Then something else. And something else.
+!hornfar
+!beat 2.0
+SHOT ext4
+I'm still in the kitchen. It's almost light. The first one was never calling to me. It was calling the others.
+SHOT ext4b
+And up in the tower, something else is keeping the light.
+SHOT black
+!beat 3.0

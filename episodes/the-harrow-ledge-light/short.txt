@@ -1,0 +1,34 @@
+TITLE: The Harrow Ledge Light
+SHOT hook
+!sting
+If the foghorn answers back, put out the light.
+SHOT tower
+I keep a lighthouse, alone, a mile out at sea.
+SHOT horn
+Tonight, in thick fog, I sounded the horn.
+!horn
+!beat 1.8
+SHOT sea
+!hornfar
+!beat 1.4
+And something far out in the fog answered.
+SHOT lampout
+So I put out the light.
+!out
+!beat 0.4
+SHOT rocks
+!rise
+!sting
+Then something stood up out of the sea.
+SHOT rocks2
+It searched the rocks, right where the beam had been.
+!turn
+Then it turned toward my kitchen window.
+SHOT kitchen
+Where I'd left a lantern burning.
+SHOT window
+!dark
+I blew it out.
+!lean
+!sting
+!beat 1.4

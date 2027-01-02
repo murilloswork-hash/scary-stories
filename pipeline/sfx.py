@@ -108,6 +108,24 @@ def punch(t0,gain=0.55):
         s=int((t0+dt)*SR); sfx[s:s+n]+=c[:max(0,len(sfx)-s)]*gain*(1 if j==0 else .85)
 for e in d['events']:
     if e['type']=='punch': punch(e['t'])
+# foghorn (!horn = our horn, close; !hornfar = the answer from far out in the fog): a low diaphone note with a falling grunt at the end
+def foghorn(t0,far=False,gain=0.5,dur=2.8):
+    n=int((dur+3.5)*SR); tt=np.arange(n)/SR; f0=98 if not far else 97
+    bend=np.where(tt<dur-0.35,1.0,1.0-0.22*np.clip((tt-(dur-0.35))/0.35,0,1))
+    ph=2*np.pi*np.cumsum(f0*bend)/SR
+    x=sum(a*np.sin(k*ph) for k,a in ((1,1),(2,.8),(3,.55),(4,.35),(5,.22),(6,.14),(8,.08)))
+    x=np.tanh(1.6*x)+0.05*lp(rng.standard_normal(n),600)
+    e=np.clip(tt/0.18,0,1)*(tt<dur)+(tt>=dur)*0
+    e=lp(e,30)
+    y=x*e
+    if far:
+        y=lp(y,700,4); y=fftconvolve(y,ir*0.6)[:n]+fftconvolve(y,np.exp(-np.linspace(0,5,int(2.5*SR)))*rng.standard_normal(int(2.5*SR))*0.05)[:n]
+    else:
+        y=lp(y,2400); y=fftconvolve(y,ir)[:n]
+    y/=np.abs(y).max(); s=int(t0*SR); sfx[s:s+n]+=y[:max(0,len(sfx)-s)]*gain
+for e in d['events']:
+    if e['type']=='horn': foghorn(e['t'])
+    if e['type']=='hornfar': foghorn(e['t'],far=True,gain=0.42)
 # ambience bed
 amb=np.zeros(N)
 brown=np.cumsum(rng.standard_normal(N)); brown=hp(brown,20); brown/=np.abs(brown).max()

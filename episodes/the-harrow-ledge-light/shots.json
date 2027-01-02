@@ -1,0 +1,805 @@
+{
+ "ext": {
+  "plates": [
+   "harrow_ext_a"
+  ],
+  "move": {
+   "x": 25,
+   "dolly": 0.12,
+   "sway": 20
+  },
+  "fog": {
+   "dens": 0.45,
+   "col": [
+    42,
+    50,
+    56
+   ],
+   "speed": 10,
+   "near": 0.5
+  },
+  "outside": true,
+  "lake": true,
+  "tension": true,
+  "lift": 4,
+  "gain": 1.3,
+  "drift": 10,
+  "push": 0.08
+ },
+ "dock": {
+  "plates": [
+   "harrow_dock"
+  ],
+  "move": {
+   "x": -25,
+   "dolly": 0.12,
+   "sway": 20
+  },
+  "outside": true,
+  "lake": true,
+  "lift": 0,
+  "gain": 1.0,
+  "drift": 10,
+  "push": 0.08
+ },
+ "dock2": {
+  "plates": [
+   "harrow_dock_c"
+  ],
+  "move": {
+   "x": 25,
+   "dolly": 0.12,
+   "sway": 20
+  },
+  "outside": true,
+  "lake": true,
+  "lift": 0,
+  "gain": 1.0,
+  "drift": 10,
+  "push": 0.08
+ },
+ "dock3": {
+  "plates": [
+   "harrow_dock_c"
+  ],
+  "move": {
+   "x": -25,
+   "dolly": 0.12,
+   "sway": 20
+  },
+  "start_zoom": 0.14,
+  "outside": true,
+  "lake": true,
+  "tension": true,
+  "lift": 0,
+  "gain": 1.0,
+  "drift": 10,
+  "push": 0.08
+ },
+ "horn": {
+  "plates": [
+   "harrow_horn_a"
+  ],
+  "move": {
+   "x": -25,
+   "dolly": 0.12,
+   "sway": 20
+  },
+  "lake_far": true,
+  "lift": 2,
+  "gain": 1.15,
+  "drift": 10,
+  "push": 0.08
+ },
+ "lamp": {
+  "plates": [
+   "harrow_lamp_a"
+  ],
+  "move": {
+   "x": 25,
+   "dolly": 0.12,
+   "sway": 20
+  },
+  "lake_far": true,
+  "outside": true,
+  "lift": 2,
+  "gain": 1.1,
+  "drift": 10,
+  "push": 0.08
+ },
+ "horn2": {
+  "plates": [
+   "harrow_horn_a"
+  ],
+  "move": {
+   "x": 25,
+   "dolly": 0.12,
+   "sway": 20
+  },
+  "start_zoom": 0.22,
+  "lake_far": true,
+  "tension": true,
+  "lift": 2,
+  "gain": 1.15,
+  "drift": 10,
+  "push": 0.08
+ },
+ "horn3": {
+  "plates": [
+   "harrow_ext_a"
+  ],
+  "move": {
+   "x": 4,
+   "dolly": 0.02,
+   "sway": 3
+  },
+  "start_zoom": 0.2,
+  "offset": [
+   260,
+   120
+  ],
+  "fog": {
+   "dens": 0.6,
+   "col": [
+    42,
+    50,
+    56
+   ],
+   "speed": 10,
+   "near": 0.5
+  },
+  "outside": true,
+  "lake": true,
+  "tension": true,
+  "lift": 4,
+  "gain": 1.3,
+  "drift": 12,
+  "push": 0.22,
+  "pan": [
+   70,
+   -20
+  ]
+ },
+ "horn4": {
+  "plates": [
+   "harrow_horn_a"
+  ],
+  "move": {
+   "x": -25,
+   "dolly": 0.12,
+   "sway": 20
+  },
+  "start_zoom": 0.1,
+  "lake_far": true,
+  "tension": true,
+  "lift": 2,
+  "gain": 1.15,
+  "drift": 10,
+  "push": 0.08
+ },
+ "lampout": {
+  "plates": [
+   "harrow_lamp_a",
+   "harrow_lamp_c"
+  ],
+  "mode": "crossfade",
+  "event": "out",
+  "xfade": 0.9,
+  "move": {
+   "x": 25,
+   "dolly": 0.12,
+   "sway": 20
+  },
+  "lake_far": true,
+  "tension": true,
+  "lift": 2,
+  "gain": 1.2,
+  "drift": 10,
+  "push": 0.08
+ },
+ "glass": {
+  "plates": [
+   "harrow_lamp_b"
+  ],
+  "move": {
+   "x": -25,
+   "dolly": 0.12,
+   "sway": 20
+  },
+  "lake_far": true,
+  "tension": true,
+  "lift": 3,
+  "gain": 1.3,
+  "drift": 10,
+  "push": 0.08
+ },
+ "rocks": {
+  "plates": [
+   "harrow_rocks_a",
+   "harrow_rocks_b"
+  ],
+  "mode": "crossfade",
+  "event": "rise",
+  "xfade": 2.0,
+  "move": {
+   "x": 25,
+   "dolly": 0.12,
+   "sway": 20
+  },
+  "fog": {
+   "dens": 0.45,
+   "col": [
+    42,
+    50,
+    56
+   ],
+   "speed": 10,
+   "near": 0.5
+  },
+  "outside": true,
+  "lake": true,
+  "tension": true,
+  "lift": 3,
+  "gain": 1.3,
+  "drift": 10,
+  "push": 0.08
+ },
+ "rocks2": {
+  "plates": [
+   "harrow_rocks_b"
+  ],
+  "move": {
+   "x": -25,
+   "dolly": 0.12,
+   "sway": 20
+  },
+  "start_zoom": 0.35,
+  "fog": {
+   "dens": 0.45,
+   "col": [
+    42,
+    50,
+    56
+   ],
+   "speed": 10,
+   "near": 0.5
+  },
+  "outside": true,
+  "lake": true,
+  "tension": true,
+  "lift": 3,
+  "gain": 1.3,
+  "drift": 10,
+  "push": 0.08
+ },
+ "rocks3": {
+  "plates": [
+   "harrow_rocks_b",
+   "harrow_rocks_c"
+  ],
+  "mode": "crossfade",
+  "event": "turn",
+  "xfade": 1.4,
+  "move": {
+   "x": 25,
+   "dolly": 0.12,
+   "sway": 20
+  },
+  "start_zoom": 0.2,
+  "fog": {
+   "dens": 0.45,
+   "col": [
+    42,
+    50,
+    56
+   ],
+   "speed": 10,
+   "near": 0.5
+  },
+  "outside": true,
+  "lake": true,
+  "tension": true,
+  "lift": 3,
+  "gain": 1.3,
+  "drift": 10,
+  "push": 0.08
+ },
+ "kitchen": {
+  "plates": [
+   "harrow_kitchen_a"
+  ],
+  "move": {
+   "x": -25,
+   "dolly": 0.12,
+   "sway": 20
+  },
+  "tick": true,
+  "tension": true,
+  "lift": 3,
+  "gain": 1.25,
+  "drift": 10,
+  "push": 0.08
+ },
+ "kitchen2": {
+  "plates": [
+   "harrow_kitchen_a",
+   "harrow_kitchen_b0"
+  ],
+  "mode": "crossfade",
+  "event": "dark",
+  "xfade": 0.35,
+  "move": {
+   "x": 25,
+   "dolly": 0.12,
+   "sway": 20
+  },
+  "start_zoom": 0.08,
+  "tension": true,
+  "lake_far": true,
+  "lift": 4,
+  "gain": 1.5,
+  "drift": 10,
+  "push": 0.08
+ },
+ "window": {
+  "plates": [
+   "harrow_kitchen_b0"
+  ],
+  "move": {
+   "x": -25,
+   "dolly": 0.12,
+   "sway": 20
+  },
+  "tension": true,
+  "lake_far": true,
+  "lift": 4,
+  "gain": 1.5,
+  "anim": "harrow_lean",
+  "anim_event": "lean",
+  "push": 0.1,
+  "shake": 10,
+  "drift": 10
+ },
+ "window2": {
+  "plates": [
+   "harrow_kitchen_b"
+  ],
+  "move": {
+   "x": 25,
+   "dolly": 0.12,
+   "sway": 20
+  },
+  "start_zoom": 0.3,
+  "tension": true,
+  "lake_far": true,
+  "lift": 4,
+  "gain": 1.5,
+  "drift": 10,
+  "push": 0.08
+ },
+ "prints": {
+  "plates": [
+   "harrow_prints"
+  ],
+  "move": {
+   "x": -25,
+   "dolly": 0.12,
+   "sway": 20
+  },
+  "outside": true,
+  "lake": true,
+  "lift": 0,
+  "gain": 1.0,
+  "drift": 10,
+  "push": 0.08
+ },
+ "dock4": {
+  "plates": [
+   "harrow_horn_a"
+  ],
+  "move": {
+   "x": 25,
+   "dolly": 0.12,
+   "sway": 20
+  },
+  "start_zoom": 0.05,
+  "lake_far": true,
+  "tension": true,
+  "lift": 2,
+  "gain": 1.15,
+  "drift": 10,
+  "push": 0.08
+ },
+ "dock5": {
+  "plates": [
+   "harrow_dock_c"
+  ],
+  "move": {
+   "x": -25,
+   "dolly": 0.12,
+   "sway": 20
+  },
+  "start_zoom": 0.22,
+  "outside": true,
+  "lake": true,
+  "tension": true,
+  "lift": 0,
+  "gain": 1.0,
+  "drift": 10,
+  "push": 0.08
+ },
+ "ext2": {
+  "plates": [
+   "harrow_ext_b"
+  ],
+  "move": {
+   "x": -25,
+   "dolly": 0.12,
+   "sway": 20
+  },
+  "fog": {
+   "dens": 0.6,
+   "col": [
+    42,
+    50,
+    56
+   ],
+   "speed": 10,
+   "near": 0.5
+  },
+  "outside": true,
+  "lake": true,
+  "tension": true,
+  "lift": 4,
+  "gain": 1.3,
+  "drift": 10,
+  "push": 0.08
+ },
+ "hornb": {
+  "plates": [
+   "harrow_horn_b"
+  ],
+  "move": {
+   "x": 25,
+   "dolly": 0.12,
+   "sway": 20
+  },
+  "tension": true,
+  "lake_far": true,
+  "lift": 3,
+  "gain": 1.3,
+  "drift": 10,
+  "push": 0.08
+ },
+ "ext3": {
+  "plates": [
+   "harrow_ext_b",
+   "harrow_ext_c"
+  ],
+  "mode": "crossfade",
+  "event": "relight",
+  "xfade": 1.2,
+  "move": {
+   "x": 25,
+   "dolly": 0.12,
+   "sway": 20
+  },
+  "fog": {
+   "dens": 0.6,
+   "col": [
+    42,
+    50,
+    56
+   ],
+   "speed": 10,
+   "near": 0.5
+  },
+  "outside": true,
+  "lake": true,
+  "tension": true,
+  "lift": 4,
+  "gain": 1.3,
+  "drift": 10,
+  "push": 0.08
+ },
+ "ext4": {
+  "plates": [
+   "harrow_ext_c"
+  ],
+  "move": {
+   "x": 4,
+   "dolly": 0.02,
+   "sway": 3
+  },
+  "start_zoom": 0.25,
+  "offset": [
+   0,
+   220
+  ],
+  "fog": {
+   "dens": 0.55,
+   "col": [
+    42,
+    50,
+    56
+   ],
+   "speed": 10,
+   "near": 0.5
+  },
+  "outside": true,
+  "lake": true,
+  "tension": true,
+  "lift": 4,
+  "gain": 1.3,
+  "drift": 12,
+  "push": 0.22
+ },
+ "kitchen3": {
+  "plates": [
+   "harrow_kitchen_b0"
+  ],
+  "move": {
+   "x": -25,
+   "dolly": 0.12,
+   "sway": 20
+  },
+  "start_zoom": 0.06,
+  "tension": true,
+  "lake_far": true,
+  "tick": true,
+  "lift": 4,
+  "gain": 1.5,
+  "drift": 10,
+  "push": 0.08
+ },
+ "ext1b": {
+  "plates": [
+   "harrow_ext_a"
+  ],
+  "move": {
+   "x": 4,
+   "dolly": 0.02,
+   "sway": 3
+  },
+  "fog": {
+   "dens": 0.45,
+   "col": [
+    42,
+    50,
+    56
+   ],
+   "speed": 10,
+   "near": 0.5
+  },
+  "outside": true,
+  "lake": true,
+  "tension": true,
+  "lift": 4,
+  "gain": 1.3,
+  "drift": 12,
+  "push": 0.22,
+  "start_zoom": 0.32,
+  "offset": [
+   0,
+   240
+  ]
+ },
+ "dockb": {
+  "plates": [
+   "harrow_lamp_a"
+  ],
+  "move": {
+   "x": -25,
+   "dolly": 0.12,
+   "sway": 20
+  },
+  "lake_far": true,
+  "outside": true,
+  "lift": 2,
+  "gain": 1.1,
+  "drift": 10,
+  "push": 0.08
+ },
+ "logbook": {
+  "plates": [
+   "card"
+  ],
+  "move": {
+   "x": 25,
+   "dolly": 0.12,
+   "sway": 20
+  },
+  "drift": 10,
+  "push": 0.1,
+  "start_zoom": 0.0,
+  "lift": 2,
+  "gain": 1.1
+ },
+ "horn3b": {
+  "plates": [
+   "harrow_rocks_a"
+  ],
+  "mode": "static",
+  "move": {
+   "x": 25,
+   "dolly": 0.12,
+   "sway": 20
+  },
+  "fog": {
+   "dens": 0.45,
+   "col": [
+    42,
+    50,
+    56
+   ],
+   "speed": 10,
+   "near": 0.5
+  },
+  "outside": true,
+  "lake": true,
+  "tension": true,
+  "lift": 3,
+  "gain": 1.3,
+  "drift": 10,
+  "push": 0.08
+ },
+ "kitchenb": {
+  "plates": [
+   "harrow_kitchen_a"
+  ],
+  "move": {
+   "x": 25,
+   "dolly": 0.12,
+   "sway": 20
+  },
+  "tick": true,
+  "tension": true,
+  "lift": 3,
+  "gain": 1.25,
+  "drift": 10,
+  "push": 0.08,
+  "start_zoom": 0.35,
+  "offset": [
+   120,
+   -60
+  ]
+ },
+ "dock4b": {
+  "plates": [
+   "harrow_dock_c"
+  ],
+  "move": {
+   "x": 25,
+   "dolly": 0.12,
+   "sway": 20
+  },
+  "start_zoom": 0.08,
+  "outside": true,
+  "lake": true,
+  "tension": true,
+  "lift": 0,
+  "gain": 1.0,
+  "drift": 10,
+  "push": 0.08
+ },
+ "ext3b": {
+  "plates": [
+   "harrow_rocks_a"
+  ],
+  "mode": "static",
+  "move": {
+   "x": -25,
+   "dolly": 0.12,
+   "sway": 20
+  },
+  "fog": {
+   "dens": 0.6,
+   "col": [
+    42,
+    50,
+    56
+   ],
+   "speed": 10,
+   "near": 0.5
+  },
+  "outside": true,
+  "lake": true,
+  "tension": true,
+  "lift": 3,
+  "gain": 1.3,
+  "drift": 10,
+  "push": 0.08
+ },
+ "ext4b": {
+  "plates": [
+   "harrow_ext_c"
+  ],
+  "move": {
+   "x": 4,
+   "dolly": 0.02,
+   "sway": 3
+  },
+  "fog": {
+   "dens": 0.45,
+   "col": [
+    42,
+    50,
+    56
+   ],
+   "speed": 10,
+   "near": 0.5
+  },
+  "outside": true,
+  "lake": true,
+  "tension": true,
+  "lift": 4,
+  "gain": 1.3,
+  "drift": 12,
+  "push": 0.22,
+  "start_zoom": 0.45,
+  "offset": [
+   0,
+   330
+  ]
+ },
+ "dock3b": {
+  "plates": [
+   "harrow_dock"
+  ],
+  "move": {
+   "x": 25,
+   "dolly": 0.12,
+   "sway": 20
+  },
+  "outside": true,
+  "lake": true,
+  "lift": 0,
+  "gain": 1.0,
+  "drift": 10,
+  "push": 0.08,
+  "start_zoom": 0.22,
+  "offset": [
+   0,
+   60
+  ],
+  "tension": true
+ },
+ "dock3c": {
+  "plates": [
+   "harrow_dock_c"
+  ],
+  "move": {
+   "x": -25,
+   "dolly": 0.12,
+   "sway": 20
+  },
+  "outside": true,
+  "lake": true,
+  "lift": 0,
+  "gain": 1.0,
+  "drift": 10,
+  "push": 0.08,
+  "start_zoom": 0.3
+ },
+ "windowc": {
+  "plates": [
+   "harrow_kitchen_b"
+  ],
+  "move": {
+   "x": -25,
+   "dolly": 0.12,
+   "sway": 20
+  },
+  "start_zoom": 0.6,
+  "tension": true,
+  "lake_far": true,
+  "lift": 4,
+  "gain": 1.5,
+  "drift": 10,
+  "push": 0.08,
+  "offset": [
+   129,
+   300
+  ]
+ }
+}
